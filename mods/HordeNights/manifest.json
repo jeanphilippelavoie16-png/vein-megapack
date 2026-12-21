@@ -3,18 +3,25 @@
   "name": "DrBanjara's Horde Nights",
   "author": "DrBanjara",
   "description": "Every 7th night a growing horde attacks your base: warning, waves, zombies that go for your walls and doors, clean-up at dawn.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "game_versions": [
     "0.026"
   ],
-  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/HordeNights-v1.0.1/HordeNights-1.0.1.mm.zip",
-  "sha256": "de23522f6f2de0e4a75b1d864d52399e052af111d5a89cabc6d0d208d582034e",
-  "size": 15965,
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/HordeNights-v1.0.2/HordeNights-1.0.2.mm.zip",
+  "sha256": "eb179162dc80f793d8809ea687d63e27cde74e550b8405134c7fe8bce263b06a",
+  "size": 15654,
   "released": "2026-12-21",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/HordeNights/Scripts/config.lua"
   ],
   "changelog": [
+    {
+      "version": "1.0.2",
+      "date": "2026-12-21",
+      "changes": [
+        "Public release: test keys and test console commands removed"
+      ]
+    },
     {
       "version": "1.0.1",
       "date": "2026-12-21",
@@ -35,33 +42,33 @@
     "status": "ready",
     "status_note": "1.0.1 (test keys moved to Ctrl+F8 / Ctrl+F9) not tested in game yet. Set status ready after the test.",
     "nexus_dir": "HordeNights",
-    "sha1": "a6ee6558e4be5384e313e36dc7a13bad9f72e4de",
-    "github_tag": "HordeNights-v1.0.1",
+    "sha1": "0653b63c05bd5e768119643a4f7d46f1a9d42159",
+    "github_tag": "HordeNights-v1.0.2",
     "assets": {
       "mm_update_zip": {
-        "file": "HordeNights-1.0.1.mm.zip",
-        "size": 15965,
-        "sha1": "a6ee6558e4be5384e313e36dc7a13bad9f72e4de",
-        "sha256": "de23522f6f2de0e4a75b1d864d52399e052af111d5a89cabc6d0d208d582034e"
+        "file": "HordeNights-1.0.2.mm.zip",
+        "size": 15654,
+        "sha1": "0653b63c05bd5e768119643a4f7d46f1a9d42159",
+        "sha256": "eb179162dc80f793d8809ea687d63e27cde74e550b8405134c7fe8bce263b06a"
       },
       "manual_zip": {
-        "file": "HordeNights-1.0.1.zip",
-        "size": 16005,
-        "sha1": "1a3e17663140ef60690cc03af70284f4f15698e5",
-        "sha256": "df028566e3432c13477f4808e25ed7621358322a66dfebbc5850a90ac071aa56"
+        "file": "HordeNights-1.0.2.zip",
+        "size": 15694,
+        "sha1": "d53a6d1e111e3930c68bed476a12906df435a712",
+        "sha256": "f306274c51252e3a76146324d8a637475d0feb268c74cc0cfd1cda098d0cce48"
       }
     },
-    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/HordeNights-v1.0.1/HordeNights-1.0.1.zip",
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/HordeNights-v1.0.2/HordeNights-1.0.2.zip",
     "files": [
       {
         "path": "Scripts/config.lua",
-        "size": 4698,
-        "sha1": "9cb402904a3da2eba8d24ae499ed0b36d5549e69"
+        "size": 4041,
+        "sha1": "bf87575a0653cda4f3ac76e10dbd11c28c120bfb"
       },
       {
         "path": "Scripts/main.lua",
-        "size": 34650,
-        "sha1": "69954dcdeb7a1a327e22eb855bfe60e519fbeeea"
+        "size": 34768,
+        "sha1": "3e7d252ce835d50a67f17d9b5e31f8f9f2c97404"
       },
       {
         "path": "enabled.txt",
@@ -70,8 +77,8 @@
       },
       {
         "path": "modinfo.lua",
-        "size": 13690,
-        "sha1": "9ebd205078e27b86f82986d4128cb8044dde4b88"
+        "size": 13003,
+        "sha1": "94da9c7f47194fa527852278f357975a364fbf31"
       }
     ]
   }

@@ -3,7 +3,7 @@
 Bag, container, fridge and vehicle capacity, stack sizes, spoil speed, generator fuel, XP and lockpicking: one preset or your own values.
 
 - Version: **0.2.0** - status: **hold** (Preset bug found in game 2026-12-21 (choosing a preset does not fill the sliders). Package again from 0.2.1 when the fix lands (set version + src).)
-- Game: VEIN 0.026, needs UE4SS for VEIN (https://www.nexusmods.com/vein/mods/15)
+- Game: VEIN 0.026, needs UE4SS for VEIN (https://www.nexusmods.com/vein/mods/236)
 - Release tag: `MP_SurvivalSettings-v0.2.0`
 
 ## Install

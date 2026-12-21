@@ -3,7 +3,7 @@
 A cleaner look-at action list: selected action in amber with its key, dimmed actions with the reason, costs and times as short notes, progress on hold-E actions.
 
 - Version: **1.1.0** - status: **blocked** (The panel widget WBP_MP_UseList is cooked in MegaPack_P. Needs its own small pak (BetterInteractions_P) and the standalone loader in this package, see BLOCKERS.md.)
-- Game: VEIN 0.026, needs UE4SS for VEIN (https://www.nexusmods.com/vein/mods/15)
+- Game: VEIN 0.026, needs UE4SS for VEIN (https://www.nexusmods.com/vein/mods/236)
 - Release tag: `BetterInteractions-v1.1.0`
 
 ## Install

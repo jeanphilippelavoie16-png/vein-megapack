@@ -8,8 +8,8 @@
     "0.026"
   ],
   "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.0/MP_StashNearby-0.2.0.mm.zip",
-  "sha256": "a3a3a9b7be660294bd59bc18f7ddd67d405cdd6e6612ad98460b7b374ca643db",
-  "size": 16948,
+  "sha256": "9da45daddf4e7973f849714f24618a1b295aaf1e7f8402612f0524ece67fac48",
+  "size": 17302,
   "released": "2026-12-21",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/MP_StashNearby/Scripts/config.lua"
@@ -27,20 +27,20 @@
     "status": "hold",
     "status_note": "Not tested in game yet. Do not publish until the in-game test passes.",
     "nexus_dir": "MP_StashNearby",
-    "sha1": "edb6188f26317cca2c30cce4dcc2ebab9846da4f",
+    "sha1": "e9b0e12a8a79a99dcf840380de73810099016249",
     "github_tag": "MP_StashNearby-v0.2.0",
     "assets": {
       "mm_update_zip": {
         "file": "MP_StashNearby-0.2.0.mm.zip",
-        "size": 16948,
-        "sha1": "edb6188f26317cca2c30cce4dcc2ebab9846da4f",
-        "sha256": "a3a3a9b7be660294bd59bc18f7ddd67d405cdd6e6612ad98460b7b374ca643db"
+        "size": 17302,
+        "sha1": "e9b0e12a8a79a99dcf840380de73810099016249",
+        "sha256": "9da45daddf4e7973f849714f24618a1b295aaf1e7f8402612f0524ece67fac48"
       },
       "manual_zip": {
         "file": "MP_StashNearby-0.2.0.zip",
-        "size": 17008,
-        "sha1": "a20295ad4007a89bc1b556dff00ab12a18ef1521",
-        "sha256": "ef8e3f80b0a5209ec4f2dee09bb40e70925e5dc399d2bffa03ce4ee4ddd2b1d6"
+        "size": 17362,
+        "sha1": "22eba798ff7333e6365ad2c8b23ce29ffbeb869b",
+        "sha256": "91e51f49e8d40bc97a1d81212da2fa75599f77a67fbd30b9c3ea5126062eaadc"
       }
     },
     "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.0/MP_StashNearby-0.2.0.zip",
@@ -57,8 +57,8 @@
       },
       {
         "path": "Scripts/megamanager/api.lua",
-        "size": 5904,
-        "sha1": "3887c7b93fba7f6fbdfd97822f43c26dad3cea6b"
+        "size": 7295,
+        "sha1": "79a284f3d178c4fdc02a4a2994b7055e6e4d3522"
       },
       {
         "path": "Scripts/megapack/stash.lua",

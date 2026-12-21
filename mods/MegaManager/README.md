@@ -3,7 +3,7 @@
 A Mods page on the main menu: every installed mod, on/off, settings, health check, and safe updates from GitHub.
 
 - Version: **1.1.1** - status: **blocked** (Public package will be 1.2.0 (Nexus build: no mp_native.dll, FeedUrl = off). Its UI is cooked in MegaPack_P (220 MB, unreleased content): needs its own small pak MegaManager_P first. See BLOCKERS.md.)
-- Game: VEIN 0.026, needs UE4SS for VEIN (https://www.nexusmods.com/vein/mods/15)
+- Game: VEIN 0.026, needs UE4SS for VEIN (https://www.nexusmods.com/vein/mods/236)
 - Release tag: `MegaManager-v1.1.1`
 
 ## Install

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T14:06:49Z",
+  "generated": "2026-12-21T14:17:04Z",
   "repo": "jeanphilippelavoie16-png/vein-megapack",
   "mods": [
     {
@@ -8,18 +8,25 @@
       "name": "DrBanjara's Horde Nights",
       "author": "DrBanjara",
       "description": "Every 7th night a growing horde attacks your base: warning, waves, zombies that go for your walls and doors, clean-up at dawn.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/HordeNights-v1.0.1/HordeNights-1.0.1.mm.zip",
-      "sha256": "de23522f6f2de0e4a75b1d864d52399e052af111d5a89cabc6d0d208d582034e",
-      "size": 15965,
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/HordeNights-v1.0.2/HordeNights-1.0.2.mm.zip",
+      "sha256": "eb179162dc80f793d8809ea687d63e27cde74e550b8405134c7fe8bce263b06a",
+      "size": 15654,
       "released": "2026-12-21",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/HordeNights/Scripts/config.lua"
       ],
       "changelog": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-21",
+          "changes": [
+            "Public release: test keys and test console commands removed"
+          ]
+        },
         {
           "version": "1.0.1",
           "date": "2026-12-21",

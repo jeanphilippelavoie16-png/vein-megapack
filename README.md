@@ -5,7 +5,7 @@ Downloads are on the [Releases](https://github.com/jeanphilippelavoie16-png/vein
 
 | Mod | Version | Status |
 |---|---|---|
-| [DrBanjara's Horde Nights](mods/HordeNights/README.md) | 1.0.1 | ready |
+| [DrBanjara's Horde Nights](mods/HordeNights/README.md) | 1.0.2 | ready |
 | [DrBanjara's Survival Settings](mods/MP_SurvivalSettings/README.md) | 0.2.0 | hold |
 | [DrBanjara's Stash Nearby](mods/MP_StashNearby/README.md) | 0.2.0 | hold |
 | [DrBanjara's Mod Manager](mods/MegaManager/README.md) | 1.1.1 | blocked |
@@ -26,6 +26,6 @@ Downloads are on the [Releases](https://github.com/jeanphilippelavoie16-png/vein
 
 ## Requirements
 
-UE4SS for VEIN: https://www.nexusmods.com/vein/mods/15 (tested with UE4SS 4.0.0, VEIN 0.026).
+UE4SS for VEIN: https://www.nexusmods.com/vein/mods/236 (tested with UE4SS 4.0.0, VEIN 0.026).
 
 VEIN is a game by Ramjet Studios. These mods are not made or endorsed by them.
