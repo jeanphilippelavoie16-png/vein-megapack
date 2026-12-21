@@ -12,8 +12,8 @@ Nothing here is pushed or uploaded by the tools. Order for each **ready** mod:
 | ready | `HordeNights-v1.0.2` | `HordeNights-1.0.2.zip` (15694 B), `HordeNights-1.0.2.mm.zip` (15654 B) | `eb179162dc80f793...` |
 | hold | `MP_SurvivalSettings-v0.2.0` | `MP_SurvivalSettings-0.2.0.zip` (21153 B), `MP_SurvivalSettings-0.2.0.mm.zip` (21103 B) | `2d91a996fed42807...` |
 | hold | `MP_StashNearby-v0.2.0` | `MP_StashNearby-0.2.0.zip` (17362 B), `MP_StashNearby-0.2.0.mm.zip` (17302 B) | `9da45daddf4e7973...` |
-| blocked | `MegaManager-v1.1.1` | `MegaManager-1.1.1.zip` (341748 B), `MegaManager-1.1.1.mm.zip` (341558 B) | `84a29be564adc4f1...` |
-| blocked | `BetterInteractions-v1.1.0` | `BetterInteractions-1.1.0.zip` (206269 B), `BetterInteractions-1.1.0.mm.zip` (206209 B) | `f0760065bd406c7b...` |
+| ready | `MegaManager-v1.2.0` | `MegaManager-1.2.0.zip` (7290099 B), `MegaManager-1.2.0.mm.zip` (7396958 B) | `9454866852ca17ae...` |
+| blocked | `BetterInteractions-v1.1.0` | `BetterInteractions-1.1.0.zip` (264703 B), `BetterInteractions-1.1.0.mm.zip` (264613 B) | `c70bca2632d190dd...` |
 
 Release URLs used by `manifest.json`: `https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/<tag>/<file>`.
 

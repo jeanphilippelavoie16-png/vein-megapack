@@ -8,8 +8,8 @@
     "0.026"
   ],
   "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.0/BetterInteractions-1.1.0.mm.zip",
-  "sha256": "f0760065bd406c7b2ae3cf5bba28cc7b6671865f7d6e5a882c7e78b6eb148389",
-  "size": 206209,
+  "sha256": "c70bca2632d190dd829d756245132f17a700e4341c78bed51f312c7548413a63",
+  "size": 264613,
   "released": "2026-12-21",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/QuickActionsWheel/Scripts/config.lua"
@@ -34,23 +34,30 @@
     "status": "blocked",
     "status_note": "The panel widget WBP_MP_UseList is cooked in MegaPack_P. Needs its own small pak (BetterInteractions_P) and the standalone loader in this package, see BLOCKERS.md.",
     "nexus_dir": "BetterInteractions",
-    "sha1": "c6bfb89d463c630bedf955b436cea0b166d7114a",
+    "sha1": "90bec05179b90c7a6453f73e2d82d47846b3a6e8",
     "github_tag": "BetterInteractions-v1.1.0",
     "assets": {
       "mm_update_zip": {
         "file": "BetterInteractions-1.1.0.mm.zip",
-        "size": 206209,
-        "sha1": "c6bfb89d463c630bedf955b436cea0b166d7114a",
-        "sha256": "f0760065bd406c7b2ae3cf5bba28cc7b6671865f7d6e5a882c7e78b6eb148389"
+        "size": 264613,
+        "sha1": "90bec05179b90c7a6453f73e2d82d47846b3a6e8",
+        "sha256": "c70bca2632d190dd829d756245132f17a700e4341c78bed51f312c7548413a63"
       },
       "manual_zip": {
         "file": "BetterInteractions-1.1.0.zip",
-        "size": 206269,
-        "sha1": "8cf89be2fcec7c813d3519f7f507c623e899c1f6",
-        "sha256": "19eafbe15accc4fafeb34d42a1c298386b24ac6d3fecd66f2c8022ec6a5fcd07"
+        "size": 264703,
+        "sha1": "d07154e4724df2a206c81c5ef87bcfc743ef8da8",
+        "sha256": "dc776cf798ca3fb3fb7775b8fb21faaa967af92a173d3f180e22bd7a3944b360"
+      },
+      "github_full_zip": {
+        "file": "BetterInteractions-1.1.0.zip",
+        "size": 264703,
+        "sha1": "d07154e4724df2a206c81c5ef87bcfc743ef8da8",
+        "sha256": "dc776cf798ca3fb3fb7775b8fb21faaa967af92a173d3f180e22bd7a3944b360"
       }
     },
     "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.0/BetterInteractions-1.1.0.zip",
+    "nexus_main_file": "BetterInteractions-1.1.0.zip",
     "files": [
       {
         "path": "Scripts/config.lua",
@@ -81,6 +88,21 @@
         "path": "modinfo.lua",
         "size": 1586,
         "sha1": "16d2dd0b55537e6d541477b3714018615778a2c0"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/QuickActionsWheel_P.pak",
+        "size": 339,
+        "sha1": "2c07217f9042835b54b79f61e7e5f23c933ff856"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/QuickActionsWheel_P.ucas",
+        "size": 58992,
+        "sha1": "64aa061a8c371c82a930006fa47ea7b9dc10a4ae"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/QuickActionsWheel_P.utoc",
+        "size": 694,
+        "sha1": "86249c89180ffc8d6a3e7725bbd54f3c73046af3"
       }
     ]
   }

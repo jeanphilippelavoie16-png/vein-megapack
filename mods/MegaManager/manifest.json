@@ -3,20 +3,30 @@
   "name": "DrBanjara's Mod Manager",
   "author": "DrBanjara",
   "description": "A Mods page on the main menu: every installed mod, on/off, settings, health check, and safe updates from GitHub.",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "game_versions": [
     "0.026"
   ],
-  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.1.1/MegaManager-1.1.1.mm.zip",
-  "sha256": "84a29be564adc4f1983eb06962a3e4b172793b83bc8076d13534202f9940fbbf",
-  "size": 341558,
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.2.0/MegaManager-1.2.0.mm.zip",
+  "sha256": "9454866852ca17aea2ddc4844480b8595b8d8177030e226b11ea0b6d45a11f08",
+  "size": 7396958,
   "released": "2026-12-21",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/MegaManager/config.lua",
-    "Binaries/Win64/ue4ss/Mods/MegaManager/megamanager_config.lua",
-    "Binaries/Win64/ue4ss/Mods/MegaManager/data/"
+    "Binaries/Win64/ue4ss/Mods/MegaManager/megamanager_config.lua"
   ],
   "changelog": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-21",
+      "changes": [
+        "DrBanjara's mods: our published mods on the Mods page with Install, Update and Open page (GitHub build)",
+        "Key settings: click and press a key, warning when the key is taken",
+        "Fix: live settings reach the mods that watch them",
+        "Preset choices fill the settings linked to them",
+        "Its own small pak MegaManager_P"
+      ]
+    },
     {
       "version": "1.1.1",
       "date": "2026-12-21",
@@ -42,32 +52,42 @@
       ]
     }
   ],
+  "allow_native": [
+    "Binaries/Win64/ue4ss/Mods/MegaManager/native/mp_native.dll"
+  ],
   "x_release": {
-    "status": "blocked",
-    "status_note": "Public package will be 1.2.0 (Nexus build: no mp_native.dll, FeedUrl = off). Its UI is cooked in MegaPack_P (220 MB, unreleased content): needs its own small pak MegaManager_P first. See BLOCKERS.md.",
+    "status": "ready",
+    "status_note": "1.2.0 installed 2026-12-21, not tested in game yet. Nexus build (no mp_native.dll, Repo/FeedUrl = off) needs no Nexus approval; the GitHub build (DLL + feed) should get Nexus staff OK before it is linked from Nexus (FEED_CATALOG.md section 4).",
     "nexus_dir": "MegaManager",
-    "sha1": "2134075b403b9058da130adf004d859e2a7299ec",
-    "github_tag": "MegaManager-v1.1.1",
+    "sha1": "5af275ab18693c51a86d1df185c007624ab27439",
+    "github_tag": "MegaManager-v1.2.0",
     "assets": {
       "mm_update_zip": {
-        "file": "MegaManager-1.1.1.mm.zip",
-        "size": 341558,
-        "sha1": "2134075b403b9058da130adf004d859e2a7299ec",
-        "sha256": "84a29be564adc4f1983eb06962a3e4b172793b83bc8076d13534202f9940fbbf"
+        "file": "MegaManager-1.2.0.mm.zip",
+        "size": 7396958,
+        "sha1": "5af275ab18693c51a86d1df185c007624ab27439",
+        "sha256": "9454866852ca17aea2ddc4844480b8595b8d8177030e226b11ea0b6d45a11f08"
       },
       "manual_zip": {
-        "file": "MegaManager-1.1.1.zip",
-        "size": 341748,
-        "sha1": "704f90c35c8e49f400f984a9c88cd3cad1fa0ebc",
-        "sha256": "d166f70d4dafcee6e342bfb6393bc8799d7430e9fd054cc67655fbe65923bc08"
+        "file": "MegaManager-1.2.0.zip",
+        "size": 7290099,
+        "sha1": "db1a9403fd9f8d9c2eb13a743073501c99e3f0ca",
+        "sha256": "247d1fa00d57e8901abf157aa59e2680c394a8db0c60df0649d2bbac2b5884d0"
+      },
+      "github_full_zip": {
+        "file": "MegaManager-1.2.0-full.zip",
+        "size": 7397178,
+        "sha1": "7a631d5ed26002bc024e63fe18252da18f2ca798",
+        "sha256": "9ffb04defd193a7f2ad48551b14152f2cd5eb8aee514a49b2312152fc44ef04e"
       }
     },
-    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.1.1/MegaManager-1.1.1.zip",
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.2.0/MegaManager-1.2.0-full.zip",
+    "nexus_main_file": "MegaManager-1.2.0.zip",
     "files": [
       {
         "path": "Scripts/main.lua",
-        "size": 8178,
-        "sha1": "d058bde67cf00aefa1a23491276900796aa59eb6"
+        "size": 9619,
+        "sha1": "f2f3cf55fd770c6149bfdb5ab753a69e55c0e9f5"
       },
       {
         "path": "Scripts/mm/apply.lua",
@@ -81,8 +101,8 @@
       },
       {
         "path": "Scripts/mm/core.lua",
-        "size": 20318,
-        "sha1": "b6d775654112501d4ea7dcb902d00ffc065fc30f"
+        "size": 26045,
+        "sha1": "cc538e2d0218fca01e74facdda55b1c7509d7f7e"
       },
       {
         "path": "Scripts/mm/health.lua",
@@ -90,9 +110,14 @@
         "sha1": "fd33e504be460fb40be94b1a7296ad16f940627c"
       },
       {
+        "path": "Scripts/mm/keys.lua",
+        "size": 6745,
+        "sha1": "e194869391179f428a4c145ac1d819a6e41d1d3b"
+      },
+      {
         "path": "Scripts/mm/manifest.lua",
-        "size": 8591,
-        "sha1": "435922aa0607f97961a8a2c1d4d4f403903ef4c1"
+        "size": 9256,
+        "sha1": "dd8ffa8a28c8f02c59030ed0ce993d78001a66ed"
       },
       {
         "path": "Scripts/mm/net.lua",
@@ -111,13 +136,13 @@
       },
       {
         "path": "Scripts/mm/ui.lua",
-        "size": 61936,
-        "sha1": "89917afdbca445c002585395a96d601047ae4099"
+        "size": 80400,
+        "sha1": "1c9e01dd5d36e9a80c69c6a17f75e4f87175be8d"
       },
       {
         "path": "Scripts/mm/updates.lua",
-        "size": 18441,
-        "sha1": "6dc7bc0eef42d02c2d1210c08f62cbd1a7832b29"
+        "size": 34470,
+        "sha1": "245e9ed6c72285b9c549e3b8feffe8e6a4d10539"
       },
       {
         "path": "Scripts/mm/util.lua",
@@ -141,18 +166,33 @@
       },
       {
         "path": "megamanager_config.lua",
-        "size": 611,
-        "sha1": "14a3e328ca33f4c503e43f02b5b5429232718356"
+        "size": 531,
+        "sha1": "2f37f28798fe474df97aa6e449d2061aa1e2efa4"
       },
       {
         "path": "modinfo.lua",
-        "size": 2973,
-        "sha1": "eb430a000d3f90ab214e8be870b1c2e9766fc8fc"
+        "size": 3825,
+        "sha1": "93bf167fd9ffc58d057fb325431a54835e0c3628"
       },
       {
         "path": "native/mp_native.dll",
         "size": 197632,
-        "sha1": "6af08d96fa4b7608c7754802bd057921ce054f73"
+        "sha1": "7dcd2aa9c326a2a4b86d0c3f6a89f0e6a4dfef47"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/MegaManager_P.pak",
+        "size": 339,
+        "sha1": "22699f5152ad43d91407c5d84605fdbceb27bffc"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/MegaManager_P.ucas",
+        "size": 7241360,
+        "sha1": "174ae1f181f0e39ae69e3ef665fae4f902d9f1f9"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/MegaManager_P.utoc",
+        "size": 7439,
+        "sha1": "5df7ce0287d2c7dbd68ed40a450eba375d5c68c7"
       }
     ]
   }

@@ -41,9 +41,16 @@
         "size": 17362,
         "sha1": "22eba798ff7333e6365ad2c8b23ce29ffbeb869b",
         "sha256": "91e51f49e8d40bc97a1d81212da2fa75599f77a67fbd30b9c3ea5126062eaadc"
+      },
+      "github_full_zip": {
+        "file": "MP_StashNearby-0.2.0.zip",
+        "size": 17362,
+        "sha1": "22eba798ff7333e6365ad2c8b23ce29ffbeb869b",
+        "sha256": "91e51f49e8d40bc97a1d81212da2fa75599f77a67fbd30b9c3ea5126062eaadc"
       }
     },
     "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.0/MP_StashNearby-0.2.0.zip",
+    "nexus_main_file": "MP_StashNearby-0.2.0.zip",
     "files": [
       {
         "path": "Scripts/config.lua",

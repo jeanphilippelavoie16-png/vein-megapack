@@ -50,9 +50,16 @@
         "size": 21153,
         "sha1": "8fa014dd08fbd4eae2d33327b0521d70497676e8",
         "sha256": "0af9161323d7827d4f14062240943597c10725ec9cd1a745521d6cbd86c4587a"
+      },
+      "github_full_zip": {
+        "file": "MP_SurvivalSettings-0.2.0.zip",
+        "size": 21153,
+        "sha1": "8fa014dd08fbd4eae2d33327b0521d70497676e8",
+        "sha256": "0af9161323d7827d4f14062240943597c10725ec9cd1a745521d6cbd86c4587a"
       }
     },
     "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.0/MP_SurvivalSettings-0.2.0.zip",
+    "nexus_main_file": "MP_SurvivalSettings-0.2.0.zip",
     "files": [
       {
         "path": "Scripts/config.lua",

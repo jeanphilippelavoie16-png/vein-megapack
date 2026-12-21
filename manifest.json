@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T14:24:27Z",
+  "generated": "2026-12-21T14:41:43Z",
   "repo": "jeanphilippelavoie16-png/vein-megapack",
   "mods": [
     {
@@ -42,6 +42,64 @@
             "Settings re-read when a world loads"
           ]
         }
+      ]
+    },
+    {
+      "id": "MegaManager",
+      "name": "DrBanjara's Mod Manager",
+      "author": "DrBanjara",
+      "description": "A Mods page on the main menu: every installed mod, on/off, settings, health check, and safe updates from GitHub.",
+      "version": "1.2.0",
+      "game_versions": [
+        "0.026"
+      ],
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.2.0/MegaManager-1.2.0.mm.zip",
+      "sha256": "9454866852ca17aea2ddc4844480b8595b8d8177030e226b11ea0b6d45a11f08",
+      "size": 7396958,
+      "released": "2026-12-21",
+      "keep": [
+        "Binaries/Win64/ue4ss/Mods/MegaManager/config.lua",
+        "Binaries/Win64/ue4ss/Mods/MegaManager/megamanager_config.lua"
+      ],
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-21",
+          "changes": [
+            "DrBanjara's mods: our published mods on the Mods page with Install, Update and Open page (GitHub build)",
+            "Key settings: click and press a key, warning when the key is taken",
+            "Fix: live settings reach the mods that watch them",
+            "Preset choices fill the settings linked to them",
+            "Its own small pak MegaManager_P"
+          ]
+        },
+        {
+          "version": "1.1.1",
+          "date": "2026-12-21",
+          "changes": [
+            "Fix: the Mod Checker card is visible again on the main menu",
+            "Console: mm badge"
+          ]
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-20",
+          "changes": [
+            "Category filter, cover pictures",
+            "Dependencies: turning one mod off warns about mods that need it"
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20",
+          "changes": [
+            "Updates from GitHub (SHA-256 checked, installed on exit, roll back)",
+            "Health badge on the main menu"
+          ]
+        }
+      ],
+      "allow_native": [
+        "Binaries/Win64/ue4ss/Mods/MegaManager/native/mp_native.dll"
       ]
     }
   ]

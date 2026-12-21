@@ -56,9 +56,16 @@
         "size": 15694,
         "sha1": "d53a6d1e111e3930c68bed476a12906df435a712",
         "sha256": "f306274c51252e3a76146324d8a637475d0feb268c74cc0cfd1cda098d0cce48"
+      },
+      "github_full_zip": {
+        "file": "HordeNights-1.0.2.zip",
+        "size": 15694,
+        "sha1": "d53a6d1e111e3930c68bed476a12906df435a712",
+        "sha256": "f306274c51252e3a76146324d8a637475d0feb268c74cc0cfd1cda098d0cce48"
       }
     },
     "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/HordeNights-v1.0.2/HordeNights-1.0.2.zip",
+    "nexus_main_file": "HordeNights-1.0.2.zip",
     "files": [
       {
         "path": "Scripts/config.lua",
