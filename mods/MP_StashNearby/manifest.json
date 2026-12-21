@@ -3,18 +3,26 @@
   "name": "DrBanjara's Stash Nearby",
   "author": "DrBanjara",
   "description": "One key puts your items into nearby boxes that already hold the same item. Locked, starred, worn and hotbar items stay with you.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "game_versions": [
     "0.026"
   ],
-  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.0/MP_StashNearby-0.2.0.mm.zip",
-  "sha256": "9da45daddf4e7973f849714f24618a1b295aaf1e7f8402612f0524ece67fac48",
-  "size": 17302,
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.1/MP_StashNearby-0.2.1.mm.zip",
+  "sha256": "8b5dd53fdb4502cf15207bcfe1e819698ab28e8560782bcdf10ee17ef21ebd7b",
+  "size": 17883,
   "released": "2026-12-21",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/MP_StashNearby/Scripts/config.lua"
   ],
   "changelog": [
+    {
+      "version": "0.2.1",
+      "date": "2026-12-21",
+      "changes": [
+        "Vehicle trunks and glove boxes are used by default (locked ones are still skipped)",
+        "Default key X"
+      ]
+    },
     {
       "version": "0.2.0",
       "date": "2026-12-20",
@@ -25,42 +33,42 @@
   ],
   "x_release": {
     "status": "hold",
-    "status_note": "Not tested in game yet. Do not publish until the in-game test passes.",
+    "status_note": "0.2.1 installed for the pre-Nexus test (CHECKLIST_NEXUS_TEST.md). Publish only after the user passes it.",
     "nexus_dir": "MP_StashNearby",
-    "sha1": "e9b0e12a8a79a99dcf840380de73810099016249",
-    "github_tag": "MP_StashNearby-v0.2.0",
+    "sha1": "1a99cec57c8e5dfbf3286b233cc1068fe380f68e",
+    "github_tag": "MP_StashNearby-v0.2.1",
     "assets": {
       "mm_update_zip": {
-        "file": "MP_StashNearby-0.2.0.mm.zip",
-        "size": 17302,
-        "sha1": "e9b0e12a8a79a99dcf840380de73810099016249",
-        "sha256": "9da45daddf4e7973f849714f24618a1b295aaf1e7f8402612f0524ece67fac48"
+        "file": "MP_StashNearby-0.2.1.mm.zip",
+        "size": 17883,
+        "sha1": "1a99cec57c8e5dfbf3286b233cc1068fe380f68e",
+        "sha256": "8b5dd53fdb4502cf15207bcfe1e819698ab28e8560782bcdf10ee17ef21ebd7b"
       },
       "manual_zip": {
-        "file": "MP_StashNearby-0.2.0.zip",
-        "size": 17362,
-        "sha1": "22eba798ff7333e6365ad2c8b23ce29ffbeb869b",
-        "sha256": "91e51f49e8d40bc97a1d81212da2fa75599f77a67fbd30b9c3ea5126062eaadc"
+        "file": "MP_StashNearby-0.2.1.zip",
+        "size": 17943,
+        "sha1": "8237fc38e31752745486b8ac2b5cf165520759e8",
+        "sha256": "6a8c67b63f3d31a6302984fe93c65d19c0af926a5387e99c1850f77445dbd915"
       },
       "github_full_zip": {
-        "file": "MP_StashNearby-0.2.0.zip",
-        "size": 17362,
-        "sha1": "22eba798ff7333e6365ad2c8b23ce29ffbeb869b",
-        "sha256": "91e51f49e8d40bc97a1d81212da2fa75599f77a67fbd30b9c3ea5126062eaadc"
+        "file": "MP_StashNearby-0.2.1.zip",
+        "size": 17943,
+        "sha1": "8237fc38e31752745486b8ac2b5cf165520759e8",
+        "sha256": "6a8c67b63f3d31a6302984fe93c65d19c0af926a5387e99c1850f77445dbd915"
       }
     },
-    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.0/MP_StashNearby-0.2.0.zip",
-    "nexus_main_file": "MP_StashNearby-0.2.0.zip",
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.1/MP_StashNearby-0.2.1.zip",
+    "nexus_main_file": "MP_StashNearby-0.2.1.zip",
     "files": [
       {
         "path": "Scripts/config.lua",
-        "size": 1407,
-        "sha1": "1bcbfbeba74f6657f4e0a21a134a67cfa2f76e9a"
+        "size": 2299,
+        "sha1": "6571acd28351f3b3c879bb1648bf003913a3a337"
       },
       {
         "path": "Scripts/main.lua",
         "size": 4310,
-        "sha1": "25e25ba32194bbe86ebc247e387011986be11852"
+        "sha1": "afb969e6d6bc68a6285ceffdd5e49a8289dafa05"
       },
       {
         "path": "Scripts/megamanager/api.lua",
@@ -69,8 +77,8 @@
       },
       {
         "path": "Scripts/megapack/stash.lua",
-        "size": 30971,
-        "sha1": "c61f9ce59ba74b54d573df97acdee37444643bd8"
+        "size": 31120,
+        "sha1": "48cf85b2acd9a27df2719164721567c2a90bf8f6"
       },
       {
         "path": "enabled.txt",
@@ -79,8 +87,8 @@
       },
       {
         "path": "modinfo.lua",
-        "size": 6271,
-        "sha1": "090ab68aed259b59b5274e0fb659c56f1197e686"
+        "size": 6482,
+        "sha1": "931ddb1c221937f96ece46d79218a1f56a6ab43f"
       }
     ]
   }

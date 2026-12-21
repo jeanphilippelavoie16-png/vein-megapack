@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T14:52:59Z",
+  "generated": "2026-12-21T18:44:36Z",
   "repo": "jeanphilippelavoie16-png/vein-megapack",
   "mods": [
     {
@@ -40,6 +40,49 @@
           "changes": [
             "First release",
             "Settings re-read when a world loads"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MP_SurvivalSettings",
+      "name": "DrBanjara's Survival Settings",
+      "author": "DrBanjara",
+      "description": "Bag, container, fridge and vehicle capacity, stack sizes, spoil speed, generator fuel, XP and lockpicking: one preset or your own values.",
+      "version": "0.2.1",
+      "game_versions": [
+        "0.026"
+      ],
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.1/MP_SurvivalSettings-0.2.1.mm.zip",
+      "sha256": "7c640cb3fa72b808b552b3261a57a9fd497f9108256b90df8a67e7dbf92201ee",
+      "size": 21846,
+      "released": "2026-12-21",
+      "keep": [
+        "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/Scripts/config.lua",
+        "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/data/"
+      ],
+      "changelog": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-21",
+          "changes": [
+            "Fix: choosing a preset now fills every slider below it; moving a slider switches to Custom",
+            "Settings changed on the Mods page apply without a restart"
+          ]
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-12-20",
+          "changes": [
+            "Values applied the moment you aim at a box, vehicle or generator",
+            "Lockpick and generator defaults patched"
+          ]
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-20",
+          "changes": [
+            "First version"
           ]
         }
       ]
@@ -100,6 +143,39 @@
       ],
       "allow_native": [
         "Binaries/Win64/ue4ss/Mods/MegaManager/native/mp_native.dll"
+      ]
+    },
+    {
+      "id": "QuickActionsWheel",
+      "name": "DrBanjara's Better Interactions",
+      "author": "DrBanjara",
+      "description": "A cleaner look-at action list: selected action in amber with its key, dimmed actions with the reason, costs and times as short notes, progress on hold-E actions.",
+      "version": "1.1.0",
+      "game_versions": [
+        "0.026"
+      ],
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.0/BetterInteractions-1.1.0.mm.zip",
+      "sha256": "b80ff81fba77e679f9404d761abfebfd30b8de7165664af00430ba5ddd237374",
+      "size": 264667,
+      "released": "2026-12-21",
+      "keep": [
+        "Binaries/Win64/ue4ss/Mods/QuickActionsWheel/Scripts/config.lua"
+      ],
+      "changelog": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-21",
+          "changes": [
+            "Look-at list v3: panel anchored beside the crosshair, target health bar, 6 rows with a scroll count"
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20",
+          "changes": [
+            "The game's action list gets a new look; controls unchanged"
+          ]
+        }
       ]
     }
   ]

@@ -6,10 +6,10 @@ Downloads are on the [Releases](https://github.com/jeanphilippelavoie16-png/vein
 | Mod | Version | Status |
 |---|---|---|
 | [DrBanjara's Horde Nights](mods/HordeNights/README.md) | 1.0.2 | ready |
-| [DrBanjara's Survival Settings](mods/MP_SurvivalSettings/README.md) | 0.2.0 | hold |
-| [DrBanjara's Stash Nearby](mods/MP_StashNearby/README.md) | 0.2.0 | hold |
+| [DrBanjara's Survival Settings](mods/MP_SurvivalSettings/README.md) | 0.2.1 | ready |
+| [DrBanjara's Stash Nearby](mods/MP_StashNearby/README.md) | 0.2.1 | hold |
 | [DrBanjara's Mod Manager](mods/MegaManager/README.md) | 1.2.0 | ready |
-| [DrBanjara's Better Interactions](mods/QuickActionsWheel/README.md) | 1.1.0 | blocked |
+| [DrBanjara's Better Interactions](mods/QuickActionsWheel/README.md) | 1.1.0 | ready |
 
 `ready` = released. `hold` / `blocked` = coming, not downloadable yet.
 

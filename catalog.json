@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T14:52:59Z",
+  "generated": "2026-12-21T18:44:36Z",
   "repo": "jeanphilippelavoie16-png/vein-megapack",
   "author": "DrBanjara",
   "mods": [
@@ -101,19 +101,27 @@
       "name": "DrBanjara's Survival Settings",
       "author": "DrBanjara",
       "description": "Bag, container, fridge and vehicle capacity, stack sizes, spoil speed, generator fuel, XP and lockpicking: one preset or your own values.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.0/MP_SurvivalSettings-0.2.0.mm.zip",
-      "sha256": "2d91a996fed4280779a215f53fc81cfda3fd6d81572f02d9ed827ac4b907c182",
-      "size": 21103,
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.1/MP_SurvivalSettings-0.2.1.mm.zip",
+      "sha256": "7c640cb3fa72b808b552b3261a57a9fd497f9108256b90df8a67e7dbf92201ee",
+      "size": 21846,
       "released": "2026-12-21",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/Scripts/config.lua",
         "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/data/"
       ],
       "changelog": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-21",
+          "changes": [
+            "Fix: choosing a preset now fills every slider below it; moving a slider switches to Custom",
+            "Settings changed on the Mods page apply without a restart"
+          ]
+        },
         {
           "version": "0.2.0",
           "date": "2026-12-20",
@@ -131,43 +139,43 @@
         }
       ],
       "x_release": {
-        "status": "hold",
-        "status_note": "Preset bug found in game 2026-12-21 (choosing a preset does not fill the sliders). Package again from 0.2.1 when the fix lands (set version + src).",
+        "status": "ready",
+        "status_note": "0.2.1 installed for the pre-Nexus test (CHECKLIST_NEXUS_TEST.md). Publish only after the user passes it.",
         "nexus_dir": "MP_SurvivalSettings",
-        "sha1": "011f9423461bb5b487fdc06c4494a49f699aa87e",
-        "github_tag": "MP_SurvivalSettings-v0.2.0",
+        "sha1": "4fb0d53144e3e9f19f9a356b7007d91f80f188b5",
+        "github_tag": "MP_SurvivalSettings-v0.2.1",
         "assets": {
           "mm_update_zip": {
-            "file": "MP_SurvivalSettings-0.2.0.mm.zip",
-            "size": 21103,
-            "sha1": "011f9423461bb5b487fdc06c4494a49f699aa87e",
-            "sha256": "2d91a996fed4280779a215f53fc81cfda3fd6d81572f02d9ed827ac4b907c182"
+            "file": "MP_SurvivalSettings-0.2.1.mm.zip",
+            "size": 21846,
+            "sha1": "4fb0d53144e3e9f19f9a356b7007d91f80f188b5",
+            "sha256": "7c640cb3fa72b808b552b3261a57a9fd497f9108256b90df8a67e7dbf92201ee"
           },
           "manual_zip": {
-            "file": "MP_SurvivalSettings-0.2.0.zip",
-            "size": 21153,
-            "sha1": "8fa014dd08fbd4eae2d33327b0521d70497676e8",
-            "sha256": "0af9161323d7827d4f14062240943597c10725ec9cd1a745521d6cbd86c4587a"
+            "file": "MP_SurvivalSettings-0.2.1.zip",
+            "size": 21896,
+            "sha1": "9d5105964dd36ad6686eb6c6abdd21fb2e16a496",
+            "sha256": "21934dfa3da24bde0dbb369a66d092f1ebf2732fe8bab0275a93eda49e1650c1"
           },
           "github_full_zip": {
-            "file": "MP_SurvivalSettings-0.2.0.zip",
-            "size": 21153,
-            "sha1": "8fa014dd08fbd4eae2d33327b0521d70497676e8",
-            "sha256": "0af9161323d7827d4f14062240943597c10725ec9cd1a745521d6cbd86c4587a"
+            "file": "MP_SurvivalSettings-0.2.1.zip",
+            "size": 21896,
+            "sha1": "9d5105964dd36ad6686eb6c6abdd21fb2e16a496",
+            "sha256": "21934dfa3da24bde0dbb369a66d092f1ebf2732fe8bab0275a93eda49e1650c1"
           }
         },
-        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.0/MP_SurvivalSettings-0.2.0.zip",
-        "nexus_main_file": "MP_SurvivalSettings-0.2.0.zip",
+        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.1/MP_SurvivalSettings-0.2.1.zip",
+        "nexus_main_file": "MP_SurvivalSettings-0.2.1.zip",
         "files": [
           {
             "path": "Scripts/config.lua",
-            "size": 2336,
-            "sha1": "9a63ef0ca2d3ac1c0d88071c3e04c9a7d4910ecc"
+            "size": 2524,
+            "sha1": "fa23721910fb64cd8ee9ebe1b14822ff62f6b198"
           },
           {
             "path": "Scripts/main.lua",
-            "size": 48567,
-            "sha1": "0e6527280b52fde9d09313fa130aee1df12765e8"
+            "size": 49802,
+            "sha1": "f7c58d675abb73cbaaf810d186f813a8fedacaa0"
           },
           {
             "path": "Scripts/megamanager/api.lua",
@@ -181,8 +189,8 @@
           },
           {
             "path": "modinfo.lua",
-            "size": 10044,
-            "sha1": "f5c6a844b7d61bf15bc9446c627e82e387b8c7c0"
+            "size": 10897,
+            "sha1": "3b4527cdd7a870f0d4f06f4c6b8240f43c626a66"
           }
         ]
       }
@@ -192,18 +200,26 @@
       "name": "DrBanjara's Stash Nearby",
       "author": "DrBanjara",
       "description": "One key puts your items into nearby boxes that already hold the same item. Locked, starred, worn and hotbar items stay with you.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.0/MP_StashNearby-0.2.0.mm.zip",
-      "sha256": "9da45daddf4e7973f849714f24618a1b295aaf1e7f8402612f0524ece67fac48",
-      "size": 17302,
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.1/MP_StashNearby-0.2.1.mm.zip",
+      "sha256": "8b5dd53fdb4502cf15207bcfe1e819698ab28e8560782bcdf10ee17ef21ebd7b",
+      "size": 17883,
       "released": "2026-12-21",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/MP_StashNearby/Scripts/config.lua"
       ],
       "changelog": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-21",
+          "changes": [
+            "Vehicle trunks and glove boxes are used by default (locked ones are still skipped)",
+            "Default key X"
+          ]
+        },
         {
           "version": "0.2.0",
           "date": "2026-12-20",
@@ -214,42 +230,42 @@
       ],
       "x_release": {
         "status": "hold",
-        "status_note": "Not tested in game yet. Do not publish until the in-game test passes.",
+        "status_note": "0.2.1 installed for the pre-Nexus test (CHECKLIST_NEXUS_TEST.md). Publish only after the user passes it.",
         "nexus_dir": "MP_StashNearby",
-        "sha1": "e9b0e12a8a79a99dcf840380de73810099016249",
-        "github_tag": "MP_StashNearby-v0.2.0",
+        "sha1": "1a99cec57c8e5dfbf3286b233cc1068fe380f68e",
+        "github_tag": "MP_StashNearby-v0.2.1",
         "assets": {
           "mm_update_zip": {
-            "file": "MP_StashNearby-0.2.0.mm.zip",
-            "size": 17302,
-            "sha1": "e9b0e12a8a79a99dcf840380de73810099016249",
-            "sha256": "9da45daddf4e7973f849714f24618a1b295aaf1e7f8402612f0524ece67fac48"
+            "file": "MP_StashNearby-0.2.1.mm.zip",
+            "size": 17883,
+            "sha1": "1a99cec57c8e5dfbf3286b233cc1068fe380f68e",
+            "sha256": "8b5dd53fdb4502cf15207bcfe1e819698ab28e8560782bcdf10ee17ef21ebd7b"
           },
           "manual_zip": {
-            "file": "MP_StashNearby-0.2.0.zip",
-            "size": 17362,
-            "sha1": "22eba798ff7333e6365ad2c8b23ce29ffbeb869b",
-            "sha256": "91e51f49e8d40bc97a1d81212da2fa75599f77a67fbd30b9c3ea5126062eaadc"
+            "file": "MP_StashNearby-0.2.1.zip",
+            "size": 17943,
+            "sha1": "8237fc38e31752745486b8ac2b5cf165520759e8",
+            "sha256": "6a8c67b63f3d31a6302984fe93c65d19c0af926a5387e99c1850f77445dbd915"
           },
           "github_full_zip": {
-            "file": "MP_StashNearby-0.2.0.zip",
-            "size": 17362,
-            "sha1": "22eba798ff7333e6365ad2c8b23ce29ffbeb869b",
-            "sha256": "91e51f49e8d40bc97a1d81212da2fa75599f77a67fbd30b9c3ea5126062eaadc"
+            "file": "MP_StashNearby-0.2.1.zip",
+            "size": 17943,
+            "sha1": "8237fc38e31752745486b8ac2b5cf165520759e8",
+            "sha256": "6a8c67b63f3d31a6302984fe93c65d19c0af926a5387e99c1850f77445dbd915"
           }
         },
-        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.0/MP_StashNearby-0.2.0.zip",
-        "nexus_main_file": "MP_StashNearby-0.2.0.zip",
+        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.1/MP_StashNearby-0.2.1.zip",
+        "nexus_main_file": "MP_StashNearby-0.2.1.zip",
         "files": [
           {
             "path": "Scripts/config.lua",
-            "size": 1407,
-            "sha1": "1bcbfbeba74f6657f4e0a21a134a67cfa2f76e9a"
+            "size": 2299,
+            "sha1": "6571acd28351f3b3c879bb1648bf003913a3a337"
           },
           {
             "path": "Scripts/main.lua",
             "size": 4310,
-            "sha1": "25e25ba32194bbe86ebc247e387011986be11852"
+            "sha1": "afb969e6d6bc68a6285ceffdd5e49a8289dafa05"
           },
           {
             "path": "Scripts/megamanager/api.lua",
@@ -258,8 +274,8 @@
           },
           {
             "path": "Scripts/megapack/stash.lua",
-            "size": 30971,
-            "sha1": "c61f9ce59ba74b54d573df97acdee37444643bd8"
+            "size": 31120,
+            "sha1": "48cf85b2acd9a27df2719164721567c2a90bf8f6"
           },
           {
             "path": "enabled.txt",
@@ -268,8 +284,8 @@
           },
           {
             "path": "modinfo.lua",
-            "size": 6271,
-            "sha1": "090ab68aed259b59b5274e0fb659c56f1197e686"
+            "size": 6482,
+            "sha1": "931ddb1c221937f96ece46d79218a1f56a6ab43f"
           }
         ]
       }
@@ -483,8 +499,8 @@
         "0.026"
       ],
       "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.0/BetterInteractions-1.1.0.mm.zip",
-      "sha256": "c70bca2632d190dd829d756245132f17a700e4341c78bed51f312c7548413a63",
-      "size": 264613,
+      "sha256": "b80ff81fba77e679f9404d761abfebfd30b8de7165664af00430ba5ddd237374",
+      "size": 264667,
       "released": "2026-12-21",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/QuickActionsWheel/Scripts/config.lua"
@@ -506,29 +522,29 @@
         }
       ],
       "x_release": {
-        "status": "blocked",
-        "status_note": "The panel widget WBP_MP_UseList is cooked in MegaPack_P. Needs its own small pak (BetterInteractions_P) and the standalone loader in this package, see BLOCKERS.md.",
+        "status": "ready",
+        "status_note": "Standalone package (QuickActionsWheel_P pak + loader) installed for the pre-Nexus test (CHECKLIST_NEXUS_TEST.md).",
         "nexus_dir": "BetterInteractions",
-        "sha1": "90bec05179b90c7a6453f73e2d82d47846b3a6e8",
+        "sha1": "f1b53f2cd5a125c422a46d5a76ec27892113e087",
         "github_tag": "BetterInteractions-v1.1.0",
         "assets": {
           "mm_update_zip": {
             "file": "BetterInteractions-1.1.0.mm.zip",
-            "size": 264613,
-            "sha1": "90bec05179b90c7a6453f73e2d82d47846b3a6e8",
-            "sha256": "c70bca2632d190dd829d756245132f17a700e4341c78bed51f312c7548413a63"
+            "size": 264667,
+            "sha1": "f1b53f2cd5a125c422a46d5a76ec27892113e087",
+            "sha256": "b80ff81fba77e679f9404d761abfebfd30b8de7165664af00430ba5ddd237374"
           },
           "manual_zip": {
             "file": "BetterInteractions-1.1.0.zip",
-            "size": 264703,
-            "sha1": "d07154e4724df2a206c81c5ef87bcfc743ef8da8",
-            "sha256": "dc776cf798ca3fb3fb7775b8fb21faaa967af92a173d3f180e22bd7a3944b360"
+            "size": 264757,
+            "sha1": "7d65f280421e21ecf127422de663f65492593e7c",
+            "sha256": "ac74cf9c3461df923449fda1f9fb8a6ba2ca31ef09e652afd01ac0c1d4b62b11"
           },
           "github_full_zip": {
             "file": "BetterInteractions-1.1.0.zip",
-            "size": 264703,
-            "sha1": "d07154e4724df2a206c81c5ef87bcfc743ef8da8",
-            "sha256": "dc776cf798ca3fb3fb7775b8fb21faaa967af92a173d3f180e22bd7a3944b360"
+            "size": 264757,
+            "sha1": "7d65f280421e21ecf127422de663f65492593e7c",
+            "sha256": "ac74cf9c3461df923449fda1f9fb8a6ba2ca31ef09e652afd01ac0c1d4b62b11"
           }
         },
         "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.0/BetterInteractions-1.1.0.zip",
@@ -546,8 +562,8 @@
           },
           {
             "path": "Scripts/uselist.lua",
-            "size": 24004,
-            "sha1": "24b1d04a3e7b8ea3870901a00c0cf14f0a63c7e9"
+            "size": 24131,
+            "sha1": "21f2ca8c73cb47af6e2dbab7b3f188f5d567d33d"
           },
           {
             "path": "cover.png",
