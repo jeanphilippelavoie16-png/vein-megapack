@@ -1,0 +1,159 @@
+{
+  "id": "MegaManager",
+  "name": "DrBanjara's Mod Manager",
+  "author": "DrBanjara",
+  "description": "A Mods page on the main menu: every installed mod, on/off, settings, health check, and safe updates from GitHub.",
+  "version": "1.1.1",
+  "game_versions": [
+    "0.026"
+  ],
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.1.1/MegaManager-1.1.1.mm.zip",
+  "sha256": "84a29be564adc4f1983eb06962a3e4b172793b83bc8076d13534202f9940fbbf",
+  "size": 341558,
+  "released": "2026-12-21",
+  "keep": [
+    "Binaries/Win64/ue4ss/Mods/MegaManager/config.lua",
+    "Binaries/Win64/ue4ss/Mods/MegaManager/megamanager_config.lua",
+    "Binaries/Win64/ue4ss/Mods/MegaManager/data/"
+  ],
+  "changelog": [
+    {
+      "version": "1.1.1",
+      "date": "2026-12-21",
+      "changes": [
+        "Fix: the Mod Checker card is visible again on the main menu",
+        "Console: mm badge"
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-12-20",
+      "changes": [
+        "Category filter, cover pictures",
+        "Dependencies: turning one mod off warns about mods that need it"
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-12-20",
+      "changes": [
+        "Updates from GitHub (SHA-256 checked, installed on exit, roll back)",
+        "Health badge on the main menu"
+      ]
+    }
+  ],
+  "x_release": {
+    "status": "blocked",
+    "status_note": "Public package will be 1.2.0 (Nexus build: no mp_native.dll, FeedUrl = off). Its UI is cooked in MegaPack_P (220 MB, unreleased content): needs its own small pak MegaManager_P first. See BLOCKERS.md.",
+    "nexus_dir": "MegaManager",
+    "sha1": "2134075b403b9058da130adf004d859e2a7299ec",
+    "github_tag": "MegaManager-v1.1.1",
+    "assets": {
+      "mm_update_zip": {
+        "file": "MegaManager-1.1.1.mm.zip",
+        "size": 341558,
+        "sha1": "2134075b403b9058da130adf004d859e2a7299ec",
+        "sha256": "84a29be564adc4f1983eb06962a3e4b172793b83bc8076d13534202f9940fbbf"
+      },
+      "manual_zip": {
+        "file": "MegaManager-1.1.1.zip",
+        "size": 341748,
+        "sha1": "704f90c35c8e49f400f984a9c88cd3cad1fa0ebc",
+        "sha256": "d166f70d4dafcee6e342bfb6393bc8799d7430e9fd054cc67655fbe65923bc08"
+      }
+    },
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.1.1/MegaManager-1.1.1.zip",
+    "files": [
+      {
+        "path": "Scripts/main.lua",
+        "size": 8178,
+        "sha1": "d058bde67cf00aefa1a23491276900796aa59eb6"
+      },
+      {
+        "path": "Scripts/mm/apply.lua",
+        "size": 7425,
+        "sha1": "5eb9ccd3d6a7441b405c800294463f588bff2211"
+      },
+      {
+        "path": "Scripts/mm/configfile.lua",
+        "size": 3587,
+        "sha1": "d1b06dfef78485f7b59bc130f03e9fe3f1db5439"
+      },
+      {
+        "path": "Scripts/mm/core.lua",
+        "size": 20318,
+        "sha1": "b6d775654112501d4ea7dcb902d00ffc065fc30f"
+      },
+      {
+        "path": "Scripts/mm/health.lua",
+        "size": 7593,
+        "sha1": "fd33e504be460fb40be94b1a7296ad16f940627c"
+      },
+      {
+        "path": "Scripts/mm/manifest.lua",
+        "size": 8591,
+        "sha1": "435922aa0607f97961a8a2c1d4d4f403903ef4c1"
+      },
+      {
+        "path": "Scripts/mm/net.lua",
+        "size": 4539,
+        "sha1": "ab3bc3c4e4bf96922bb639b817437c8d49328963"
+      },
+      {
+        "path": "Scripts/mm/registry.lua",
+        "size": 6922,
+        "sha1": "3cc4dcd1c0e5c9640ade90e8a1de81726c742d64"
+      },
+      {
+        "path": "Scripts/mm/state.lua",
+        "size": 3753,
+        "sha1": "01693931559d4eb57c37cbb8dd6e81f58621ff4b"
+      },
+      {
+        "path": "Scripts/mm/ui.lua",
+        "size": 61936,
+        "sha1": "89917afdbca445c002585395a96d601047ae4099"
+      },
+      {
+        "path": "Scripts/mm/updates.lua",
+        "size": 18441,
+        "sha1": "6dc7bc0eef42d02c2d1210c08f62cbd1a7832b29"
+      },
+      {
+        "path": "Scripts/mm/util.lua",
+        "size": 11561,
+        "sha1": "c25cb8557967edc9bf51e44bebebc3b7256d88f6"
+      },
+      {
+        "path": "config.lua",
+        "size": 442,
+        "sha1": "e8f11a0647bd316f736e69d2534a37665b9b0292"
+      },
+      {
+        "path": "cover.png",
+        "size": 178926,
+        "sha1": "ab3d69858adf18f22c42f375ac91ec1d08c0a57f"
+      },
+      {
+        "path": "enabled.txt",
+        "size": 0,
+        "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+      },
+      {
+        "path": "megamanager_config.lua",
+        "size": 611,
+        "sha1": "14a3e328ca33f4c503e43f02b5b5429232718356"
+      },
+      {
+        "path": "modinfo.lua",
+        "size": 2973,
+        "sha1": "eb430a000d3f90ab214e8be870b1c2e9766fc8fc"
+      },
+      {
+        "path": "native/mp_native.dll",
+        "size": 197632,
+        "sha1": "6af08d96fa4b7608c7754802bd057921ce054f73"
+      }
+    ]
+  }
+}

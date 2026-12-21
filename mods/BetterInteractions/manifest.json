@@ -1,0 +1,86 @@
+{
+  "id": "BetterInteractions",
+  "name": "DrBanjara's Better Interactions",
+  "author": "DrBanjara",
+  "description": "A cleaner look-at action list: selected action in amber with its key, dimmed actions with the reason, costs and times as short notes, progress on hold-E actions.",
+  "version": "1.1.0",
+  "game_versions": [
+    "0.026"
+  ],
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.0/BetterInteractions-1.1.0.mm.zip",
+  "sha256": "36e063ddd3e737881e2511ec4501a918492468566c3f57fa7caa29e52f1a8064",
+  "size": 206236,
+  "released": "2026-12-21",
+  "keep": [
+    "Binaries/Win64/ue4ss/Mods/BetterInteractions/Scripts/config.lua"
+  ],
+  "changelog": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-21",
+      "changes": [
+        "Look-at list v3: panel anchored beside the crosshair, target health bar, 6 rows with a scroll count"
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-12-20",
+      "changes": [
+        "The game's action list gets a new look; controls unchanged"
+      ]
+    }
+  ],
+  "x_release": {
+    "status": "blocked",
+    "status_note": "The panel widget WBP_MP_UseList is cooked in MegaPack_P. Needs its own small pak (BetterInteractions_P) and the standalone loader in this package, see BLOCKERS.md.",
+    "sha1": "3462e3a039aac3acbdf466de1603bc2d9a4266ed",
+    "github_tag": "BetterInteractions-v1.1.0",
+    "assets": {
+      "mm_update_zip": {
+        "file": "BetterInteractions-1.1.0.mm.zip",
+        "size": 206236,
+        "sha1": "3462e3a039aac3acbdf466de1603bc2d9a4266ed",
+        "sha256": "36e063ddd3e737881e2511ec4501a918492468566c3f57fa7caa29e52f1a8064"
+      },
+      "manual_zip": {
+        "file": "BetterInteractions-1.1.0.zip",
+        "size": 206296,
+        "sha1": "966f54a302866d5b20bc3f94674ca3387b4d830b",
+        "sha256": "abdc3cf58ca01cbd88ed54d6a8322f248842485a63033ae11accca6665ebdd95"
+      }
+    },
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.0/BetterInteractions-1.1.0.zip",
+    "files": [
+      {
+        "path": "Scripts/config.lua",
+        "size": 252,
+        "sha1": "3480595015ef6902c813a3c950d1babb92d4053f"
+      },
+      {
+        "path": "Scripts/main.lua",
+        "size": 969,
+        "sha1": "d32d0dbd2628d5e5c138be8175c22997882d23be"
+      },
+      {
+        "path": "Scripts/uselist.lua",
+        "size": 24005,
+        "sha1": "c8d44b51b9524b38e8fdf12082a3700d9ee7826e"
+      },
+      {
+        "path": "cover.png",
+        "size": 195885,
+        "sha1": "09805150a6ef860410eaa8d655f91f5d40ad74c6"
+      },
+      {
+        "path": "enabled.txt",
+        "size": 0,
+        "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+      },
+      {
+        "path": "modinfo.lua",
+        "size": 1686,
+        "sha1": "ab6badd7932296031bb3bf0178f9ae0b7aabcae2"
+      }
+    ]
+  }
+}

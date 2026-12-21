@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "generated": "2026-12-21T14:06:49Z",
+  "repo": "jeanphilippelavoie16-png/vein-megapack",
+  "mods": [
+    {
+      "id": "HordeNights",
+      "name": "DrBanjara's Horde Nights",
+      "author": "DrBanjara",
+      "description": "Every 7th night a growing horde attacks your base: warning, waves, zombies that go for your walls and doors, clean-up at dawn.",
+      "version": "1.0.1",
+      "game_versions": [
+        "0.026"
+      ],
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/HordeNights-v1.0.1/HordeNights-1.0.1.mm.zip",
+      "sha256": "de23522f6f2de0e4a75b1d864d52399e052af111d5a89cabc6d0d208d582034e",
+      "size": 15965,
+      "released": "2026-12-21",
+      "keep": [
+        "Binaries/Win64/ue4ss/Mods/HordeNights/Scripts/config.lua"
+      ],
+      "changelog": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-21",
+          "changes": [
+            "Test keys moved to Ctrl+F8 / Ctrl+F9 (F8 is the game's Quickload)"
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20",
+          "changes": [
+            "First release",
+            "Settings re-read when a world loads"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DrBanjara's mods for VEIN</title><meta name="description" content="Gameplay, quality of life and tools mods for VEIN, with an in-game mod manager.">
+<style>
+@font-face{font-family:Oswald;src:url(fonts/Oswald.ttf) format('truetype');font-weight:200 700}
+@font-face{font-family:Inter;src:url(fonts/Inter.ttf) format('truetype');font-weight:400}
+@font-face{font-family:Inter;src:url(fonts/Inter-Bold.ttf) format('truetype');font-weight:700}
+:root{--amber:#FFC24B;--ink:#0E0E0F;--panel:#18181A;--panel2:#212124;--rule:#3A3A3E;--white:#F4EFE6;--muted:#A09C94}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ink);color:var(--white);font:400 17px/1.55 Inter,system-ui,sans-serif}
+a{color:var(--amber);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.tab{display:inline-block;background:var(--amber);color:var(--ink);font:600 20px/1 Oswald;letter-spacing:.12em;padding:9px 14px 8px}
+header{border-bottom:6px solid var(--amber);padding:56px 0 48px;background:linear-gradient(90deg,#0E0E0F 45%,rgba(14,14,15,.2)),url(img/teaser_ui.jpg) right/cover}
+h1{font:700 96px/0.95 Oswald;text-transform:uppercase;letter-spacing:.01em;margin:22px 0 18px}
+.lead{max-width:620px;color:#D6D1C8;font-size:19px}
+nav{margin-top:28px;display:flex;gap:28px;font:600 16px Oswald;letter-spacing:.14em;text-transform:uppercase}
+nav a{color:var(--muted)}nav a:hover{color:var(--amber)}
+section{padding:64px 0 24px}
+h2{font:700 40px/1 Oswald;text-transform:uppercase;letter-spacing:.04em;display:flex;align-items:baseline;gap:16px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:28px}
+h2 small{font:400 15px Inter;color:var(--muted);letter-spacing:0;text-transform:none}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:var(--panel);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.card .b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font:600 26px/1.1 Oswald;text-transform:uppercase;letter-spacing:.03em}
+.meta{font:600 13px Oswald;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.meta b{color:var(--amber);font-weight:600}
+.card p{color:#D0CBC2}
+.links{margin-top:auto;padding-top:10px;display:flex;gap:18px;font:600 14px Oswald;letter-spacing:.12em;text-transform:uppercase}
+.pending .meta b{color:var(--muted)}
+.teasers{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.teasers .card h3{font-size:22px}.teasers .card p{font-size:15px}
+.textonly{background:var(--panel2);border-left:6px solid var(--muted);padding:22px}
+.roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.col h4{font:700 22px Oswald;text-transform:uppercase;letter-spacing:.1em;border-top:6px solid var(--muted);padding-top:12px;margin-bottom:12px}
+.col.released h4{border-color:var(--amber);color:var(--amber)}.col.now h4{border-color:var(--white)}
+.col .it{background:var(--panel);padding:12px 14px;margin-bottom:10px}
+.col .it b{font:600 17px Oswald;text-transform:uppercase;letter-spacing:.04em;display:block}
+.col .it span{font-size:14px;color:#C9C4BB}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.steps div{background:var(--panel);padding:20px}
+.steps div:before{counter-increment:s;content:counter(s);display:block;font:700 56px/1 Oswald;color:var(--amber);margin-bottom:8px}
+code{background:var(--panel2);padding:1px 6px;font-size:15px}
+footer{margin-top:64px;border-top:6px solid var(--amber);padding:28px 0 48px;color:var(--muted);font-size:14px}
+@media(max-width:820px){h1{font-size:60px}.grid,.teasers,.roadmap,.steps{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="wrap"><span class="tab">DRBANJARA'S</span><h1>Mods for VEIN</h1>
+<p class="lead">Mods that feel like part of the game: same look, same controls, settings you change in game. Each mod is one folder and works on its own.</p>
+<nav><a href="#mods">Mods</a><a href="#soon">On the way</a><a href="#roadmap">Roadmap</a><a href="#install">Install</a><a href="https://github.com/jeanphilippelavoie16-png/vein-megapack">GitHub</a></nav></div></header>
+<main class="wrap">
+<section id="mods"><h2>Available <small>1 mod(s), VEIN 0.026</small></h2><div class="grid"><article class="card"><img src="img/HordeNights_cover.jpg" alt="Horde Nights"><div class="b"><div class="meta"><b>v1.0.1</b> &middot; Gameplay</div><h3>Horde Nights</h3><p>Every 7th night a growing horde attacks your base: warning, waves, zombies that go for your walls and doors, clean-up at dawn.</p><div class="links"><a href="https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/tag/HordeNights-v1.0.1">GitHub</a></div></div></article></div></section>
+<section id="soon"><h2>On the way <small>work in progress, nothing to download yet</small></h2><div class="grid"><article class="card pending"><img src="img/MP_SurvivalSettings_cover.jpg" alt="Survival Settings"><div class="b"><div class="meta"><b>Coming soon</b> &middot; Gameplay / Quality of life</div><h3>Survival Settings</h3><p>Bag, container, fridge and vehicle capacity, stack sizes, spoil speed, generator fuel, XP and lockpicking: one preset or your own values.</p></div></article><article class="card pending"><img src="img/MegaManager_cover.jpg" alt="Mod Manager"><div class="b"><div class="meta"><b>Coming soon</b> &middot; Tools</div><h3>Mod Manager</h3><p>A Mods page on the main menu: every installed mod, on/off, settings, health check, and safe updates from GitHub.</p></div></article><article class="card pending"><img src="img/BetterInteractions_cover.jpg" alt="Better Interactions"><div class="b"><div class="meta"><b>Coming soon</b> &middot; User interface</div><h3>Better Interactions</h3><p>A cleaner look-at action list: selected action in amber with its key, dimmed actions with the reason, costs and times as short notes, progress on hold-E actions.</p></div></article><article class="card pending"><img src="img/MP_StashNearby_cover.jpg" alt="Stash Nearby"><div class="b"><div class="meta"><b>Coming soon</b> &middot; Quality of life</div><h3>Stash Nearby</h3><p>One key puts your items into nearby boxes that already hold the same item. Locked, starred, worn and hotbar items stay with you.</p></div></article></div><div style="height:24px"></div><div class="teasers"><article class="card"><img src="img/teaser_ui.jpg" alt="UI overhaul"><div class="b"><h3>UI overhaul</h3><p>New inventory and loot window with item groups, weapon modding, medical screen and HUD. Design preview.</p></div></article><article class="card"><img src="img/teaser_ui_weapon.jpg" alt="Weapon modding"><div class="b"><h3>Weapon modding</h3><p>Attach sights, grips and suppressors on a weapon screen with live stats. Design preview.</p></div></article><article class="card"><img src="img/teaser_firearms.jpg" alt="65 new firearms"><div class="b"><h3>65 new firearms</h3><p>Pistols, rifles, shotguns, SMGs and machine guns, each with fictional names and its own magazines. Work in progress.</p></div></article><article class="card"><img src="img/teaser_melee.jpg" alt="41 melee weapons"><div class="b"><h3>41 melee weapons</h3><p>Knives, machetes, axes, hammers and improvised weapons. Work in progress.</p></div></article><article class="card"><img src="img/teaser_defense.jpg" alt="Base defense"><div class="b"><h3>Base defense</h3><p>20 defenses: barricades, wire, spike boards, sentries and work lights, with visible damage. Work in progress.</p></div></article><article class="card textonly"><div class="b"><div class="meta">Design stage</div><h3>Vehicle upgrades</h3><p>Window guards, bull bars, roof racks and more, built to match the quality of the game's own vehicles. Pictures when they are good enough.</p></div></article></div></section>
+<section id="roadmap"><h2>Roadmap <small>December 2026 &middot; no dates promised</small></h2><div class="roadmap"><div class="col released"><h4>Out now</h4><div class="it"><b>Horde Nights</b><span>Every 7th night a growing horde attacks your base.</span></div></div><div class="col now"><h4>Working on it</h4><div class="it"><b>Survival Settings</b><span>Capacity, stacks, spoiling, fuel, XP: one preset or your own values. Small fix, then release.</span></div><div class="it"><b>Mod Manager</b><span>Mods page on the main menu: on/off, settings, health check, updates. Standalone release being packed.</span></div><div class="it"><b>Better Interactions</b><span>Cleaner look-at action list. Standalone release being finished.</span></div><div class="it"><b>UI overhaul</b><span>New inventory and loot window, weapon modding, medical screen, HUD.</span></div><div class="it"><b>Firearms: 65 new guns</b><span>Pistols to machine guns, each with its own magazines and handling.</span></div><div class="it"><b>Melee: 41 new weapons</b><span>Knives, machetes, axes, hammers and improvised weapons.</span></div><div class="it"><b>Weapon carry and new vehicles</b><span>Low-ready carry and fixes for the first new vehicle.</span></div></div><div class="col next"><h4>Up next</h4><div class="it"><b>Stash Nearby</b><span>One key sends your items to the nearby boxes that already hold them. In testing.</span></div><div class="it"><b>Base defense</b><span>20 defenses (barricades, wire, sentries, lights) that take damage and show it.</span></div><div class="it"><b>Vehicle upgrades</b><span>Window guards, bull bars, roof racks. Built to match the game&#x27;s own vehicles.</span></div><div class="it"><b>Stash: all containers view</b><span>See and sort every nearby container in one window.</span></div><div class="it"><b>In-game catalog</b><span>Browse and update DrBanjara mods from the Mods page.</span></div></div><div class="col later"><h4>Later</h4><div class="it"><b>Graphics Optimizer</b><span>Performance presets.</span></div><div class="it"><b>Archery</b><span>Bows and crossbows with their own mechanics.</span></div><div class="it"><b>More vehicles</b><span>More cars and trucks, game quality only.</span></div><div class="it"><b>Zombies</b><span>New zombie types and behaviour.</span></div></div></div></section>
+<section id="install"><h2>Install <small>about two minutes</small></h2><div class="steps">
+<div><b>Install UE4SS for VEIN</b><p>Get <a href="https://www.nexusmods.com/vein/mods/15">UE4SS Prepackaged for VEIN</a> and extract it into <code>VEIN\Vein\Binaries\Win64</code>.</p></div>
+<div><b>Extract the mod</b><p>Open the mod's zip and extract it into your VEIN game folder (the one with the <code>Vein</code> folder). It lands in <code>Vein\Binaries\Win64\ue4ss\Mods</code>.</p></div>
+<div><b>Play</b><p>Start the game. To remove a mod, delete its folder in <code>ue4ss\Mods</code>. Your saves are not changed.</p></div></div></section>
+</main>
+<footer><div class="wrap">DrBanjara's mods for VEIN. VEIN is a game by Ramjet Studios; these mods are not made or endorsed by them.
+Fonts: Oswald and Inter (SIL Open Font License). Source and releases: <a href="https://github.com/jeanphilippelavoie16-png/vein-megapack">https://github.com/jeanphilippelavoie16-png/vein-megapack</a>.</div></footer>
+</body></html>

@@ -1,0 +1,84 @@
+{
+  "id": "MP_SurvivalSettings",
+  "name": "DrBanjara's Survival Settings",
+  "author": "DrBanjara",
+  "description": "Bag, container, fridge and vehicle capacity, stack sizes, spoil speed, generator fuel, XP and lockpicking: one preset or your own values.",
+  "version": "0.2.0",
+  "game_versions": [
+    "0.026"
+  ],
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.0/MP_SurvivalSettings-0.2.0.mm.zip",
+  "sha256": "4b9f9f5b820110658e61da8f3d6d2564b273334584014367480ccec7d2fb3f9b",
+  "size": 20749,
+  "released": "2026-12-21",
+  "keep": [
+    "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/Scripts/config.lua",
+    "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/data/"
+  ],
+  "changelog": [
+    {
+      "version": "0.2.0",
+      "date": "2026-12-20",
+      "changes": [
+        "Values applied the moment you aim at a box, vehicle or generator",
+        "Lockpick and generator defaults patched"
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-12-20",
+      "changes": [
+        "First version"
+      ]
+    }
+  ],
+  "x_release": {
+    "status": "hold",
+    "status_note": "Preset bug found in game 2026-12-21 (choosing a preset does not fill the sliders). Package again from 0.2.1 when the fix lands (set version + src).",
+    "nexus_dir": "MP_SurvivalSettings",
+    "sha1": "bafd0980867e9714e5a64cd30c2c3bd2997f174f",
+    "github_tag": "MP_SurvivalSettings-v0.2.0",
+    "assets": {
+      "mm_update_zip": {
+        "file": "MP_SurvivalSettings-0.2.0.mm.zip",
+        "size": 20749,
+        "sha1": "bafd0980867e9714e5a64cd30c2c3bd2997f174f",
+        "sha256": "4b9f9f5b820110658e61da8f3d6d2564b273334584014367480ccec7d2fb3f9b"
+      },
+      "manual_zip": {
+        "file": "MP_SurvivalSettings-0.2.0.zip",
+        "size": 20799,
+        "sha1": "62063b9b59b6be7ef7d200eab6435c2a1e838c1f",
+        "sha256": "9e848c94850f89f65ce6f6d89cdc7c63f626c1af8e7de5eb1cc0f8596bec852c"
+      }
+    },
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.0/MP_SurvivalSettings-0.2.0.zip",
+    "files": [
+      {
+        "path": "Scripts/config.lua",
+        "size": 2336,
+        "sha1": "9a63ef0ca2d3ac1c0d88071c3e04c9a7d4910ecc"
+      },
+      {
+        "path": "Scripts/main.lua",
+        "size": 48567,
+        "sha1": "0e6527280b52fde9d09313fa130aee1df12765e8"
+      },
+      {
+        "path": "Scripts/megamanager/api.lua",
+        "size": 5904,
+        "sha1": "3887c7b93fba7f6fbdfd97822f43c26dad3cea6b"
+      },
+      {
+        "path": "enabled.txt",
+        "size": 0,
+        "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+      },
+      {
+        "path": "modinfo.lua",
+        "size": 10044,
+        "sha1": "f5c6a844b7d61bf15bc9446c627e82e387b8c7c0"
+      }
+    ]
+  }
+}
