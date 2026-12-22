@@ -3,19 +3,37 @@
   "name": "DrBanjara's Mod Manager",
   "author": "DrBanjara",
   "description": "A Mods page on the main menu: every installed mod, on/off, settings, health check, and safe updates from GitHub.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "game_versions": [
     "0.026"
   ],
-  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.2.0/MegaManager-1.2.0.mm.zip",
-  "sha256": "9454866852ca17aea2ddc4844480b8595b8d8177030e226b11ea0b6d45a11f08",
-  "size": 7396958,
-  "released": "2026-12-21",
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.3.0/MegaManager-1.3.0.mm.zip",
+  "sha256": "a60f8f1b7fbefe7ad270d7d4261b1262ab4f5971f4e1453522582acece82f671",
+  "size": 7401792,
+  "released": "2026-12-22",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/MegaManager/config.lua",
     "Binaries/Win64/ue4ss/Mods/MegaManager/megamanager_config.lua"
   ],
   "changelog": [
+    {
+      "version": "1.3.0",
+      "date": "2026-12-22",
+      "changes": [
+        "Mods that need other mods: each mod shows what it requires and what is optional (with what it adds), and whether each one is on, off or not installed",
+        "Turning on a mod whose required mods are off asks first and turns them on too; a missing one is named with a link to its page",
+        "Turning off a mod lists the mods that need it (Needed by) or use it (Used by) before anything changes",
+        "Console: mm deps"
+      ]
+    },
+    {
+      "version": "1.2.1",
+      "date": "2026-12-21",
+      "changes": [
+        "English text throughout",
+        "Fix: mm selftest checks the widgets the Mods page really uses (no false NOT LOADED line)"
+      ]
+    },
     {
       "version": "1.2.0",
       "date": "2026-12-21",
@@ -57,37 +75,37 @@
   ],
   "x_release": {
     "status": "ready",
-    "status_note": "1.2.0 installed 2026-12-21, not tested in game yet. Nexus build (no mp_native.dll, Repo/FeedUrl = off) needs no Nexus approval; the GitHub build (DLL + feed) should get Nexus staff OK before it is linked from Nexus (FEED_CATALOG.md section 4).",
+    "status_note": "",
     "nexus_dir": "MegaManager",
-    "sha1": "5af275ab18693c51a86d1df185c007624ab27439",
-    "github_tag": "MegaManager-v1.2.0",
+    "sha1": "39057efb496e8afe382560cd131610fdcea038e9",
+    "github_tag": "MegaManager-v1.3.0",
     "assets": {
       "mm_update_zip": {
-        "file": "MegaManager-1.2.0.mm.zip",
-        "size": 7396958,
-        "sha1": "5af275ab18693c51a86d1df185c007624ab27439",
-        "sha256": "9454866852ca17aea2ddc4844480b8595b8d8177030e226b11ea0b6d45a11f08"
+        "file": "MegaManager-1.3.0.mm.zip",
+        "size": 7401792,
+        "sha1": "39057efb496e8afe382560cd131610fdcea038e9",
+        "sha256": "a60f8f1b7fbefe7ad270d7d4261b1262ab4f5971f4e1453522582acece82f671"
       },
       "manual_zip": {
-        "file": "MegaManager-1.2.0.zip",
-        "size": 7290099,
-        "sha1": "db1a9403fd9f8d9c2eb13a743073501c99e3f0ca",
-        "sha256": "247d1fa00d57e8901abf157aa59e2680c394a8db0c60df0649d2bbac2b5884d0"
+        "file": "MegaManager-1.3.0.zip",
+        "size": 7401912,
+        "sha1": "97acbdd3ac0ca78239373269ee6dca5e01a78265",
+        "sha256": "a011ebdff11ae5f66dbe338abd4024dc0d6221106562bbcea6aff366114c262b"
       },
       "github_full_zip": {
-        "file": "MegaManager-1.2.0-full.zip",
-        "size": 7397178,
-        "sha1": "7a631d5ed26002bc024e63fe18252da18f2ca798",
-        "sha256": "9ffb04defd193a7f2ad48551b14152f2cd5eb8aee514a49b2312152fc44ef04e"
+        "file": "MegaManager-1.3.0-full.zip",
+        "size": 7402012,
+        "sha1": "386241afab13dc007ad56dd184ac76ca9f91c3c7",
+        "sha256": "2167bc073e3c446d423cca353f44ad3a3d321d8277b38c6be36768728697d177"
       }
     },
-    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.2.0/MegaManager-1.2.0-full.zip",
-    "nexus_main_file": "MegaManager-1.2.0.zip",
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.3.0/MegaManager-1.3.0-full.zip",
+    "nexus_main_file": "MegaManager-1.3.0.zip",
     "files": [
       {
         "path": "Scripts/main.lua",
-        "size": 9619,
-        "sha1": "f2f3cf55fd770c6149bfdb5ab753a69e55c0e9f5"
+        "size": 11535,
+        "sha1": "9cfc7fab7009e01a3d26d25953a9a5e9c7de9581"
       },
       {
         "path": "Scripts/mm/apply.lua",
@@ -101,8 +119,8 @@
       },
       {
         "path": "Scripts/mm/core.lua",
-        "size": 26045,
-        "sha1": "cc538e2d0218fca01e74facdda55b1c7509d7f7e"
+        "size": 30393,
+        "sha1": "05b2efce1b14870138cd10d2ae46bbb736c7970f"
       },
       {
         "path": "Scripts/mm/health.lua",
@@ -136,8 +154,8 @@
       },
       {
         "path": "Scripts/mm/ui.lua",
-        "size": 80400,
-        "sha1": "1c9e01dd5d36e9a80c69c6a17f75e4f87175be8d"
+        "size": 91232,
+        "sha1": "e9443d311fc506dfb4c2e43d6a3c40b35eaf56de"
       },
       {
         "path": "Scripts/mm/updates.lua",
@@ -171,8 +189,8 @@
       },
       {
         "path": "modinfo.lua",
-        "size": 3825,
-        "sha1": "93bf167fd9ffc58d057fb325431a54835e0c3628"
+        "size": 4483,
+        "sha1": "adaf1e83a4dab1ed6a0eb859633d21805ce874b6"
       },
       {
         "path": "native/mp_native.dll",

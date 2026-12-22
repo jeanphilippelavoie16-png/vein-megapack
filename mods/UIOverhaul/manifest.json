@@ -1,0 +1,127 @@
+{
+  "id": "UIOverhaul",
+  "name": "DrBanjara's UI Overhaul",
+  "author": "DrBanjara",
+  "description": "A new Tab inventory and loot window: items grouped by type, filters, search, weights, nearby containers in one list, and a Modify screen for guns.",
+  "version": "0.1.0",
+  "game_versions": [
+    "0.026"
+  ],
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/UIOverhaul-v0.1.0/UIOverhaul-0.1.0.mm.zip",
+  "sha256": "335bffd8ce4edf5f5ad4a48211211eee9e889912b90a7329b73275f2c9266e92",
+  "size": 903930,
+  "released": "2026-12-22",
+  "keep": [
+    "Binaries/Win64/ue4ss/Mods/UIOverhaul/Scripts/config.lua"
+  ],
+  "changelog": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-22",
+      "changes": [
+        "First public version: Tab inventory (Equipment, Medical, Crafting tabs), loot window with the Nearby list, Modify screen for guns, HUD health card, favourites"
+      ]
+    }
+  ],
+  "x_release": {
+    "status": "ready",
+    "status_note": "",
+    "nexus_dir": "UIOverhaul",
+    "sha1": "436d7711d0067824cd23ec522a42d7019208d57e",
+    "github_tag": "UIOverhaul-v0.1.0",
+    "assets": {
+      "mm_update_zip": {
+        "file": "UIOverhaul-0.1.0.mm.zip",
+        "size": 903930,
+        "sha1": "436d7711d0067824cd23ec522a42d7019208d57e",
+        "sha256": "335bffd8ce4edf5f5ad4a48211211eee9e889912b90a7329b73275f2c9266e92"
+      },
+      "manual_zip": {
+        "file": "UIOverhaul-0.1.0.zip",
+        "size": 904070,
+        "sha1": "42e18631d489f5f110edaa3bf9ce6ea3b6881f2f",
+        "sha256": "6e675b1b6268ad929770bb3acfd3f8c53332b4cbb344dd6c205b1fdf5f608b33"
+      },
+      "github_full_zip": {
+        "file": "UIOverhaul-0.1.0.zip",
+        "size": 904070,
+        "sha1": "42e18631d489f5f110edaa3bf9ce6ea3b6881f2f",
+        "sha256": "6e675b1b6268ad929770bb3acfd3f8c53332b4cbb344dd6c205b1fdf5f608b33"
+      }
+    },
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/UIOverhaul-v0.1.0/UIOverhaul-0.1.0.zip",
+    "nexus_main_file": "UIOverhaul-0.1.0.zip",
+    "files": [
+      {
+        "path": "Scripts/config.lua",
+        "size": 1582,
+        "sha1": "cb58f9a21b2d434b0eeee29cea17b20ba1b6e65a"
+      },
+      {
+        "path": "Scripts/main.lua",
+        "size": 3391,
+        "sha1": "1027ba5fc1c8a2be24e2a753d68460223f8ce21d"
+      },
+      {
+        "path": "Scripts/ui_v3_equip.lua",
+        "size": 22816,
+        "sha1": "7b10081ce213dd66436997ec9e4e4f3d2ef1651f"
+      },
+      {
+        "path": "Scripts/ui_v3_gunsmith.lua",
+        "size": 31694,
+        "sha1": "54314a91b8103049424af6daf973dfd351fa544f"
+      },
+      {
+        "path": "Scripts/ui_v3_health.lua",
+        "size": 19068,
+        "sha1": "8309bcce8214f21c0cb79217968a55fddd30006d"
+      },
+      {
+        "path": "Scripts/ui_v3_inventory.lua",
+        "size": 87633,
+        "sha1": "cf4efea7b3c60b99c041432855749ced1f90a193"
+      },
+      {
+        "path": "Scripts/ui_v3_loot.lua",
+        "size": 11592,
+        "sha1": "cb037ae859ff8cd07d6aca82f7e956323a2ed3b7"
+      },
+      {
+        "path": "Scripts/ui_v3_medical.lua",
+        "size": 19206,
+        "sha1": "52b25091d3abce3ed9a442b324bc95ef02f36843"
+      },
+      {
+        "path": "cover.png",
+        "size": 278038,
+        "sha1": "b1438d0b6f452a49d5befe18a6fc06f395844d1c"
+      },
+      {
+        "path": "enabled.txt",
+        "size": 0,
+        "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+      },
+      {
+        "path": "modinfo.lua",
+        "size": 3394,
+        "sha1": "b68605f381304c88d0454411958abf62ffda2146"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/UIOverhaul_P.pak",
+        "size": 339,
+        "sha1": "6eec5c9120da1cdd818d571379e476b70facd237"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/UIOverhaul_P.ucas",
+        "size": 654304,
+        "sha1": "9691d06e0b5381471e88f8e596436c79603ce8db"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/UIOverhaul_P.utoc",
+        "size": 7361,
+        "sha1": "bfbaed4dd0cb88d7df33ab69c15b842b28b7e8a5"
+      }
+    ]
+  }
+}

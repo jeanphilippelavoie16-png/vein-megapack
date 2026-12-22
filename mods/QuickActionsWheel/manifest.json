@@ -2,19 +2,27 @@
   "id": "QuickActionsWheel",
   "name": "DrBanjara's Better Interactions",
   "author": "DrBanjara",
-  "description": "A cleaner look-at action list: selected action in amber with its key, dimmed actions with the reason, costs and times as short notes, progress on hold-E actions.",
-  "version": "1.1.0",
+  "description": "A cleaner look-at action list: selected action in amber with its key, dimmed actions show why when selected, costs and times as short notes, progress on hold-E actions.",
+  "version": "1.1.1",
   "game_versions": [
     "0.026"
   ],
-  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.0/BetterInteractions-1.1.0.mm.zip",
-  "sha256": "b80ff81fba77e679f9404d761abfebfd30b8de7165664af00430ba5ddd237374",
-  "size": 264667,
-  "released": "2026-12-21",
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.1/BetterInteractions-1.1.1.mm.zip",
+  "sha256": "b4d1e9d57cf5546565075a7feee7d042f821352fd7936ee6767ea9d753a61ded",
+  "size": 266049,
+  "released": "2026-12-22",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/QuickActionsWheel/Scripts/config.lua"
   ],
   "changelog": [
+    {
+      "version": "1.1.1",
+      "date": "2026-12-22",
+      "changes": [
+        "Performance: the list finds the game's own list directly (no more object scan every 10 seconds, also on the main menu)",
+        "Steps aside while DrBanjara's Quick Wheel is open"
+      ]
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-21",
@@ -32,32 +40,32 @@
   ],
   "x_release": {
     "status": "ready",
-    "status_note": "Standalone package (QuickActionsWheel_P pak + loader) installed for the pre-Nexus test (CHECKLIST_NEXUS_TEST.md).",
+    "status_note": "",
     "nexus_dir": "BetterInteractions",
-    "sha1": "f1b53f2cd5a125c422a46d5a76ec27892113e087",
-    "github_tag": "BetterInteractions-v1.1.0",
+    "sha1": "8df1629b90aaf8a12ba63b26c2cd2eb929a08630",
+    "github_tag": "BetterInteractions-v1.1.1",
     "assets": {
       "mm_update_zip": {
-        "file": "BetterInteractions-1.1.0.mm.zip",
-        "size": 264667,
-        "sha1": "f1b53f2cd5a125c422a46d5a76ec27892113e087",
-        "sha256": "b80ff81fba77e679f9404d761abfebfd30b8de7165664af00430ba5ddd237374"
+        "file": "BetterInteractions-1.1.1.mm.zip",
+        "size": 266049,
+        "sha1": "8df1629b90aaf8a12ba63b26c2cd2eb929a08630",
+        "sha256": "b4d1e9d57cf5546565075a7feee7d042f821352fd7936ee6767ea9d753a61ded"
       },
       "manual_zip": {
-        "file": "BetterInteractions-1.1.0.zip",
-        "size": 264757,
-        "sha1": "7d65f280421e21ecf127422de663f65492593e7c",
-        "sha256": "ac74cf9c3461df923449fda1f9fb8a6ba2ca31ef09e652afd01ac0c1d4b62b11"
+        "file": "BetterInteractions-1.1.1.zip",
+        "size": 266139,
+        "sha1": "90d5f2bffff9d373d512224397ab8554f67d6caa",
+        "sha256": "b366a397eecffd0922f5d64403a6c8899b68f3a20df3623caefeefaf72e471fb"
       },
       "github_full_zip": {
-        "file": "BetterInteractions-1.1.0.zip",
-        "size": 264757,
-        "sha1": "7d65f280421e21ecf127422de663f65492593e7c",
-        "sha256": "ac74cf9c3461df923449fda1f9fb8a6ba2ca31ef09e652afd01ac0c1d4b62b11"
+        "file": "BetterInteractions-1.1.1.zip",
+        "size": 266139,
+        "sha1": "90d5f2bffff9d373d512224397ab8554f67d6caa",
+        "sha256": "b366a397eecffd0922f5d64403a6c8899b68f3a20df3623caefeefaf72e471fb"
       }
     },
-    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.0/BetterInteractions-1.1.0.zip",
-    "nexus_main_file": "BetterInteractions-1.1.0.zip",
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.1/BetterInteractions-1.1.1.zip",
+    "nexus_main_file": "BetterInteractions-1.1.1.zip",
     "files": [
       {
         "path": "Scripts/config.lua",
@@ -71,8 +79,8 @@
       },
       {
         "path": "Scripts/uselist.lua",
-        "size": 24131,
-        "sha1": "21f2ca8c73cb47af6e2dbab7b3f188f5d567d33d"
+        "size": 27863,
+        "sha1": "5e71b8d4e8c6c1680a6199bf885be5ad4c2fd680"
       },
       {
         "path": "cover.png",
@@ -86,8 +94,8 @@
       },
       {
         "path": "modinfo.lua",
-        "size": 1586,
-        "sha1": "16d2dd0b55537e6d541477b3714018615778a2c0"
+        "size": 1800,
+        "sha1": "85e73fcf031fff5865782e5ccf92c4d612e5f157"
       },
       {
         "path": "../../../../../Content/Paks/~mods/QuickActionsWheel_P.pak",

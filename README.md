@@ -5,11 +5,15 @@ Downloads are on the [Releases](https://github.com/jeanphilippelavoie16-png/vein
 
 | Mod | Version | Status |
 |---|---|---|
-| [DrBanjara's Horde Nights](mods/HordeNights/README.md) | 1.0.2 | ready |
-| [DrBanjara's Survival Settings](mods/MP_SurvivalSettings/README.md) | 0.2.1 | ready |
-| [DrBanjara's Stash Nearby](mods/MP_StashNearby/README.md) | 0.2.1 | hold |
-| [DrBanjara's Mod Manager](mods/MegaManager/README.md) | 1.2.0 | ready |
-| [DrBanjara's Better Interactions](mods/QuickActionsWheel/README.md) | 1.1.0 | ready |
+| [DrBanjara's Horde Nights](mods/HordeNights/README.md) | 1.0.5 | ready |
+| [DrBanjara's Survival Settings](mods/MP_SurvivalSettings/README.md) | 0.2.3 | ready |
+| [DrBanjara's Stash Nearby](mods/MP_StashNearby/README.md) | 0.3.0 | ready |
+| [DrBanjara's Mod Manager](mods/MegaManager/README.md) | 1.3.0 | ready |
+| [DrBanjara's Better Interactions](mods/QuickActionsWheel/README.md) | 1.1.1 | ready |
+| [DrBanjara's Pack & Haul](mods/PackAndHaul/README.md) | 0.1.0 | ready |
+| [DrBanjara's Frontline Kit](mods/FrontlineKit/README.md) | 0.1.0 | ready |
+| [DrBanjara's UI Overhaul](mods/UIOverhaul/README.md) | 0.1.0 | ready |
+| [DrBanjara's Quick Wheel](mods/QuickWheel/README.md) | 0.2.1 | ready |
 
 `ready` = released. `hold` / `blocked` = coming, not downloadable yet.
 

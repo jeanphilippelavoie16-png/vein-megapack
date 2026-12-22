@@ -1,0 +1,137 @@
+{
+  "id": "FrontlineKit",
+  "name": "DrBanjara's Frontline Kit",
+  "author": "DrBanjara",
+  "description": "Plate carrier, high-cut helmet, NV-14 night vision, combat shirt and pants: crafted at the workbench or found in military places.",
+  "version": "0.1.0",
+  "game_versions": [
+    "0.026"
+  ],
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/FrontlineKit-v0.1.0/FrontlineKit-0.1.0.mm.zip",
+  "sha256": "643f07e05bed6ced3bd9f0e1a70fa889e8608a733d99e7ffdefbffd7c3106fca",
+  "size": 72713647,
+  "released": "2026-12-22",
+  "keep": [
+    "Binaries/Win64/ue4ss/Mods/FrontlineKit/Scripts/config.lua"
+  ],
+  "changelog": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-22",
+      "changes": [
+        "First version: plate carrier, high-cut helmet, helmet with night vision, NV-14 module, combat shirt and pants",
+        "Workbench recipes; the plate carrier and helmet need their schematic or Crafting 25; the NV-14 is a very rare find",
+        "Own world loot built in: no other mod needed"
+      ]
+    }
+  ],
+  "allow_native": [
+    "Binaries/Win64/ue4ss/Mods/FrontlineKit/native/mp_native.dll"
+  ],
+  "x_release": {
+    "status": "ready",
+    "status_note": "",
+    "nexus_dir": "FrontlineKit",
+    "sha1": "e44dd669494a66e4ed9c0b904e91ba1b022ff708",
+    "github_tag": "FrontlineKit-v0.1.0",
+    "assets": {
+      "mm_update_zip": {
+        "file": "FrontlineKit-0.1.0.mm.zip",
+        "size": 72713647,
+        "sha1": "e44dd669494a66e4ed9c0b904e91ba1b022ff708",
+        "sha256": "643f07e05bed6ced3bd9f0e1a70fa889e8608a733d99e7ffdefbffd7c3106fca"
+      },
+      "manual_zip": {
+        "file": "FrontlineKit-0.1.0.zip",
+        "size": 72713797,
+        "sha1": "6533a92d3658a53be4da46830fd98f322b137764",
+        "sha256": "16bb791f536245f50cd94a624dfc4aeea225b5269295ac76f8c161e076e7e671"
+      },
+      "github_full_zip": {
+        "file": "FrontlineKit-0.1.0.zip",
+        "size": 72713797,
+        "sha1": "6533a92d3658a53be4da46830fd98f322b137764",
+        "sha256": "16bb791f536245f50cd94a624dfc4aeea225b5269295ac76f8c161e076e7e671"
+      }
+    },
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/FrontlineKit-v0.1.0/FrontlineKit-0.1.0.zip",
+    "nexus_main_file": "FrontlineKit-0.1.0.zip",
+    "files": [
+      {
+        "path": "Scripts/config.lua",
+        "size": 758,
+        "sha1": "66a8cf735adf5c59d66c40bf2e803cda9448bec9"
+      },
+      {
+        "path": "Scripts/fk_data.lua",
+        "size": 1742,
+        "sha1": "4746be305592e38d95d4860d8438ef788b555f28"
+      },
+      {
+        "path": "Scripts/lootlib/engine.lua",
+        "size": 44523,
+        "sha1": "f6c184c7642fb00ee074f11d7917bf1ef5e057bc"
+      },
+      {
+        "path": "Scripts/lootlib/lootlib.lua",
+        "size": 8655,
+        "sha1": "5dc3d60b72858fcf8ded4142782600b140689a7a"
+      },
+      {
+        "path": "Scripts/lootlib/paths.lua",
+        "size": 73064,
+        "sha1": "f6e10e2e5c14f1140e93cbde9efc54936e1535be"
+      },
+      {
+        "path": "Scripts/main.lua",
+        "size": 20755,
+        "sha1": "6d251f590cfe0ca1ecb21d569aa4b58d92f84de6"
+      },
+      {
+        "path": "cover.png",
+        "size": 205686,
+        "sha1": "2bec7032601a35886e06088c6cf75982f245c279"
+      },
+      {
+        "path": "enabled.txt",
+        "size": 0,
+        "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+      },
+      {
+        "path": "loot.lua",
+        "size": 3080,
+        "sha1": "939a05e69a133972ecc0315f8ba7c25f4f669903"
+      },
+      {
+        "path": "modinfo.lua",
+        "size": 3868,
+        "sha1": "c3f0a7789013842e62730e7ce786ef1e936b0f6a"
+      },
+      {
+        "path": "native/mp_native.cfg",
+        "size": 470,
+        "sha1": "21a88dcbb94dca56d1b3d352d7e4b4339c9b9625"
+      },
+      {
+        "path": "native/mp_native.dll",
+        "size": 176128,
+        "sha1": "7954aee9b506eb3d21787ef86bc000f455e23dc1"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/FrontlineKit_P.pak",
+        "size": 8451,
+        "sha1": "230b88027df045fe567180e6b9c4c105d99c47c6"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/FrontlineKit_P.ucas",
+        "size": 73595328,
+        "sha1": "b84d3f1d7fdc9e0db3a1d211b5becaf3d25063bb"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/FrontlineKit_P.utoc",
+        "size": 48117,
+        "sha1": "9791fdefe91c8eec00fe7798e7679e2bd933257c"
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T19:00:06Z",
+  "generated": "2026-12-22T18:47:23Z",
   "repo": "jeanphilippelavoie16-png/vein-megapack",
   "author": "DrBanjara",
   "mods": [
@@ -9,18 +9,42 @@
       "name": "DrBanjara's Horde Nights",
       "author": "DrBanjara",
       "description": "Every 7th night a growing horde attacks your base: warning, waves, zombies that go for your walls and doors, clean-up at dawn.",
-      "version": "1.0.2",
+      "version": "1.0.5",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/HordeNights-v1.0.2/HordeNights-1.0.2.mm.zip",
-      "sha256": "eb179162dc80f793d8809ea687d63e27cde74e550b8405134c7fe8bce263b06a",
-      "size": 15654,
-      "released": "2026-12-21",
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/HordeNights-v1.0.5/HordeNights-1.0.5.mm.zip",
+      "sha256": "8fe0cf9054552e00d8d1d66b09e50fec32eb8dc03c32439689dac054ac2eccce",
+      "size": 20487,
+      "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/HordeNights/Scripts/config.lua"
       ],
       "changelog": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-22",
+          "changes": [
+            "Performance: no more hitch every 6 seconds during horde nights (zombies are found with a fast engine query instead of scanning every game object)",
+            "New setting Most zombies alive (default 30): caps the zombies alive at once during a horde night"
+          ]
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-12-22",
+          "changes": [
+            "Performance: removed the periodic stutter during horde nights (at most one object scan per second, work split into small slices, bases and walls read at the start and after building)",
+            "Performance: no more object scan every 5 seconds on the main menu (the world is looked up only after loading)",
+            "Zombies are steered every 6 s (was 3 s)"
+          ]
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-12-21",
+          "changes": [
+            "Performance: no more small hitch every 5 seconds (players are read from the game state, no object walk)"
+          ]
+        },
         {
           "version": "1.0.2",
           "date": "2026-12-21",
@@ -46,42 +70,42 @@
       ],
       "x_release": {
         "status": "ready",
-        "status_note": "1.0.1 (test keys moved to Ctrl+F8 / Ctrl+F9) not tested in game yet. Set status ready after the test.",
+        "status_note": "",
         "nexus_dir": "HordeNights",
-        "sha1": "0653b63c05bd5e768119643a4f7d46f1a9d42159",
-        "github_tag": "HordeNights-v1.0.2",
+        "sha1": "1ba078b706a8ddf27bb0c5d4b68c87bfe09aa963",
+        "github_tag": "HordeNights-v1.0.5",
         "assets": {
           "mm_update_zip": {
-            "file": "HordeNights-1.0.2.mm.zip",
-            "size": 15654,
-            "sha1": "0653b63c05bd5e768119643a4f7d46f1a9d42159",
-            "sha256": "eb179162dc80f793d8809ea687d63e27cde74e550b8405134c7fe8bce263b06a"
+            "file": "HordeNights-1.0.5.mm.zip",
+            "size": 20487,
+            "sha1": "1ba078b706a8ddf27bb0c5d4b68c87bfe09aa963",
+            "sha256": "8fe0cf9054552e00d8d1d66b09e50fec32eb8dc03c32439689dac054ac2eccce"
           },
           "manual_zip": {
-            "file": "HordeNights-1.0.2.zip",
-            "size": 15694,
-            "sha1": "d53a6d1e111e3930c68bed476a12906df435a712",
-            "sha256": "f306274c51252e3a76146324d8a637475d0feb268c74cc0cfd1cda098d0cce48"
+            "file": "HordeNights-1.0.5.zip",
+            "size": 20527,
+            "sha1": "023c91dd91d6e9608ac2348d9e4ebc0ad5fac15f",
+            "sha256": "486e7a7ddc24b6caa9fe43cf63a2a6174c04267cef43e2fcde481e2643a1a4ee"
           },
           "github_full_zip": {
-            "file": "HordeNights-1.0.2.zip",
-            "size": 15694,
-            "sha1": "d53a6d1e111e3930c68bed476a12906df435a712",
-            "sha256": "f306274c51252e3a76146324d8a637475d0feb268c74cc0cfd1cda098d0cce48"
+            "file": "HordeNights-1.0.5.zip",
+            "size": 20527,
+            "sha1": "023c91dd91d6e9608ac2348d9e4ebc0ad5fac15f",
+            "sha256": "486e7a7ddc24b6caa9fe43cf63a2a6174c04267cef43e2fcde481e2643a1a4ee"
           }
         },
-        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/HordeNights-v1.0.2/HordeNights-1.0.2.zip",
-        "nexus_main_file": "HordeNights-1.0.2.zip",
+        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/HordeNights-v1.0.5/HordeNights-1.0.5.zip",
+        "nexus_main_file": "HordeNights-1.0.5.zip",
         "files": [
           {
             "path": "Scripts/config.lua",
-            "size": 4041,
-            "sha1": "bf87575a0653cda4f3ac76e10dbd11c28c120bfb"
+            "size": 4198,
+            "sha1": "4b08eefc6e81028eeda1ceaa79ebf1c6583377d6"
           },
           {
             "path": "Scripts/main.lua",
-            "size": 34768,
-            "sha1": "3e7d252ce835d50a67f17d9b5e31f8f9f2c97404"
+            "size": 49372,
+            "sha1": "a707abdb2ef34ea88440e1b4f4a640eff4d99192"
           },
           {
             "path": "enabled.txt",
@@ -90,8 +114,8 @@
           },
           {
             "path": "modinfo.lua",
-            "size": 13003,
-            "sha1": "94da9c7f47194fa527852278f357975a364fbf31"
+            "size": 14144,
+            "sha1": "4afb43ec976c97f3a187923c6b259242dd20295f"
           }
         ]
       }
@@ -101,19 +125,35 @@
       "name": "DrBanjara's Survival Settings",
       "author": "DrBanjara",
       "description": "Bag, container, fridge and vehicle capacity, stack sizes, spoil speed, generator fuel, XP and lockpicking: one preset or your own values.",
-      "version": "0.2.1",
+      "version": "0.2.3",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.1/MP_SurvivalSettings-0.2.1.mm.zip",
-      "sha256": "7c640cb3fa72b808b552b3261a57a9fd497f9108256b90df8a67e7dbf92201ee",
-      "size": 21846,
-      "released": "2026-12-21",
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.3/MP_SurvivalSettings-0.2.3.mm.zip",
+      "sha256": "0afe3ec332af0e7c93f6864e051fe1604ca42f91ffe913f1df3fd9e40c4a2ebf",
+      "size": 24086,
+      "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/Scripts/config.lua",
         "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/data/"
       ],
       "changelog": [
+        {
+          "version": "0.2.3",
+          "date": "2026-12-22",
+          "changes": [
+            "Performance: no more object scan every 2 seconds on the main menu while waiting for a world",
+            "Applying settings no longer freezes the game for a moment (world objects are looked up once per world)"
+          ]
+        },
+        {
+          "version": "0.2.2",
+          "date": "2026-12-21",
+          "changes": [
+            "Performance: no more hitch every minute (the safety check is off by default, new Safety check setting)",
+            "No more freeze after loading a world (boxes and generators are done in small slices)"
+          ]
+        },
         {
           "version": "0.2.1",
           "date": "2026-12-21",
@@ -140,42 +180,42 @@
       ],
       "x_release": {
         "status": "ready",
-        "status_note": "0.2.1 installed for the pre-Nexus test (CHECKLIST_NEXUS_TEST.md). Publish only after the user passes it.",
+        "status_note": "",
         "nexus_dir": "MP_SurvivalSettings",
-        "sha1": "4fb0d53144e3e9f19f9a356b7007d91f80f188b5",
-        "github_tag": "MP_SurvivalSettings-v0.2.1",
+        "sha1": "9489a00f142d16e54aeb82966e2570cbfd073b7d",
+        "github_tag": "MP_SurvivalSettings-v0.2.3",
         "assets": {
           "mm_update_zip": {
-            "file": "MP_SurvivalSettings-0.2.1.mm.zip",
-            "size": 21846,
-            "sha1": "4fb0d53144e3e9f19f9a356b7007d91f80f188b5",
-            "sha256": "7c640cb3fa72b808b552b3261a57a9fd497f9108256b90df8a67e7dbf92201ee"
+            "file": "MP_SurvivalSettings-0.2.3.mm.zip",
+            "size": 24086,
+            "sha1": "9489a00f142d16e54aeb82966e2570cbfd073b7d",
+            "sha256": "0afe3ec332af0e7c93f6864e051fe1604ca42f91ffe913f1df3fd9e40c4a2ebf"
           },
           "manual_zip": {
-            "file": "MP_SurvivalSettings-0.2.1.zip",
-            "size": 21896,
-            "sha1": "9d5105964dd36ad6686eb6c6abdd21fb2e16a496",
-            "sha256": "21934dfa3da24bde0dbb369a66d092f1ebf2732fe8bab0275a93eda49e1650c1"
+            "file": "MP_SurvivalSettings-0.2.3.zip",
+            "size": 24136,
+            "sha1": "66775fe4003f935e7531b32e15fb7483448ca6f6",
+            "sha256": "ec94fbb7d8bf23c0ce61355fc1aa641a06273f46b2726e684da75ca20725c1fd"
           },
           "github_full_zip": {
-            "file": "MP_SurvivalSettings-0.2.1.zip",
-            "size": 21896,
-            "sha1": "9d5105964dd36ad6686eb6c6abdd21fb2e16a496",
-            "sha256": "21934dfa3da24bde0dbb369a66d092f1ebf2732fe8bab0275a93eda49e1650c1"
+            "file": "MP_SurvivalSettings-0.2.3.zip",
+            "size": 24136,
+            "sha1": "66775fe4003f935e7531b32e15fb7483448ca6f6",
+            "sha256": "ec94fbb7d8bf23c0ce61355fc1aa641a06273f46b2726e684da75ca20725c1fd"
           }
         },
-        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.1/MP_SurvivalSettings-0.2.1.zip",
-        "nexus_main_file": "MP_SurvivalSettings-0.2.1.zip",
+        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.3/MP_SurvivalSettings-0.2.3.zip",
+        "nexus_main_file": "MP_SurvivalSettings-0.2.3.zip",
         "files": [
           {
             "path": "Scripts/config.lua",
-            "size": 2524,
-            "sha1": "fa23721910fb64cd8ee9ebe1b14822ff62f6b198"
+            "size": 2666,
+            "sha1": "37eb016bedbff8a516a9ae5a40077c4b5b3016ce"
           },
           {
             "path": "Scripts/main.lua",
-            "size": 49802,
-            "sha1": "f7c58d675abb73cbaaf810d186f813a8fedacaa0"
+            "size": 55776,
+            "sha1": "e5230e3bd240637e6618ea1ad6cbd8cc73a3699e"
           },
           {
             "path": "Scripts/megamanager/api.lua",
@@ -189,8 +229,8 @@
           },
           {
             "path": "modinfo.lua",
-            "size": 10897,
-            "sha1": "3b4527cdd7a870f0d4f06f4c6b8240f43c626a66"
+            "size": 11785,
+            "sha1": "abdb7a37eb368d035f3461db2befa8603751a450"
           }
         ]
       }
@@ -199,19 +239,32 @@
       "id": "MP_StashNearby",
       "name": "DrBanjara's Stash Nearby",
       "author": "DrBanjara",
-      "description": "One key puts your items into nearby boxes that already hold the same item. Locked, starred, worn and hotbar items stay with you.",
-      "version": "0.2.1",
+      "description": "One key puts your items away in every container around you: same item first, then same category. Locked containers are never touched; starred items stay with you.",
+      "version": "0.3.0",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.1/MP_StashNearby-0.2.1.mm.zip",
-      "sha256": "8b5dd53fdb4502cf15207bcfe1e819698ab28e8560782bcdf10ee17ef21ebd7b",
-      "size": 17883,
-      "released": "2026-12-21",
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.3.0/MP_StashNearby-0.3.0.mm.zip",
+      "sha256": "fcfc33cbbb303195958776f508fd57e3db9a4ab4b2c6261f044750ef2ef0c4db",
+      "size": 28648,
+      "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/MP_StashNearby/Scripts/config.lua"
       ],
       "changelog": [
+        {
+          "version": "0.3.0",
+          "date": "2026-12-22",
+          "changes": [
+            "Whole stacks go in with one press (the game moves one unit per transfer; before, most of a stack stayed in your bag)",
+            "Same item first, then same category, by default (ammo with ammo, medical with medical)",
+            "Every container in reach counts, opened before or not, vehicle trunks and glove boxes included",
+            "Locked containers are named on screen and never touched (lock, code lock, locked vehicle)",
+            "Starred items always stay with you",
+            "Key change in the Mods page works at once; new 'stashnearby list' and List button",
+            "Lighter: the nearby containers are found once per press, not once per container"
+          ]
+        },
         {
           "version": "0.2.1",
           "date": "2026-12-21",
@@ -229,43 +282,43 @@
         }
       ],
       "x_release": {
-        "status": "hold",
-        "status_note": "0.2.1 installed for the pre-Nexus test (CHECKLIST_NEXUS_TEST.md). Publish only after the user passes it.",
+        "status": "ready",
+        "status_note": "",
         "nexus_dir": "MP_StashNearby",
-        "sha1": "1a99cec57c8e5dfbf3286b233cc1068fe380f68e",
-        "github_tag": "MP_StashNearby-v0.2.1",
+        "sha1": "869825c99ca61e29e5c1204ed19850efccb2d67d",
+        "github_tag": "MP_StashNearby-v0.3.0",
         "assets": {
           "mm_update_zip": {
-            "file": "MP_StashNearby-0.2.1.mm.zip",
-            "size": 17883,
-            "sha1": "1a99cec57c8e5dfbf3286b233cc1068fe380f68e",
-            "sha256": "8b5dd53fdb4502cf15207bcfe1e819698ab28e8560782bcdf10ee17ef21ebd7b"
+            "file": "MP_StashNearby-0.3.0.mm.zip",
+            "size": 28648,
+            "sha1": "869825c99ca61e29e5c1204ed19850efccb2d67d",
+            "sha256": "fcfc33cbbb303195958776f508fd57e3db9a4ab4b2c6261f044750ef2ef0c4db"
           },
           "manual_zip": {
-            "file": "MP_StashNearby-0.2.1.zip",
-            "size": 17943,
-            "sha1": "8237fc38e31752745486b8ac2b5cf165520759e8",
-            "sha256": "6a8c67b63f3d31a6302984fe93c65d19c0af926a5387e99c1850f77445dbd915"
+            "file": "MP_StashNearby-0.3.0.zip",
+            "size": 28708,
+            "sha1": "1eb1a38232843f0c407f6c51f906c41787f2d5a2",
+            "sha256": "cfab1defc65c98a892524f4fc032db84c2da6dc32df7b28dc9c2f9eb82799efe"
           },
           "github_full_zip": {
-            "file": "MP_StashNearby-0.2.1.zip",
-            "size": 17943,
-            "sha1": "8237fc38e31752745486b8ac2b5cf165520759e8",
-            "sha256": "6a8c67b63f3d31a6302984fe93c65d19c0af926a5387e99c1850f77445dbd915"
+            "file": "MP_StashNearby-0.3.0.zip",
+            "size": 28708,
+            "sha1": "1eb1a38232843f0c407f6c51f906c41787f2d5a2",
+            "sha256": "cfab1defc65c98a892524f4fc032db84c2da6dc32df7b28dc9c2f9eb82799efe"
           }
         },
-        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.1/MP_StashNearby-0.2.1.zip",
-        "nexus_main_file": "MP_StashNearby-0.2.1.zip",
+        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.3.0/MP_StashNearby-0.3.0.zip",
+        "nexus_main_file": "MP_StashNearby-0.3.0.zip",
         "files": [
           {
             "path": "Scripts/config.lua",
-            "size": 2299,
-            "sha1": "6571acd28351f3b3c879bb1648bf003913a3a337"
+            "size": 2103,
+            "sha1": "4a2d7ee9fa362529873562b0f4e4ad08eaf9da56"
           },
           {
             "path": "Scripts/main.lua",
-            "size": 4310,
-            "sha1": "afb969e6d6bc68a6285ceffdd5e49a8289dafa05"
+            "size": 12475,
+            "sha1": "e25c1d3a5cec481c48391557a1c08a04c844f49e"
           },
           {
             "path": "Scripts/megamanager/api.lua",
@@ -274,8 +327,8 @@
           },
           {
             "path": "Scripts/megapack/stash.lua",
-            "size": 31120,
-            "sha1": "48cf85b2acd9a27df2719164721567c2a90bf8f6"
+            "size": 61180,
+            "sha1": "a8e3695be54acab39ab5b3d6bab58b6209e5dc23"
           },
           {
             "path": "enabled.txt",
@@ -284,8 +337,8 @@
           },
           {
             "path": "modinfo.lua",
-            "size": 6482,
-            "sha1": "931ddb1c221937f96ece46d79218a1f56a6ab43f"
+            "size": 7211,
+            "sha1": "23ecb633ba8277a6110a9637051245c060fde4bb"
           }
         ]
       }
@@ -295,19 +348,37 @@
       "name": "DrBanjara's Mod Manager",
       "author": "DrBanjara",
       "description": "A Mods page on the main menu: every installed mod, on/off, settings, health check, and safe updates from GitHub.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.2.0/MegaManager-1.2.0.mm.zip",
-      "sha256": "9454866852ca17aea2ddc4844480b8595b8d8177030e226b11ea0b6d45a11f08",
-      "size": 7396958,
-      "released": "2026-12-21",
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.3.0/MegaManager-1.3.0.mm.zip",
+      "sha256": "a60f8f1b7fbefe7ad270d7d4261b1262ab4f5971f4e1453522582acece82f671",
+      "size": 7401792,
+      "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/MegaManager/config.lua",
         "Binaries/Win64/ue4ss/Mods/MegaManager/megamanager_config.lua"
       ],
       "changelog": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-22",
+          "changes": [
+            "Mods that need other mods: each mod shows what it requires and what is optional (with what it adds), and whether each one is on, off or not installed",
+            "Turning on a mod whose required mods are off asks first and turns them on too; a missing one is named with a link to its page",
+            "Turning off a mod lists the mods that need it (Needed by) or use it (Used by) before anything changes",
+            "Console: mm deps"
+          ]
+        },
+        {
+          "version": "1.2.1",
+          "date": "2026-12-21",
+          "changes": [
+            "English text throughout",
+            "Fix: mm selftest checks the widgets the Mods page really uses (no false NOT LOADED line)"
+          ]
+        },
         {
           "version": "1.2.0",
           "date": "2026-12-21",
@@ -349,37 +420,37 @@
       ],
       "x_release": {
         "status": "ready",
-        "status_note": "1.2.0 installed 2026-12-21, not tested in game yet. Nexus build (no mp_native.dll, Repo/FeedUrl = off) needs no Nexus approval; the GitHub build (DLL + feed) should get Nexus staff OK before it is linked from Nexus (FEED_CATALOG.md section 4).",
+        "status_note": "",
         "nexus_dir": "MegaManager",
-        "sha1": "5af275ab18693c51a86d1df185c007624ab27439",
-        "github_tag": "MegaManager-v1.2.0",
+        "sha1": "39057efb496e8afe382560cd131610fdcea038e9",
+        "github_tag": "MegaManager-v1.3.0",
         "assets": {
           "mm_update_zip": {
-            "file": "MegaManager-1.2.0.mm.zip",
-            "size": 7396958,
-            "sha1": "5af275ab18693c51a86d1df185c007624ab27439",
-            "sha256": "9454866852ca17aea2ddc4844480b8595b8d8177030e226b11ea0b6d45a11f08"
+            "file": "MegaManager-1.3.0.mm.zip",
+            "size": 7401792,
+            "sha1": "39057efb496e8afe382560cd131610fdcea038e9",
+            "sha256": "a60f8f1b7fbefe7ad270d7d4261b1262ab4f5971f4e1453522582acece82f671"
           },
           "manual_zip": {
-            "file": "MegaManager-1.2.0.zip",
-            "size": 7290099,
-            "sha1": "db1a9403fd9f8d9c2eb13a743073501c99e3f0ca",
-            "sha256": "247d1fa00d57e8901abf157aa59e2680c394a8db0c60df0649d2bbac2b5884d0"
+            "file": "MegaManager-1.3.0.zip",
+            "size": 7401912,
+            "sha1": "97acbdd3ac0ca78239373269ee6dca5e01a78265",
+            "sha256": "a011ebdff11ae5f66dbe338abd4024dc0d6221106562bbcea6aff366114c262b"
           },
           "github_full_zip": {
-            "file": "MegaManager-1.2.0-full.zip",
-            "size": 7397178,
-            "sha1": "7a631d5ed26002bc024e63fe18252da18f2ca798",
-            "sha256": "9ffb04defd193a7f2ad48551b14152f2cd5eb8aee514a49b2312152fc44ef04e"
+            "file": "MegaManager-1.3.0-full.zip",
+            "size": 7402012,
+            "sha1": "386241afab13dc007ad56dd184ac76ca9f91c3c7",
+            "sha256": "2167bc073e3c446d423cca353f44ad3a3d321d8277b38c6be36768728697d177"
           }
         },
-        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.2.0/MegaManager-1.2.0-full.zip",
-        "nexus_main_file": "MegaManager-1.2.0.zip",
+        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.3.0/MegaManager-1.3.0-full.zip",
+        "nexus_main_file": "MegaManager-1.3.0.zip",
         "files": [
           {
             "path": "Scripts/main.lua",
-            "size": 9619,
-            "sha1": "f2f3cf55fd770c6149bfdb5ab753a69e55c0e9f5"
+            "size": 11535,
+            "sha1": "9cfc7fab7009e01a3d26d25953a9a5e9c7de9581"
           },
           {
             "path": "Scripts/mm/apply.lua",
@@ -393,8 +464,8 @@
           },
           {
             "path": "Scripts/mm/core.lua",
-            "size": 26045,
-            "sha1": "cc538e2d0218fca01e74facdda55b1c7509d7f7e"
+            "size": 30393,
+            "sha1": "05b2efce1b14870138cd10d2ae46bbb736c7970f"
           },
           {
             "path": "Scripts/mm/health.lua",
@@ -428,8 +499,8 @@
           },
           {
             "path": "Scripts/mm/ui.lua",
-            "size": 80400,
-            "sha1": "1c9e01dd5d36e9a80c69c6a17f75e4f87175be8d"
+            "size": 91232,
+            "sha1": "e9443d311fc506dfb4c2e43d6a3c40b35eaf56de"
           },
           {
             "path": "Scripts/mm/updates.lua",
@@ -463,8 +534,8 @@
           },
           {
             "path": "modinfo.lua",
-            "size": 3825,
-            "sha1": "93bf167fd9ffc58d057fb325431a54835e0c3628"
+            "size": 4483,
+            "sha1": "adaf1e83a4dab1ed6a0eb859633d21805ce874b6"
           },
           {
             "path": "native/mp_native.dll",
@@ -493,19 +564,27 @@
       "id": "QuickActionsWheel",
       "name": "DrBanjara's Better Interactions",
       "author": "DrBanjara",
-      "description": "A cleaner look-at action list: selected action in amber with its key, dimmed actions with the reason, costs and times as short notes, progress on hold-E actions.",
-      "version": "1.1.0",
+      "description": "A cleaner look-at action list: selected action in amber with its key, dimmed actions show why when selected, costs and times as short notes, progress on hold-E actions.",
+      "version": "1.1.1",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.0/BetterInteractions-1.1.0.mm.zip",
-      "sha256": "b80ff81fba77e679f9404d761abfebfd30b8de7165664af00430ba5ddd237374",
-      "size": 264667,
-      "released": "2026-12-21",
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.1/BetterInteractions-1.1.1.mm.zip",
+      "sha256": "b4d1e9d57cf5546565075a7feee7d042f821352fd7936ee6767ea9d753a61ded",
+      "size": 266049,
+      "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/QuickActionsWheel/Scripts/config.lua"
       ],
       "changelog": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-22",
+          "changes": [
+            "Performance: the list finds the game's own list directly (no more object scan every 10 seconds, also on the main menu)",
+            "Steps aside while DrBanjara's Quick Wheel is open"
+          ]
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-21",
@@ -523,32 +602,32 @@
       ],
       "x_release": {
         "status": "ready",
-        "status_note": "Standalone package (QuickActionsWheel_P pak + loader) installed for the pre-Nexus test (CHECKLIST_NEXUS_TEST.md).",
+        "status_note": "",
         "nexus_dir": "BetterInteractions",
-        "sha1": "f1b53f2cd5a125c422a46d5a76ec27892113e087",
-        "github_tag": "BetterInteractions-v1.1.0",
+        "sha1": "8df1629b90aaf8a12ba63b26c2cd2eb929a08630",
+        "github_tag": "BetterInteractions-v1.1.1",
         "assets": {
           "mm_update_zip": {
-            "file": "BetterInteractions-1.1.0.mm.zip",
-            "size": 264667,
-            "sha1": "f1b53f2cd5a125c422a46d5a76ec27892113e087",
-            "sha256": "b80ff81fba77e679f9404d761abfebfd30b8de7165664af00430ba5ddd237374"
+            "file": "BetterInteractions-1.1.1.mm.zip",
+            "size": 266049,
+            "sha1": "8df1629b90aaf8a12ba63b26c2cd2eb929a08630",
+            "sha256": "b4d1e9d57cf5546565075a7feee7d042f821352fd7936ee6767ea9d753a61ded"
           },
           "manual_zip": {
-            "file": "BetterInteractions-1.1.0.zip",
-            "size": 264757,
-            "sha1": "7d65f280421e21ecf127422de663f65492593e7c",
-            "sha256": "ac74cf9c3461df923449fda1f9fb8a6ba2ca31ef09e652afd01ac0c1d4b62b11"
+            "file": "BetterInteractions-1.1.1.zip",
+            "size": 266139,
+            "sha1": "90d5f2bffff9d373d512224397ab8554f67d6caa",
+            "sha256": "b366a397eecffd0922f5d64403a6c8899b68f3a20df3623caefeefaf72e471fb"
           },
           "github_full_zip": {
-            "file": "BetterInteractions-1.1.0.zip",
-            "size": 264757,
-            "sha1": "7d65f280421e21ecf127422de663f65492593e7c",
-            "sha256": "ac74cf9c3461df923449fda1f9fb8a6ba2ca31ef09e652afd01ac0c1d4b62b11"
+            "file": "BetterInteractions-1.1.1.zip",
+            "size": 266139,
+            "sha1": "90d5f2bffff9d373d512224397ab8554f67d6caa",
+            "sha256": "b366a397eecffd0922f5d64403a6c8899b68f3a20df3623caefeefaf72e471fb"
           }
         },
-        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.0/BetterInteractions-1.1.0.zip",
-        "nexus_main_file": "BetterInteractions-1.1.0.zip",
+        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.1/BetterInteractions-1.1.1.zip",
+        "nexus_main_file": "BetterInteractions-1.1.1.zip",
         "files": [
           {
             "path": "Scripts/config.lua",
@@ -562,8 +641,8 @@
           },
           {
             "path": "Scripts/uselist.lua",
-            "size": 24131,
-            "sha1": "21f2ca8c73cb47af6e2dbab7b3f188f5d567d33d"
+            "size": 27863,
+            "sha1": "5e71b8d4e8c6c1680a6199bf885be5ad4c2fd680"
           },
           {
             "path": "cover.png",
@@ -577,8 +656,8 @@
           },
           {
             "path": "modinfo.lua",
-            "size": 1586,
-            "sha1": "16d2dd0b55537e6d541477b3714018615778a2c0"
+            "size": 1800,
+            "sha1": "85e73fcf031fff5865782e5ccf92c4d612e5f157"
           },
           {
             "path": "../../../../../Content/Paks/~mods/QuickActionsWheel_P.pak",
@@ -594,6 +673,536 @@
             "path": "../../../../../Content/Paks/~mods/QuickActionsWheel_P.utoc",
             "size": 694,
             "sha1": "86249c89180ffc8d6a3e7725bbd54f3c73046af3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PackAndHaul",
+      "name": "DrBanjara's Pack & Haul",
+      "author": "DrBanjara",
+      "description": "Seven new backpacks: six made at the workbench, all found as loot, fewer free bags on zombies.",
+      "version": "0.1.0",
+      "game_versions": [
+        "0.026"
+      ],
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/PackAndHaul-v0.1.0/PackAndHaul-0.1.0.mm.zip",
+      "sha256": "a88b52c97d682dea2c0c97048310f787fb1173e6d309d38678a312c65c988125",
+      "size": 39548639,
+      "released": "2026-12-22",
+      "keep": [
+        "Binaries/Win64/ue4ss/Mods/PackAndHaul/Scripts/config.lua"
+      ],
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-22",
+          "changes": [
+            "First version: 7 bags",
+            "Workbench recipes for 6 bags; the 4 bigger ones need their schematic or a Crafting level, like the game's own recipes; the Summit 80 is a very rare find",
+            "Own world loot built in: no other mod needed",
+            "Setting: Vanilla bags on zombies"
+          ]
+        }
+      ],
+      "allow_native": [
+        "Binaries/Win64/ue4ss/Mods/PackAndHaul/native/mp_native.dll"
+      ],
+      "x_release": {
+        "status": "ready",
+        "status_note": "",
+        "nexus_dir": "PackAndHaul",
+        "sha1": "5a78e8c18dbde20c8ab9148a27dde994e8ef6004",
+        "github_tag": "PackAndHaul-v0.1.0",
+        "assets": {
+          "mm_update_zip": {
+            "file": "PackAndHaul-0.1.0.mm.zip",
+            "size": 39548639,
+            "sha1": "5a78e8c18dbde20c8ab9148a27dde994e8ef6004",
+            "sha256": "a88b52c97d682dea2c0c97048310f787fb1173e6d309d38678a312c65c988125"
+          },
+          "manual_zip": {
+            "file": "PackAndHaul-0.1.0.zip",
+            "size": 39548789,
+            "sha1": "e4e37a9d1004892e7671b2300f31114175d0881d",
+            "sha256": "43301cfb5c6ac249d604a10fac63f0b25d015fa2c7f748f29e7d274e5673cd36"
+          },
+          "github_full_zip": {
+            "file": "PackAndHaul-0.1.0.zip",
+            "size": 39548789,
+            "sha1": "e4e37a9d1004892e7671b2300f31114175d0881d",
+            "sha256": "43301cfb5c6ac249d604a10fac63f0b25d015fa2c7f748f29e7d274e5673cd36"
+          }
+        },
+        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/PackAndHaul-v0.1.0/PackAndHaul-0.1.0.zip",
+        "nexus_main_file": "PackAndHaul-0.1.0.zip",
+        "files": [
+          {
+            "path": "Scripts/config.lua",
+            "size": 351,
+            "sha1": "aafbb7f906aad9154377cf855b83493a325e233f"
+          },
+          {
+            "path": "Scripts/lootlib/engine.lua",
+            "size": 44523,
+            "sha1": "f6c184c7642fb00ee074f11d7917bf1ef5e057bc"
+          },
+          {
+            "path": "Scripts/lootlib/lootlib.lua",
+            "size": 8655,
+            "sha1": "5dc3d60b72858fcf8ded4142782600b140689a7a"
+          },
+          {
+            "path": "Scripts/lootlib/paths.lua",
+            "size": 73064,
+            "sha1": "f6e10e2e5c14f1140e93cbde9efc54936e1535be"
+          },
+          {
+            "path": "Scripts/main.lua",
+            "size": 12927,
+            "sha1": "3eb2f15657292fab8334f16674b9fb1eabd3f4b7"
+          },
+          {
+            "path": "Scripts/ph_data.lua",
+            "size": 3820,
+            "sha1": "d898158e9e3cf2675d1882e302ef844977b273fd"
+          },
+          {
+            "path": "cover.png",
+            "size": 284410,
+            "sha1": "ecaedbee652dd998aef12ed1098cf3c25af45a23"
+          },
+          {
+            "path": "enabled.txt",
+            "size": 0,
+            "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+          },
+          {
+            "path": "loot.lua",
+            "size": 2144,
+            "sha1": "dcdb929d0547d9bd3e37b5dd5481acec457e4038"
+          },
+          {
+            "path": "modinfo.lua",
+            "size": 3021,
+            "sha1": "728391650caaf2f4b43c785773630fc7013f79ee"
+          },
+          {
+            "path": "native/mp_native.cfg",
+            "size": 470,
+            "sha1": "21a88dcbb94dca56d1b3d352d7e4b4339c9b9625"
+          },
+          {
+            "path": "native/mp_native.dll",
+            "size": 176128,
+            "sha1": "7954aee9b506eb3d21787ef86bc000f455e23dc1"
+          },
+          {
+            "path": "../../../../../Content/Paks/~mods/PackAndHaul_P.pak",
+            "size": 6459,
+            "sha1": "a5b97f1ea9e3937b42af23cf6b49453a1306ad17"
+          },
+          {
+            "path": "../../../../../Content/Paks/~mods/PackAndHaul_P.ucas",
+            "size": 39346944,
+            "sha1": "2315d711f3a842db322e1cdf7fd066ca175d457a"
+          },
+          {
+            "path": "../../../../../Content/Paks/~mods/PackAndHaul_P.utoc",
+            "size": 27037,
+            "sha1": "9af03108b47fad10b306542904e285b9172a7e90"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FrontlineKit",
+      "name": "DrBanjara's Frontline Kit",
+      "author": "DrBanjara",
+      "description": "Plate carrier, high-cut helmet, NV-14 night vision, combat shirt and pants: crafted at the workbench or found in military places.",
+      "version": "0.1.0",
+      "game_versions": [
+        "0.026"
+      ],
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/FrontlineKit-v0.1.0/FrontlineKit-0.1.0.mm.zip",
+      "sha256": "643f07e05bed6ced3bd9f0e1a70fa889e8608a733d99e7ffdefbffd7c3106fca",
+      "size": 72713647,
+      "released": "2026-12-22",
+      "keep": [
+        "Binaries/Win64/ue4ss/Mods/FrontlineKit/Scripts/config.lua"
+      ],
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-22",
+          "changes": [
+            "First version: plate carrier, high-cut helmet, helmet with night vision, NV-14 module, combat shirt and pants",
+            "Workbench recipes; the plate carrier and helmet need their schematic or Crafting 25; the NV-14 is a very rare find",
+            "Own world loot built in: no other mod needed"
+          ]
+        }
+      ],
+      "allow_native": [
+        "Binaries/Win64/ue4ss/Mods/FrontlineKit/native/mp_native.dll"
+      ],
+      "x_release": {
+        "status": "ready",
+        "status_note": "",
+        "nexus_dir": "FrontlineKit",
+        "sha1": "e44dd669494a66e4ed9c0b904e91ba1b022ff708",
+        "github_tag": "FrontlineKit-v0.1.0",
+        "assets": {
+          "mm_update_zip": {
+            "file": "FrontlineKit-0.1.0.mm.zip",
+            "size": 72713647,
+            "sha1": "e44dd669494a66e4ed9c0b904e91ba1b022ff708",
+            "sha256": "643f07e05bed6ced3bd9f0e1a70fa889e8608a733d99e7ffdefbffd7c3106fca"
+          },
+          "manual_zip": {
+            "file": "FrontlineKit-0.1.0.zip",
+            "size": 72713797,
+            "sha1": "6533a92d3658a53be4da46830fd98f322b137764",
+            "sha256": "16bb791f536245f50cd94a624dfc4aeea225b5269295ac76f8c161e076e7e671"
+          },
+          "github_full_zip": {
+            "file": "FrontlineKit-0.1.0.zip",
+            "size": 72713797,
+            "sha1": "6533a92d3658a53be4da46830fd98f322b137764",
+            "sha256": "16bb791f536245f50cd94a624dfc4aeea225b5269295ac76f8c161e076e7e671"
+          }
+        },
+        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/FrontlineKit-v0.1.0/FrontlineKit-0.1.0.zip",
+        "nexus_main_file": "FrontlineKit-0.1.0.zip",
+        "files": [
+          {
+            "path": "Scripts/config.lua",
+            "size": 758,
+            "sha1": "66a8cf735adf5c59d66c40bf2e803cda9448bec9"
+          },
+          {
+            "path": "Scripts/fk_data.lua",
+            "size": 1742,
+            "sha1": "4746be305592e38d95d4860d8438ef788b555f28"
+          },
+          {
+            "path": "Scripts/lootlib/engine.lua",
+            "size": 44523,
+            "sha1": "f6c184c7642fb00ee074f11d7917bf1ef5e057bc"
+          },
+          {
+            "path": "Scripts/lootlib/lootlib.lua",
+            "size": 8655,
+            "sha1": "5dc3d60b72858fcf8ded4142782600b140689a7a"
+          },
+          {
+            "path": "Scripts/lootlib/paths.lua",
+            "size": 73064,
+            "sha1": "f6e10e2e5c14f1140e93cbde9efc54936e1535be"
+          },
+          {
+            "path": "Scripts/main.lua",
+            "size": 20755,
+            "sha1": "6d251f590cfe0ca1ecb21d569aa4b58d92f84de6"
+          },
+          {
+            "path": "cover.png",
+            "size": 205686,
+            "sha1": "2bec7032601a35886e06088c6cf75982f245c279"
+          },
+          {
+            "path": "enabled.txt",
+            "size": 0,
+            "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+          },
+          {
+            "path": "loot.lua",
+            "size": 3080,
+            "sha1": "939a05e69a133972ecc0315f8ba7c25f4f669903"
+          },
+          {
+            "path": "modinfo.lua",
+            "size": 3868,
+            "sha1": "c3f0a7789013842e62730e7ce786ef1e936b0f6a"
+          },
+          {
+            "path": "native/mp_native.cfg",
+            "size": 470,
+            "sha1": "21a88dcbb94dca56d1b3d352d7e4b4339c9b9625"
+          },
+          {
+            "path": "native/mp_native.dll",
+            "size": 176128,
+            "sha1": "7954aee9b506eb3d21787ef86bc000f455e23dc1"
+          },
+          {
+            "path": "../../../../../Content/Paks/~mods/FrontlineKit_P.pak",
+            "size": 8451,
+            "sha1": "230b88027df045fe567180e6b9c4c105d99c47c6"
+          },
+          {
+            "path": "../../../../../Content/Paks/~mods/FrontlineKit_P.ucas",
+            "size": 73595328,
+            "sha1": "b84d3f1d7fdc9e0db3a1d211b5becaf3d25063bb"
+          },
+          {
+            "path": "../../../../../Content/Paks/~mods/FrontlineKit_P.utoc",
+            "size": 48117,
+            "sha1": "9791fdefe91c8eec00fe7798e7679e2bd933257c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "UIOverhaul",
+      "name": "DrBanjara's UI Overhaul",
+      "author": "DrBanjara",
+      "description": "A new Tab inventory and loot window: items grouped by type, filters, search, weights, nearby containers in one list, and a Modify screen for guns.",
+      "version": "0.1.0",
+      "game_versions": [
+        "0.026"
+      ],
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/UIOverhaul-v0.1.0/UIOverhaul-0.1.0.mm.zip",
+      "sha256": "335bffd8ce4edf5f5ad4a48211211eee9e889912b90a7329b73275f2c9266e92",
+      "size": 903930,
+      "released": "2026-12-22",
+      "keep": [
+        "Binaries/Win64/ue4ss/Mods/UIOverhaul/Scripts/config.lua"
+      ],
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-22",
+          "changes": [
+            "First public version: Tab inventory (Equipment, Medical, Crafting tabs), loot window with the Nearby list, Modify screen for guns, HUD health card, favourites"
+          ]
+        }
+      ],
+      "x_release": {
+        "status": "ready",
+        "status_note": "",
+        "nexus_dir": "UIOverhaul",
+        "sha1": "436d7711d0067824cd23ec522a42d7019208d57e",
+        "github_tag": "UIOverhaul-v0.1.0",
+        "assets": {
+          "mm_update_zip": {
+            "file": "UIOverhaul-0.1.0.mm.zip",
+            "size": 903930,
+            "sha1": "436d7711d0067824cd23ec522a42d7019208d57e",
+            "sha256": "335bffd8ce4edf5f5ad4a48211211eee9e889912b90a7329b73275f2c9266e92"
+          },
+          "manual_zip": {
+            "file": "UIOverhaul-0.1.0.zip",
+            "size": 904070,
+            "sha1": "42e18631d489f5f110edaa3bf9ce6ea3b6881f2f",
+            "sha256": "6e675b1b6268ad929770bb3acfd3f8c53332b4cbb344dd6c205b1fdf5f608b33"
+          },
+          "github_full_zip": {
+            "file": "UIOverhaul-0.1.0.zip",
+            "size": 904070,
+            "sha1": "42e18631d489f5f110edaa3bf9ce6ea3b6881f2f",
+            "sha256": "6e675b1b6268ad929770bb3acfd3f8c53332b4cbb344dd6c205b1fdf5f608b33"
+          }
+        },
+        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/UIOverhaul-v0.1.0/UIOverhaul-0.1.0.zip",
+        "nexus_main_file": "UIOverhaul-0.1.0.zip",
+        "files": [
+          {
+            "path": "Scripts/config.lua",
+            "size": 1582,
+            "sha1": "cb58f9a21b2d434b0eeee29cea17b20ba1b6e65a"
+          },
+          {
+            "path": "Scripts/main.lua",
+            "size": 3391,
+            "sha1": "1027ba5fc1c8a2be24e2a753d68460223f8ce21d"
+          },
+          {
+            "path": "Scripts/ui_v3_equip.lua",
+            "size": 22816,
+            "sha1": "7b10081ce213dd66436997ec9e4e4f3d2ef1651f"
+          },
+          {
+            "path": "Scripts/ui_v3_gunsmith.lua",
+            "size": 31694,
+            "sha1": "54314a91b8103049424af6daf973dfd351fa544f"
+          },
+          {
+            "path": "Scripts/ui_v3_health.lua",
+            "size": 19068,
+            "sha1": "8309bcce8214f21c0cb79217968a55fddd30006d"
+          },
+          {
+            "path": "Scripts/ui_v3_inventory.lua",
+            "size": 87633,
+            "sha1": "cf4efea7b3c60b99c041432855749ced1f90a193"
+          },
+          {
+            "path": "Scripts/ui_v3_loot.lua",
+            "size": 11592,
+            "sha1": "cb037ae859ff8cd07d6aca82f7e956323a2ed3b7"
+          },
+          {
+            "path": "Scripts/ui_v3_medical.lua",
+            "size": 19206,
+            "sha1": "52b25091d3abce3ed9a442b324bc95ef02f36843"
+          },
+          {
+            "path": "cover.png",
+            "size": 278038,
+            "sha1": "b1438d0b6f452a49d5befe18a6fc06f395844d1c"
+          },
+          {
+            "path": "enabled.txt",
+            "size": 0,
+            "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+          },
+          {
+            "path": "modinfo.lua",
+            "size": 3394,
+            "sha1": "b68605f381304c88d0454411958abf62ffda2146"
+          },
+          {
+            "path": "../../../../../Content/Paks/~mods/UIOverhaul_P.pak",
+            "size": 339,
+            "sha1": "6eec5c9120da1cdd818d571379e476b70facd237"
+          },
+          {
+            "path": "../../../../../Content/Paks/~mods/UIOverhaul_P.ucas",
+            "size": 654304,
+            "sha1": "9691d06e0b5381471e88f8e596436c79603ce8db"
+          },
+          {
+            "path": "../../../../../Content/Paks/~mods/UIOverhaul_P.utoc",
+            "size": 7361,
+            "sha1": "bfbaed4dd0cb88d7df33ab69c15b842b28b7e8a5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "QuickWheel",
+      "name": "DrBanjara's Quick Wheel",
+      "author": "DrBanjara",
+      "description": "Hold Q: a wheel with the weapons and heals you carry. Release on one to equip it or use it.",
+      "version": "0.2.1",
+      "game_versions": [
+        "0.026"
+      ],
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/QuickWheel-v0.2.1/QuickWheel-0.2.1.mm.zip",
+      "sha256": "fd7605eae46634b5456bb68556a82184f89e0cc34e68030949ecd128e530798a",
+      "size": 390827,
+      "released": "2026-12-22",
+      "keep": [
+        "Binaries/Win64/ue4ss/Mods/QuickWheel/Scripts/config.lua"
+      ],
+      "changelog": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-22",
+          "changes": [
+            "No more stutter the first time you open the wheel",
+            "Opening is instant (a few ms)",
+            "1-9 and mouse buttons go to the wheel only while Q is held",
+            "Better Interactions steps aside while the wheel is open",
+            "Lighter when the wheel is closed"
+          ]
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-12-21",
+          "changes": [
+            "Smoother selection: a short flick toward a slot picks it",
+            "1-9 no longer also trigger the game hotbar",
+            "Item icons, bigger labels",
+            "Injured: the heals that treat it come first, in green"
+          ]
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-21",
+          "changes": [
+            "First version: weapons and heals (not published)"
+          ]
+        }
+      ],
+      "x_release": {
+        "status": "ready",
+        "status_note": "",
+        "nexus_dir": "QuickWheel",
+        "sha1": "ee13030b73bec5c91d040a2f3ae44cb08ce01a29",
+        "github_tag": "QuickWheel-v0.2.1",
+        "assets": {
+          "mm_update_zip": {
+            "file": "QuickWheel-0.2.1.mm.zip",
+            "size": 390827,
+            "sha1": "ee13030b73bec5c91d040a2f3ae44cb08ce01a29",
+            "sha256": "fd7605eae46634b5456bb68556a82184f89e0cc34e68030949ecd128e530798a"
+          },
+          "manual_zip": {
+            "file": "QuickWheel-0.2.1.zip",
+            "size": 390927,
+            "sha1": "544469005e657e099b3e4851c8a17613d162a152",
+            "sha256": "f0e165ad7e821a6a34f1d2d5787b1301a3902ed9c04a022b66b79d02cee55656"
+          },
+          "github_full_zip": {
+            "file": "QuickWheel-0.2.1.zip",
+            "size": 390927,
+            "sha1": "544469005e657e099b3e4851c8a17613d162a152",
+            "sha256": "f0e165ad7e821a6a34f1d2d5787b1301a3902ed9c04a022b66b79d02cee55656"
+          }
+        },
+        "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/QuickWheel-v0.2.1/QuickWheel-0.2.1.zip",
+        "nexus_main_file": "QuickWheel-0.2.1.zip",
+        "files": [
+          {
+            "path": "Scripts/config.lua",
+            "size": 803,
+            "sha1": "9d35904a04e51ccc94bf838e9246070568e09130"
+          },
+          {
+            "path": "Scripts/main.lua",
+            "size": 1698,
+            "sha1": "afbc33b47456d561e3bd8832810bd297bb44d27c"
+          },
+          {
+            "path": "Scripts/treatment.lua",
+            "size": 12136,
+            "sha1": "70b44d3897871e408779393824621cb91e4ad2a9"
+          },
+          {
+            "path": "Scripts/wheel.lua",
+            "size": 54505,
+            "sha1": "b1eabf9303bd1705d2df4173a3e4605e64e17a00"
+          },
+          {
+            "path": "cover.png",
+            "size": 326572,
+            "sha1": "b253c728857a51a44086f969e07c99e54cb3ea8b"
+          },
+          {
+            "path": "enabled.txt",
+            "size": 0,
+            "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+          },
+          {
+            "path": "modinfo.lua",
+            "size": 4187,
+            "sha1": "ee8ed73c89d9b819bf5862c4fabb61df8520b773"
+          },
+          {
+            "path": "../../../../../Content/Paks/~mods/QuickWheel_P.pak",
+            "size": 339,
+            "sha1": "51f81ca560cdf0150255b06b2430cdb562671929"
+          },
+          {
+            "path": "../../../../../Content/Paks/~mods/QuickWheel_P.ucas",
+            "size": 56976,
+            "sha1": "85b5e5d2a71ee762dad9d694108a980cdb97f3bd"
+          },
+          {
+            "path": "../../../../../Content/Paks/~mods/QuickWheel_P.utoc",
+            "size": 2071,
+            "sha1": "1dc39aa631a2fcc86011219d19e7db3c93b8fbf4"
           }
         ]
       }

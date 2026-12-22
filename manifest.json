@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T19:00:06Z",
+  "generated": "2026-12-22T18:47:23Z",
   "repo": "jeanphilippelavoie16-png/vein-megapack",
   "mods": [
     {
@@ -8,18 +8,42 @@
       "name": "DrBanjara's Horde Nights",
       "author": "DrBanjara",
       "description": "Every 7th night a growing horde attacks your base: warning, waves, zombies that go for your walls and doors, clean-up at dawn.",
-      "version": "1.0.2",
+      "version": "1.0.5",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/HordeNights-v1.0.2/HordeNights-1.0.2.mm.zip",
-      "sha256": "eb179162dc80f793d8809ea687d63e27cde74e550b8405134c7fe8bce263b06a",
-      "size": 15654,
-      "released": "2026-12-21",
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/HordeNights-v1.0.5/HordeNights-1.0.5.mm.zip",
+      "sha256": "8fe0cf9054552e00d8d1d66b09e50fec32eb8dc03c32439689dac054ac2eccce",
+      "size": 20487,
+      "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/HordeNights/Scripts/config.lua"
       ],
       "changelog": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-22",
+          "changes": [
+            "Performance: no more hitch every 6 seconds during horde nights (zombies are found with a fast engine query instead of scanning every game object)",
+            "New setting Most zombies alive (default 30): caps the zombies alive at once during a horde night"
+          ]
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-12-22",
+          "changes": [
+            "Performance: removed the periodic stutter during horde nights (at most one object scan per second, work split into small slices, bases and walls read at the start and after building)",
+            "Performance: no more object scan every 5 seconds on the main menu (the world is looked up only after loading)",
+            "Zombies are steered every 6 s (was 3 s)"
+          ]
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-12-21",
+          "changes": [
+            "Performance: no more small hitch every 5 seconds (players are read from the game state, no object walk)"
+          ]
+        },
         {
           "version": "1.0.2",
           "date": "2026-12-21",
@@ -49,19 +73,35 @@
       "name": "DrBanjara's Survival Settings",
       "author": "DrBanjara",
       "description": "Bag, container, fridge and vehicle capacity, stack sizes, spoil speed, generator fuel, XP and lockpicking: one preset or your own values.",
-      "version": "0.2.1",
+      "version": "0.2.3",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.1/MP_SurvivalSettings-0.2.1.mm.zip",
-      "sha256": "7c640cb3fa72b808b552b3261a57a9fd497f9108256b90df8a67e7dbf92201ee",
-      "size": 21846,
-      "released": "2026-12-21",
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.3/MP_SurvivalSettings-0.2.3.mm.zip",
+      "sha256": "0afe3ec332af0e7c93f6864e051fe1604ca42f91ffe913f1df3fd9e40c4a2ebf",
+      "size": 24086,
+      "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/Scripts/config.lua",
         "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/data/"
       ],
       "changelog": [
+        {
+          "version": "0.2.3",
+          "date": "2026-12-22",
+          "changes": [
+            "Performance: no more object scan every 2 seconds on the main menu while waiting for a world",
+            "Applying settings no longer freezes the game for a moment (world objects are looked up once per world)"
+          ]
+        },
+        {
+          "version": "0.2.2",
+          "date": "2026-12-21",
+          "changes": [
+            "Performance: no more hitch every minute (the safety check is off by default, new Safety check setting)",
+            "No more freeze after loading a world (boxes and generators are done in small slices)"
+          ]
+        },
         {
           "version": "0.2.1",
           "date": "2026-12-21",
@@ -88,23 +128,88 @@
       ]
     },
     {
+      "id": "MP_StashNearby",
+      "name": "DrBanjara's Stash Nearby",
+      "author": "DrBanjara",
+      "description": "One key puts your items away in every container around you: same item first, then same category. Locked containers are never touched; starred items stay with you.",
+      "version": "0.3.0",
+      "game_versions": [
+        "0.026"
+      ],
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.3.0/MP_StashNearby-0.3.0.mm.zip",
+      "sha256": "fcfc33cbbb303195958776f508fd57e3db9a4ab4b2c6261f044750ef2ef0c4db",
+      "size": 28648,
+      "released": "2026-12-22",
+      "keep": [
+        "Binaries/Win64/ue4ss/Mods/MP_StashNearby/Scripts/config.lua"
+      ],
+      "changelog": [
+        {
+          "version": "0.3.0",
+          "date": "2026-12-22",
+          "changes": [
+            "Whole stacks go in with one press (the game moves one unit per transfer; before, most of a stack stayed in your bag)",
+            "Same item first, then same category, by default (ammo with ammo, medical with medical)",
+            "Every container in reach counts, opened before or not, vehicle trunks and glove boxes included",
+            "Locked containers are named on screen and never touched (lock, code lock, locked vehicle)",
+            "Starred items always stay with you",
+            "Key change in the Mods page works at once; new 'stashnearby list' and List button",
+            "Lighter: the nearby containers are found once per press, not once per container"
+          ]
+        },
+        {
+          "version": "0.2.1",
+          "date": "2026-12-21",
+          "changes": [
+            "Vehicle trunks and glove boxes are used by default (locked ones are still skipped)",
+            "Default key X"
+          ]
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-12-20",
+          "changes": [
+            "First release"
+          ]
+        }
+      ]
+    },
+    {
       "id": "MegaManager",
       "name": "DrBanjara's Mod Manager",
       "author": "DrBanjara",
       "description": "A Mods page on the main menu: every installed mod, on/off, settings, health check, and safe updates from GitHub.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.2.0/MegaManager-1.2.0.mm.zip",
-      "sha256": "9454866852ca17aea2ddc4844480b8595b8d8177030e226b11ea0b6d45a11f08",
-      "size": 7396958,
-      "released": "2026-12-21",
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MegaManager-v1.3.0/MegaManager-1.3.0.mm.zip",
+      "sha256": "a60f8f1b7fbefe7ad270d7d4261b1262ab4f5971f4e1453522582acece82f671",
+      "size": 7401792,
+      "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/MegaManager/config.lua",
         "Binaries/Win64/ue4ss/Mods/MegaManager/megamanager_config.lua"
       ],
       "changelog": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-22",
+          "changes": [
+            "Mods that need other mods: each mod shows what it requires and what is optional (with what it adds), and whether each one is on, off or not installed",
+            "Turning on a mod whose required mods are off asks first and turns them on too; a missing one is named with a link to its page",
+            "Turning off a mod lists the mods that need it (Needed by) or use it (Used by) before anything changes",
+            "Console: mm deps"
+          ]
+        },
+        {
+          "version": "1.2.1",
+          "date": "2026-12-21",
+          "changes": [
+            "English text throughout",
+            "Fix: mm selftest checks the widgets the Mods page really uses (no false NOT LOADED line)"
+          ]
+        },
         {
           "version": "1.2.0",
           "date": "2026-12-21",
@@ -149,19 +254,27 @@
       "id": "QuickActionsWheel",
       "name": "DrBanjara's Better Interactions",
       "author": "DrBanjara",
-      "description": "A cleaner look-at action list: selected action in amber with its key, dimmed actions with the reason, costs and times as short notes, progress on hold-E actions.",
-      "version": "1.1.0",
+      "description": "A cleaner look-at action list: selected action in amber with its key, dimmed actions show why when selected, costs and times as short notes, progress on hold-E actions.",
+      "version": "1.1.1",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.0/BetterInteractions-1.1.0.mm.zip",
-      "sha256": "b80ff81fba77e679f9404d761abfebfd30b8de7165664af00430ba5ddd237374",
-      "size": 264667,
-      "released": "2026-12-21",
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/BetterInteractions-v1.1.1/BetterInteractions-1.1.1.mm.zip",
+      "sha256": "b4d1e9d57cf5546565075a7feee7d042f821352fd7936ee6767ea9d753a61ded",
+      "size": 266049,
+      "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/QuickActionsWheel/Scripts/config.lua"
       ],
       "changelog": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-22",
+          "changes": [
+            "Performance: the list finds the game's own list directly (no more object scan every 10 seconds, also on the main menu)",
+            "Steps aside while DrBanjara's Quick Wheel is open"
+          ]
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-21",
@@ -174,6 +287,142 @@
           "date": "2026-12-20",
           "changes": [
             "The game's action list gets a new look; controls unchanged"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PackAndHaul",
+      "name": "DrBanjara's Pack & Haul",
+      "author": "DrBanjara",
+      "description": "Seven new backpacks: six made at the workbench, all found as loot, fewer free bags on zombies.",
+      "version": "0.1.0",
+      "game_versions": [
+        "0.026"
+      ],
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/PackAndHaul-v0.1.0/PackAndHaul-0.1.0.mm.zip",
+      "sha256": "a88b52c97d682dea2c0c97048310f787fb1173e6d309d38678a312c65c988125",
+      "size": 39548639,
+      "released": "2026-12-22",
+      "keep": [
+        "Binaries/Win64/ue4ss/Mods/PackAndHaul/Scripts/config.lua"
+      ],
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-22",
+          "changes": [
+            "First version: 7 bags",
+            "Workbench recipes for 6 bags; the 4 bigger ones need their schematic or a Crafting level, like the game's own recipes; the Summit 80 is a very rare find",
+            "Own world loot built in: no other mod needed",
+            "Setting: Vanilla bags on zombies"
+          ]
+        }
+      ],
+      "allow_native": [
+        "Binaries/Win64/ue4ss/Mods/PackAndHaul/native/mp_native.dll"
+      ]
+    },
+    {
+      "id": "FrontlineKit",
+      "name": "DrBanjara's Frontline Kit",
+      "author": "DrBanjara",
+      "description": "Plate carrier, high-cut helmet, NV-14 night vision, combat shirt and pants: crafted at the workbench or found in military places.",
+      "version": "0.1.0",
+      "game_versions": [
+        "0.026"
+      ],
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/FrontlineKit-v0.1.0/FrontlineKit-0.1.0.mm.zip",
+      "sha256": "643f07e05bed6ced3bd9f0e1a70fa889e8608a733d99e7ffdefbffd7c3106fca",
+      "size": 72713647,
+      "released": "2026-12-22",
+      "keep": [
+        "Binaries/Win64/ue4ss/Mods/FrontlineKit/Scripts/config.lua"
+      ],
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-22",
+          "changes": [
+            "First version: plate carrier, high-cut helmet, helmet with night vision, NV-14 module, combat shirt and pants",
+            "Workbench recipes; the plate carrier and helmet need their schematic or Crafting 25; the NV-14 is a very rare find",
+            "Own world loot built in: no other mod needed"
+          ]
+        }
+      ],
+      "allow_native": [
+        "Binaries/Win64/ue4ss/Mods/FrontlineKit/native/mp_native.dll"
+      ]
+    },
+    {
+      "id": "UIOverhaul",
+      "name": "DrBanjara's UI Overhaul",
+      "author": "DrBanjara",
+      "description": "A new Tab inventory and loot window: items grouped by type, filters, search, weights, nearby containers in one list, and a Modify screen for guns.",
+      "version": "0.1.0",
+      "game_versions": [
+        "0.026"
+      ],
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/UIOverhaul-v0.1.0/UIOverhaul-0.1.0.mm.zip",
+      "sha256": "335bffd8ce4edf5f5ad4a48211211eee9e889912b90a7329b73275f2c9266e92",
+      "size": 903930,
+      "released": "2026-12-22",
+      "keep": [
+        "Binaries/Win64/ue4ss/Mods/UIOverhaul/Scripts/config.lua"
+      ],
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-22",
+          "changes": [
+            "First public version: Tab inventory (Equipment, Medical, Crafting tabs), loot window with the Nearby list, Modify screen for guns, HUD health card, favourites"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QuickWheel",
+      "name": "DrBanjara's Quick Wheel",
+      "author": "DrBanjara",
+      "description": "Hold Q: a wheel with the weapons and heals you carry. Release on one to equip it or use it.",
+      "version": "0.2.1",
+      "game_versions": [
+        "0.026"
+      ],
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/QuickWheel-v0.2.1/QuickWheel-0.2.1.mm.zip",
+      "sha256": "fd7605eae46634b5456bb68556a82184f89e0cc34e68030949ecd128e530798a",
+      "size": 390827,
+      "released": "2026-12-22",
+      "keep": [
+        "Binaries/Win64/ue4ss/Mods/QuickWheel/Scripts/config.lua"
+      ],
+      "changelog": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-22",
+          "changes": [
+            "No more stutter the first time you open the wheel",
+            "Opening is instant (a few ms)",
+            "1-9 and mouse buttons go to the wheel only while Q is held",
+            "Better Interactions steps aside while the wheel is open",
+            "Lighter when the wheel is closed"
+          ]
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-12-21",
+          "changes": [
+            "Smoother selection: a short flick toward a slot picks it",
+            "1-9 no longer also trigger the game hotbar",
+            "Item icons, bigger labels",
+            "Injured: the heals that treat it come first, in green"
+          ]
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-21",
+          "changes": [
+            "First version: weapons and heals (not published)"
           ]
         }
       ]

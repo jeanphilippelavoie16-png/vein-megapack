@@ -2,19 +2,32 @@
   "id": "MP_StashNearby",
   "name": "DrBanjara's Stash Nearby",
   "author": "DrBanjara",
-  "description": "One key puts your items into nearby boxes that already hold the same item. Locked, starred, worn and hotbar items stay with you.",
-  "version": "0.2.1",
+  "description": "One key puts your items away in every container around you: same item first, then same category. Locked containers are never touched; starred items stay with you.",
+  "version": "0.3.0",
   "game_versions": [
     "0.026"
   ],
-  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.1/MP_StashNearby-0.2.1.mm.zip",
-  "sha256": "8b5dd53fdb4502cf15207bcfe1e819698ab28e8560782bcdf10ee17ef21ebd7b",
-  "size": 17883,
-  "released": "2026-12-21",
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.3.0/MP_StashNearby-0.3.0.mm.zip",
+  "sha256": "fcfc33cbbb303195958776f508fd57e3db9a4ab4b2c6261f044750ef2ef0c4db",
+  "size": 28648,
+  "released": "2026-12-22",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/MP_StashNearby/Scripts/config.lua"
   ],
   "changelog": [
+    {
+      "version": "0.3.0",
+      "date": "2026-12-22",
+      "changes": [
+        "Whole stacks go in with one press (the game moves one unit per transfer; before, most of a stack stayed in your bag)",
+        "Same item first, then same category, by default (ammo with ammo, medical with medical)",
+        "Every container in reach counts, opened before or not, vehicle trunks and glove boxes included",
+        "Locked containers are named on screen and never touched (lock, code lock, locked vehicle)",
+        "Starred items always stay with you",
+        "Key change in the Mods page works at once; new 'stashnearby list' and List button",
+        "Lighter: the nearby containers are found once per press, not once per container"
+      ]
+    },
     {
       "version": "0.2.1",
       "date": "2026-12-21",
@@ -32,43 +45,43 @@
     }
   ],
   "x_release": {
-    "status": "hold",
-    "status_note": "0.2.1 installed for the pre-Nexus test (CHECKLIST_NEXUS_TEST.md). Publish only after the user passes it.",
+    "status": "ready",
+    "status_note": "",
     "nexus_dir": "MP_StashNearby",
-    "sha1": "1a99cec57c8e5dfbf3286b233cc1068fe380f68e",
-    "github_tag": "MP_StashNearby-v0.2.1",
+    "sha1": "869825c99ca61e29e5c1204ed19850efccb2d67d",
+    "github_tag": "MP_StashNearby-v0.3.0",
     "assets": {
       "mm_update_zip": {
-        "file": "MP_StashNearby-0.2.1.mm.zip",
-        "size": 17883,
-        "sha1": "1a99cec57c8e5dfbf3286b233cc1068fe380f68e",
-        "sha256": "8b5dd53fdb4502cf15207bcfe1e819698ab28e8560782bcdf10ee17ef21ebd7b"
+        "file": "MP_StashNearby-0.3.0.mm.zip",
+        "size": 28648,
+        "sha1": "869825c99ca61e29e5c1204ed19850efccb2d67d",
+        "sha256": "fcfc33cbbb303195958776f508fd57e3db9a4ab4b2c6261f044750ef2ef0c4db"
       },
       "manual_zip": {
-        "file": "MP_StashNearby-0.2.1.zip",
-        "size": 17943,
-        "sha1": "8237fc38e31752745486b8ac2b5cf165520759e8",
-        "sha256": "6a8c67b63f3d31a6302984fe93c65d19c0af926a5387e99c1850f77445dbd915"
+        "file": "MP_StashNearby-0.3.0.zip",
+        "size": 28708,
+        "sha1": "1eb1a38232843f0c407f6c51f906c41787f2d5a2",
+        "sha256": "cfab1defc65c98a892524f4fc032db84c2da6dc32df7b28dc9c2f9eb82799efe"
       },
       "github_full_zip": {
-        "file": "MP_StashNearby-0.2.1.zip",
-        "size": 17943,
-        "sha1": "8237fc38e31752745486b8ac2b5cf165520759e8",
-        "sha256": "6a8c67b63f3d31a6302984fe93c65d19c0af926a5387e99c1850f77445dbd915"
+        "file": "MP_StashNearby-0.3.0.zip",
+        "size": 28708,
+        "sha1": "1eb1a38232843f0c407f6c51f906c41787f2d5a2",
+        "sha256": "cfab1defc65c98a892524f4fc032db84c2da6dc32df7b28dc9c2f9eb82799efe"
       }
     },
-    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.2.1/MP_StashNearby-0.2.1.zip",
-    "nexus_main_file": "MP_StashNearby-0.2.1.zip",
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.3.0/MP_StashNearby-0.3.0.zip",
+    "nexus_main_file": "MP_StashNearby-0.3.0.zip",
     "files": [
       {
         "path": "Scripts/config.lua",
-        "size": 2299,
-        "sha1": "6571acd28351f3b3c879bb1648bf003913a3a337"
+        "size": 2103,
+        "sha1": "4a2d7ee9fa362529873562b0f4e4ad08eaf9da56"
       },
       {
         "path": "Scripts/main.lua",
-        "size": 4310,
-        "sha1": "afb969e6d6bc68a6285ceffdd5e49a8289dafa05"
+        "size": 12475,
+        "sha1": "e25c1d3a5cec481c48391557a1c08a04c844f49e"
       },
       {
         "path": "Scripts/megamanager/api.lua",
@@ -77,8 +90,8 @@
       },
       {
         "path": "Scripts/megapack/stash.lua",
-        "size": 31120,
-        "sha1": "48cf85b2acd9a27df2719164721567c2a90bf8f6"
+        "size": 61180,
+        "sha1": "a8e3695be54acab39ab5b3d6bab58b6209e5dc23"
       },
       {
         "path": "enabled.txt",
@@ -87,8 +100,8 @@
       },
       {
         "path": "modinfo.lua",
-        "size": 6482,
-        "sha1": "931ddb1c221937f96ece46d79218a1f56a6ab43f"
+        "size": 7211,
+        "sha1": "23ecb633ba8277a6110a9637051245c060fde4bb"
       }
     ]
   }

@@ -1,0 +1,138 @@
+{
+  "id": "PackAndHaul",
+  "name": "DrBanjara's Pack & Haul",
+  "author": "DrBanjara",
+  "description": "Seven new backpacks: six made at the workbench, all found as loot, fewer free bags on zombies.",
+  "version": "0.1.0",
+  "game_versions": [
+    "0.026"
+  ],
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/PackAndHaul-v0.1.0/PackAndHaul-0.1.0.mm.zip",
+  "sha256": "a88b52c97d682dea2c0c97048310f787fb1173e6d309d38678a312c65c988125",
+  "size": 39548639,
+  "released": "2026-12-22",
+  "keep": [
+    "Binaries/Win64/ue4ss/Mods/PackAndHaul/Scripts/config.lua"
+  ],
+  "changelog": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-22",
+      "changes": [
+        "First version: 7 bags",
+        "Workbench recipes for 6 bags; the 4 bigger ones need their schematic or a Crafting level, like the game's own recipes; the Summit 80 is a very rare find",
+        "Own world loot built in: no other mod needed",
+        "Setting: Vanilla bags on zombies"
+      ]
+    }
+  ],
+  "allow_native": [
+    "Binaries/Win64/ue4ss/Mods/PackAndHaul/native/mp_native.dll"
+  ],
+  "x_release": {
+    "status": "ready",
+    "status_note": "",
+    "nexus_dir": "PackAndHaul",
+    "sha1": "5a78e8c18dbde20c8ab9148a27dde994e8ef6004",
+    "github_tag": "PackAndHaul-v0.1.0",
+    "assets": {
+      "mm_update_zip": {
+        "file": "PackAndHaul-0.1.0.mm.zip",
+        "size": 39548639,
+        "sha1": "5a78e8c18dbde20c8ab9148a27dde994e8ef6004",
+        "sha256": "a88b52c97d682dea2c0c97048310f787fb1173e6d309d38678a312c65c988125"
+      },
+      "manual_zip": {
+        "file": "PackAndHaul-0.1.0.zip",
+        "size": 39548789,
+        "sha1": "e4e37a9d1004892e7671b2300f31114175d0881d",
+        "sha256": "43301cfb5c6ac249d604a10fac63f0b25d015fa2c7f748f29e7d274e5673cd36"
+      },
+      "github_full_zip": {
+        "file": "PackAndHaul-0.1.0.zip",
+        "size": 39548789,
+        "sha1": "e4e37a9d1004892e7671b2300f31114175d0881d",
+        "sha256": "43301cfb5c6ac249d604a10fac63f0b25d015fa2c7f748f29e7d274e5673cd36"
+      }
+    },
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/PackAndHaul-v0.1.0/PackAndHaul-0.1.0.zip",
+    "nexus_main_file": "PackAndHaul-0.1.0.zip",
+    "files": [
+      {
+        "path": "Scripts/config.lua",
+        "size": 351,
+        "sha1": "aafbb7f906aad9154377cf855b83493a325e233f"
+      },
+      {
+        "path": "Scripts/lootlib/engine.lua",
+        "size": 44523,
+        "sha1": "f6c184c7642fb00ee074f11d7917bf1ef5e057bc"
+      },
+      {
+        "path": "Scripts/lootlib/lootlib.lua",
+        "size": 8655,
+        "sha1": "5dc3d60b72858fcf8ded4142782600b140689a7a"
+      },
+      {
+        "path": "Scripts/lootlib/paths.lua",
+        "size": 73064,
+        "sha1": "f6e10e2e5c14f1140e93cbde9efc54936e1535be"
+      },
+      {
+        "path": "Scripts/main.lua",
+        "size": 12927,
+        "sha1": "3eb2f15657292fab8334f16674b9fb1eabd3f4b7"
+      },
+      {
+        "path": "Scripts/ph_data.lua",
+        "size": 3820,
+        "sha1": "d898158e9e3cf2675d1882e302ef844977b273fd"
+      },
+      {
+        "path": "cover.png",
+        "size": 284410,
+        "sha1": "ecaedbee652dd998aef12ed1098cf3c25af45a23"
+      },
+      {
+        "path": "enabled.txt",
+        "size": 0,
+        "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+      },
+      {
+        "path": "loot.lua",
+        "size": 2144,
+        "sha1": "dcdb929d0547d9bd3e37b5dd5481acec457e4038"
+      },
+      {
+        "path": "modinfo.lua",
+        "size": 3021,
+        "sha1": "728391650caaf2f4b43c785773630fc7013f79ee"
+      },
+      {
+        "path": "native/mp_native.cfg",
+        "size": 470,
+        "sha1": "21a88dcbb94dca56d1b3d352d7e4b4339c9b9625"
+      },
+      {
+        "path": "native/mp_native.dll",
+        "size": 176128,
+        "sha1": "7954aee9b506eb3d21787ef86bc000f455e23dc1"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/PackAndHaul_P.pak",
+        "size": 6459,
+        "sha1": "a5b97f1ea9e3937b42af23cf6b49453a1306ad17"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/PackAndHaul_P.ucas",
+        "size": 39346944,
+        "sha1": "2315d711f3a842db322e1cdf7fd066ca175d457a"
+      },
+      {
+        "path": "../../../../../Content/Paks/~mods/PackAndHaul_P.utoc",
+        "size": 27037,
+        "sha1": "9af03108b47fad10b306542904e285b9172a7e90"
+      }
+    ]
+  }
+}

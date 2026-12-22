@@ -3,19 +3,35 @@
   "name": "DrBanjara's Survival Settings",
   "author": "DrBanjara",
   "description": "Bag, container, fridge and vehicle capacity, stack sizes, spoil speed, generator fuel, XP and lockpicking: one preset or your own values.",
-  "version": "0.2.1",
+  "version": "0.2.3",
   "game_versions": [
     "0.026"
   ],
-  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.1/MP_SurvivalSettings-0.2.1.mm.zip",
-  "sha256": "7c640cb3fa72b808b552b3261a57a9fd497f9108256b90df8a67e7dbf92201ee",
-  "size": 21846,
-  "released": "2026-12-21",
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.3/MP_SurvivalSettings-0.2.3.mm.zip",
+  "sha256": "0afe3ec332af0e7c93f6864e051fe1604ca42f91ffe913f1df3fd9e40c4a2ebf",
+  "size": 24086,
+  "released": "2026-12-22",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/Scripts/config.lua",
     "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/data/"
   ],
   "changelog": [
+    {
+      "version": "0.2.3",
+      "date": "2026-12-22",
+      "changes": [
+        "Performance: no more object scan every 2 seconds on the main menu while waiting for a world",
+        "Applying settings no longer freezes the game for a moment (world objects are looked up once per world)"
+      ]
+    },
+    {
+      "version": "0.2.2",
+      "date": "2026-12-21",
+      "changes": [
+        "Performance: no more hitch every minute (the safety check is off by default, new Safety check setting)",
+        "No more freeze after loading a world (boxes and generators are done in small slices)"
+      ]
+    },
     {
       "version": "0.2.1",
       "date": "2026-12-21",
@@ -42,42 +58,42 @@
   ],
   "x_release": {
     "status": "ready",
-    "status_note": "0.2.1 installed for the pre-Nexus test (CHECKLIST_NEXUS_TEST.md). Publish only after the user passes it.",
+    "status_note": "",
     "nexus_dir": "MP_SurvivalSettings",
-    "sha1": "4fb0d53144e3e9f19f9a356b7007d91f80f188b5",
-    "github_tag": "MP_SurvivalSettings-v0.2.1",
+    "sha1": "9489a00f142d16e54aeb82966e2570cbfd073b7d",
+    "github_tag": "MP_SurvivalSettings-v0.2.3",
     "assets": {
       "mm_update_zip": {
-        "file": "MP_SurvivalSettings-0.2.1.mm.zip",
-        "size": 21846,
-        "sha1": "4fb0d53144e3e9f19f9a356b7007d91f80f188b5",
-        "sha256": "7c640cb3fa72b808b552b3261a57a9fd497f9108256b90df8a67e7dbf92201ee"
+        "file": "MP_SurvivalSettings-0.2.3.mm.zip",
+        "size": 24086,
+        "sha1": "9489a00f142d16e54aeb82966e2570cbfd073b7d",
+        "sha256": "0afe3ec332af0e7c93f6864e051fe1604ca42f91ffe913f1df3fd9e40c4a2ebf"
       },
       "manual_zip": {
-        "file": "MP_SurvivalSettings-0.2.1.zip",
-        "size": 21896,
-        "sha1": "9d5105964dd36ad6686eb6c6abdd21fb2e16a496",
-        "sha256": "21934dfa3da24bde0dbb369a66d092f1ebf2732fe8bab0275a93eda49e1650c1"
+        "file": "MP_SurvivalSettings-0.2.3.zip",
+        "size": 24136,
+        "sha1": "66775fe4003f935e7531b32e15fb7483448ca6f6",
+        "sha256": "ec94fbb7d8bf23c0ce61355fc1aa641a06273f46b2726e684da75ca20725c1fd"
       },
       "github_full_zip": {
-        "file": "MP_SurvivalSettings-0.2.1.zip",
-        "size": 21896,
-        "sha1": "9d5105964dd36ad6686eb6c6abdd21fb2e16a496",
-        "sha256": "21934dfa3da24bde0dbb369a66d092f1ebf2732fe8bab0275a93eda49e1650c1"
+        "file": "MP_SurvivalSettings-0.2.3.zip",
+        "size": 24136,
+        "sha1": "66775fe4003f935e7531b32e15fb7483448ca6f6",
+        "sha256": "ec94fbb7d8bf23c0ce61355fc1aa641a06273f46b2726e684da75ca20725c1fd"
       }
     },
-    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.1/MP_SurvivalSettings-0.2.1.zip",
-    "nexus_main_file": "MP_SurvivalSettings-0.2.1.zip",
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.3/MP_SurvivalSettings-0.2.3.zip",
+    "nexus_main_file": "MP_SurvivalSettings-0.2.3.zip",
     "files": [
       {
         "path": "Scripts/config.lua",
-        "size": 2524,
-        "sha1": "fa23721910fb64cd8ee9ebe1b14822ff62f6b198"
+        "size": 2666,
+        "sha1": "37eb016bedbff8a516a9ae5a40077c4b5b3016ce"
       },
       {
         "path": "Scripts/main.lua",
-        "size": 49802,
-        "sha1": "f7c58d675abb73cbaaf810d186f813a8fedacaa0"
+        "size": 55776,
+        "sha1": "e5230e3bd240637e6618ea1ad6cbd8cc73a3699e"
       },
       {
         "path": "Scripts/megamanager/api.lua",
@@ -91,8 +107,8 @@
       },
       {
         "path": "modinfo.lua",
-        "size": 10897,
-        "sha1": "3b4527cdd7a870f0d4f06f4c6b8240f43c626a66"
+        "size": 11785,
+        "sha1": "abdb7a37eb368d035f3461db2befa8603751a450"
       }
     ]
   }
