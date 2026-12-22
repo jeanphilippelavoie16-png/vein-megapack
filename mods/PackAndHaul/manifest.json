@@ -3,18 +3,26 @@
   "name": "DrBanjara's Pack & Haul",
   "author": "DrBanjara",
   "description": "Seven new backpacks: six made at the workbench, all found as loot, fewer free bags on zombies.",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "game_versions": [
     "0.026"
   ],
-  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/PackAndHaul-v0.1.0/PackAndHaul-0.1.0.mm.zip",
-  "sha256": "a88b52c97d682dea2c0c97048310f787fb1173e6d309d38678a312c65c988125",
-  "size": 39548639,
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/PackAndHaul-v1.0.0/PackAndHaul-1.0.0.mm.zip",
+  "sha256": "ea7f2f2c0623c894ce04a8f2da11da6f91bb36fc795a954e5fd94670ca7a33aa",
+  "size": 39548691,
   "released": "2026-12-22",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/PackAndHaul/Scripts/config.lua"
   ],
   "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-22",
+      "changes": [
+        "First full release",
+        "Same features as 0.1.0: nothing else changed"
+      ]
+    },
     {
       "version": "0.1.0",
       "date": "2026-12-22",
@@ -33,30 +41,30 @@
     "status": "ready",
     "status_note": "",
     "nexus_dir": "PackAndHaul",
-    "sha1": "5a78e8c18dbde20c8ab9148a27dde994e8ef6004",
-    "github_tag": "PackAndHaul-v0.1.0",
+    "sha1": "12048041745a530733e3c83de904f349d353b827",
+    "github_tag": "PackAndHaul-v1.0.0",
     "assets": {
       "mm_update_zip": {
-        "file": "PackAndHaul-0.1.0.mm.zip",
-        "size": 39548639,
-        "sha1": "5a78e8c18dbde20c8ab9148a27dde994e8ef6004",
-        "sha256": "a88b52c97d682dea2c0c97048310f787fb1173e6d309d38678a312c65c988125"
+        "file": "PackAndHaul-1.0.0.mm.zip",
+        "size": 39548691,
+        "sha1": "12048041745a530733e3c83de904f349d353b827",
+        "sha256": "ea7f2f2c0623c894ce04a8f2da11da6f91bb36fc795a954e5fd94670ca7a33aa"
       },
       "manual_zip": {
-        "file": "PackAndHaul-0.1.0.zip",
-        "size": 39548789,
-        "sha1": "e4e37a9d1004892e7671b2300f31114175d0881d",
-        "sha256": "43301cfb5c6ac249d604a10fac63f0b25d015fa2c7f748f29e7d274e5673cd36"
+        "file": "PackAndHaul-1.0.0.zip",
+        "size": 39548841,
+        "sha1": "f725c9c12b689655b4ce98e2f8add27136ada765",
+        "sha256": "31c25decdd222992d8ec645149e705a79c27350ab9de0eb6898e1a7a5be40f81"
       },
       "github_full_zip": {
-        "file": "PackAndHaul-0.1.0.zip",
-        "size": 39548789,
-        "sha1": "e4e37a9d1004892e7671b2300f31114175d0881d",
-        "sha256": "43301cfb5c6ac249d604a10fac63f0b25d015fa2c7f748f29e7d274e5673cd36"
+        "file": "PackAndHaul-1.0.0.zip",
+        "size": 39548841,
+        "sha1": "f725c9c12b689655b4ce98e2f8add27136ada765",
+        "sha256": "31c25decdd222992d8ec645149e705a79c27350ab9de0eb6898e1a7a5be40f81"
       }
     },
-    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/PackAndHaul-v0.1.0/PackAndHaul-0.1.0.zip",
-    "nexus_main_file": "PackAndHaul-0.1.0.zip",
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/PackAndHaul-v1.0.0/PackAndHaul-1.0.0.zip",
+    "nexus_main_file": "PackAndHaul-1.0.0.zip",
     "files": [
       {
         "path": "Scripts/config.lua",
@@ -81,7 +89,7 @@
       {
         "path": "Scripts/main.lua",
         "size": 12927,
-        "sha1": "3eb2f15657292fab8334f16674b9fb1eabd3f4b7"
+        "sha1": "68978009715917896b98014c0599ddb628597e48"
       },
       {
         "path": "Scripts/ph_data.lua",
@@ -105,8 +113,8 @@
       },
       {
         "path": "modinfo.lua",
-        "size": 3021,
-        "sha1": "728391650caaf2f4b43c785773630fc7013f79ee"
+        "size": 3158,
+        "sha1": "15544f3229f14c036d073cb5adec26d018a1af21"
       },
       {
         "path": "native/mp_native.cfg",

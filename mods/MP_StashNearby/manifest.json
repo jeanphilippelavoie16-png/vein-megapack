@@ -3,18 +3,26 @@
   "name": "DrBanjara's Stash Nearby",
   "author": "DrBanjara",
   "description": "One key puts your items away in every container around you: same item first, then same category. Locked containers are never touched; starred items stay with you.",
-  "version": "0.3.0",
+  "version": "1.0.0",
   "game_versions": [
     "0.026"
   ],
-  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.3.0/MP_StashNearby-0.3.0.mm.zip",
-  "sha256": "fcfc33cbbb303195958776f508fd57e3db9a4ab4b2c6261f044750ef2ef0c4db",
-  "size": 28648,
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v1.0.0/MP_StashNearby-1.0.0.mm.zip",
+  "sha256": "94ec0856d15ad4c078d91c867aa9df4af5d1ec82f9569911e84196d3abeaeda0",
+  "size": 28690,
   "released": "2026-12-22",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/MP_StashNearby/Scripts/config.lua"
   ],
   "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-22",
+      "changes": [
+        "First full release",
+        "Same features as 0.3.0: nothing else changed"
+      ]
+    },
     {
       "version": "0.3.0",
       "date": "2026-12-22",
@@ -48,30 +56,30 @@
     "status": "ready",
     "status_note": "",
     "nexus_dir": "MP_StashNearby",
-    "sha1": "869825c99ca61e29e5c1204ed19850efccb2d67d",
-    "github_tag": "MP_StashNearby-v0.3.0",
+    "sha1": "e9cad67d05b33f7a1546068d7278a0a7ed878658",
+    "github_tag": "MP_StashNearby-v1.0.0",
     "assets": {
       "mm_update_zip": {
-        "file": "MP_StashNearby-0.3.0.mm.zip",
-        "size": 28648,
-        "sha1": "869825c99ca61e29e5c1204ed19850efccb2d67d",
-        "sha256": "fcfc33cbbb303195958776f508fd57e3db9a4ab4b2c6261f044750ef2ef0c4db"
+        "file": "MP_StashNearby-1.0.0.mm.zip",
+        "size": 28690,
+        "sha1": "e9cad67d05b33f7a1546068d7278a0a7ed878658",
+        "sha256": "94ec0856d15ad4c078d91c867aa9df4af5d1ec82f9569911e84196d3abeaeda0"
       },
       "manual_zip": {
-        "file": "MP_StashNearby-0.3.0.zip",
-        "size": 28708,
-        "sha1": "1eb1a38232843f0c407f6c51f906c41787f2d5a2",
-        "sha256": "cfab1defc65c98a892524f4fc032db84c2da6dc32df7b28dc9c2f9eb82799efe"
+        "file": "MP_StashNearby-1.0.0.zip",
+        "size": 28750,
+        "sha1": "72b0ad2c628cddf1cbb411f936d07b6657c5607f",
+        "sha256": "8d34c44fcf62c33487b8adf205d3beffe60a0d7d8cfa3be8641b969f4c9ce0fc"
       },
       "github_full_zip": {
-        "file": "MP_StashNearby-0.3.0.zip",
-        "size": 28708,
-        "sha1": "1eb1a38232843f0c407f6c51f906c41787f2d5a2",
-        "sha256": "cfab1defc65c98a892524f4fc032db84c2da6dc32df7b28dc9c2f9eb82799efe"
+        "file": "MP_StashNearby-1.0.0.zip",
+        "size": 28750,
+        "sha1": "72b0ad2c628cddf1cbb411f936d07b6657c5607f",
+        "sha256": "8d34c44fcf62c33487b8adf205d3beffe60a0d7d8cfa3be8641b969f4c9ce0fc"
       }
     },
-    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.3.0/MP_StashNearby-0.3.0.zip",
-    "nexus_main_file": "MP_StashNearby-0.3.0.zip",
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v1.0.0/MP_StashNearby-1.0.0.zip",
+    "nexus_main_file": "MP_StashNearby-1.0.0.zip",
     "files": [
       {
         "path": "Scripts/config.lua",
@@ -81,7 +89,7 @@
       {
         "path": "Scripts/main.lua",
         "size": 12475,
-        "sha1": "e25c1d3a5cec481c48391557a1c08a04c844f49e"
+        "sha1": "205730f4e728229575a53fb5e2ba738d334369da"
       },
       {
         "path": "Scripts/megamanager/api.lua",
@@ -91,7 +99,7 @@
       {
         "path": "Scripts/megapack/stash.lua",
         "size": 61180,
-        "sha1": "a8e3695be54acab39ab5b3d6bab58b6209e5dc23"
+        "sha1": "08cee9c096682d85fc3cd0a9435546849c806881"
       },
       {
         "path": "enabled.txt",
@@ -100,8 +108,8 @@
       },
       {
         "path": "modinfo.lua",
-        "size": 7211,
-        "sha1": "23ecb633ba8277a6110a9637051245c060fde4bb"
+        "size": 7339,
+        "sha1": "01c48c109ad60ba440b283bbf9d8b69105851e80"
       }
     ]
   }

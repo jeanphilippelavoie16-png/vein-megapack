@@ -3,18 +3,26 @@
   "name": "DrBanjara's Frontline Kit",
   "author": "DrBanjara",
   "description": "Plate carrier, high-cut helmet, NV-14 night vision, combat shirt and pants: crafted at the workbench or found in military places.",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "game_versions": [
     "0.026"
   ],
-  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/FrontlineKit-v0.1.0/FrontlineKit-0.1.0.mm.zip",
-  "sha256": "643f07e05bed6ced3bd9f0e1a70fa889e8608a733d99e7ffdefbffd7c3106fca",
-  "size": 72713647,
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/FrontlineKit-v1.0.0/FrontlineKit-1.0.0.mm.zip",
+  "sha256": "949151e75089bf8d05e4c2da86566b0a910446c2717524094c02bb9650a7ba7c",
+  "size": 72713680,
   "released": "2026-12-22",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/FrontlineKit/Scripts/config.lua"
   ],
   "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-22",
+      "changes": [
+        "First full release",
+        "Same features as 0.1.0: nothing else changed"
+      ]
+    },
     {
       "version": "0.1.0",
       "date": "2026-12-22",
@@ -32,30 +40,30 @@
     "status": "ready",
     "status_note": "",
     "nexus_dir": "FrontlineKit",
-    "sha1": "e44dd669494a66e4ed9c0b904e91ba1b022ff708",
-    "github_tag": "FrontlineKit-v0.1.0",
+    "sha1": "62f060ee43faf2b41329590651a6493df102d252",
+    "github_tag": "FrontlineKit-v1.0.0",
     "assets": {
       "mm_update_zip": {
-        "file": "FrontlineKit-0.1.0.mm.zip",
-        "size": 72713647,
-        "sha1": "e44dd669494a66e4ed9c0b904e91ba1b022ff708",
-        "sha256": "643f07e05bed6ced3bd9f0e1a70fa889e8608a733d99e7ffdefbffd7c3106fca"
+        "file": "FrontlineKit-1.0.0.mm.zip",
+        "size": 72713680,
+        "sha1": "62f060ee43faf2b41329590651a6493df102d252",
+        "sha256": "949151e75089bf8d05e4c2da86566b0a910446c2717524094c02bb9650a7ba7c"
       },
       "manual_zip": {
-        "file": "FrontlineKit-0.1.0.zip",
-        "size": 72713797,
-        "sha1": "6533a92d3658a53be4da46830fd98f322b137764",
-        "sha256": "16bb791f536245f50cd94a624dfc4aeea225b5269295ac76f8c161e076e7e671"
+        "file": "FrontlineKit-1.0.0.zip",
+        "size": 72713830,
+        "sha1": "b8dd36428f5cc2d844ae58a847ee4e3a87b19ac5",
+        "sha256": "9706850d4e8b28707f00d55831892a014dc3d763d8b1c7a786650c0df3792f5a"
       },
       "github_full_zip": {
-        "file": "FrontlineKit-0.1.0.zip",
-        "size": 72713797,
-        "sha1": "6533a92d3658a53be4da46830fd98f322b137764",
-        "sha256": "16bb791f536245f50cd94a624dfc4aeea225b5269295ac76f8c161e076e7e671"
+        "file": "FrontlineKit-1.0.0.zip",
+        "size": 72713830,
+        "sha1": "b8dd36428f5cc2d844ae58a847ee4e3a87b19ac5",
+        "sha256": "9706850d4e8b28707f00d55831892a014dc3d763d8b1c7a786650c0df3792f5a"
       }
     },
-    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/FrontlineKit-v0.1.0/FrontlineKit-0.1.0.zip",
-    "nexus_main_file": "FrontlineKit-0.1.0.zip",
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/FrontlineKit-v1.0.0/FrontlineKit-1.0.0.zip",
+    "nexus_main_file": "FrontlineKit-1.0.0.zip",
     "files": [
       {
         "path": "Scripts/config.lua",
@@ -84,8 +92,8 @@
       },
       {
         "path": "Scripts/main.lua",
-        "size": 20755,
-        "sha1": "6d251f590cfe0ca1ecb21d569aa4b58d92f84de6"
+        "size": 20745,
+        "sha1": "fbd281a4e6341ea7ac778818c679b225932b0b80"
       },
       {
         "path": "cover.png",
@@ -104,8 +112,8 @@
       },
       {
         "path": "modinfo.lua",
-        "size": 3868,
-        "sha1": "c3f0a7789013842e62730e7ce786ef1e936b0f6a"
+        "size": 4005,
+        "sha1": "c945ab621789cbf7b917ecb1a9a715cc82e05872"
       },
       {
         "path": "native/mp_native.cfg",

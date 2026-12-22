@@ -3,18 +3,26 @@
   "name": "DrBanjara's Quick Wheel",
   "author": "DrBanjara",
   "description": "Hold Q: a wheel with the weapons and heals you carry. Release on one to equip it or use it.",
-  "version": "0.2.1",
+  "version": "1.0.0",
   "game_versions": [
     "0.026"
   ],
-  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/QuickWheel-v0.2.1/QuickWheel-0.2.1.mm.zip",
-  "sha256": "fd7605eae46634b5456bb68556a82184f89e0cc34e68030949ecd128e530798a",
-  "size": 390827,
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/QuickWheel-v1.0.0/QuickWheel-1.0.0.mm.zip",
+  "sha256": "5d127baa1109e04c0147783705e0cc60eedf445972ce8182374405cc7f807db7",
+  "size": 390875,
   "released": "2026-12-22",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/QuickWheel/Scripts/config.lua"
   ],
   "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-22",
+      "changes": [
+        "First full release",
+        "Same features as 0.2.1: nothing else changed"
+      ]
+    },
     {
       "version": "0.2.1",
       "date": "2026-12-22",
@@ -48,30 +56,30 @@
     "status": "ready",
     "status_note": "",
     "nexus_dir": "QuickWheel",
-    "sha1": "ee13030b73bec5c91d040a2f3ae44cb08ce01a29",
-    "github_tag": "QuickWheel-v0.2.1",
+    "sha1": "bbf0994ee6365cfeb117220deb358908f21600d1",
+    "github_tag": "QuickWheel-v1.0.0",
     "assets": {
       "mm_update_zip": {
-        "file": "QuickWheel-0.2.1.mm.zip",
-        "size": 390827,
-        "sha1": "ee13030b73bec5c91d040a2f3ae44cb08ce01a29",
-        "sha256": "fd7605eae46634b5456bb68556a82184f89e0cc34e68030949ecd128e530798a"
+        "file": "QuickWheel-1.0.0.mm.zip",
+        "size": 390875,
+        "sha1": "bbf0994ee6365cfeb117220deb358908f21600d1",
+        "sha256": "5d127baa1109e04c0147783705e0cc60eedf445972ce8182374405cc7f807db7"
       },
       "manual_zip": {
-        "file": "QuickWheel-0.2.1.zip",
-        "size": 390927,
-        "sha1": "544469005e657e099b3e4851c8a17613d162a152",
-        "sha256": "f0e165ad7e821a6a34f1d2d5787b1301a3902ed9c04a022b66b79d02cee55656"
+        "file": "QuickWheel-1.0.0.zip",
+        "size": 390975,
+        "sha1": "acdcf83e909d9894a2d5bf21e016de9e862faebc",
+        "sha256": "e58ab96f931a0f95ff4a56c90e6ef11d68819c9177b00f95525bb26704ff271f"
       },
       "github_full_zip": {
-        "file": "QuickWheel-0.2.1.zip",
-        "size": 390927,
-        "sha1": "544469005e657e099b3e4851c8a17613d162a152",
-        "sha256": "f0e165ad7e821a6a34f1d2d5787b1301a3902ed9c04a022b66b79d02cee55656"
+        "file": "QuickWheel-1.0.0.zip",
+        "size": 390975,
+        "sha1": "acdcf83e909d9894a2d5bf21e016de9e862faebc",
+        "sha256": "e58ab96f931a0f95ff4a56c90e6ef11d68819c9177b00f95525bb26704ff271f"
       }
     },
-    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/QuickWheel-v0.2.1/QuickWheel-0.2.1.zip",
-    "nexus_main_file": "QuickWheel-0.2.1.zip",
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/QuickWheel-v1.0.0/QuickWheel-1.0.0.zip",
+    "nexus_main_file": "QuickWheel-1.0.0.zip",
     "files": [
       {
         "path": "Scripts/config.lua",
@@ -81,7 +89,7 @@
       {
         "path": "Scripts/main.lua",
         "size": 1698,
-        "sha1": "afbc33b47456d561e3bd8832810bd297bb44d27c"
+        "sha1": "2b1c8abfc5b4ed54eb93072d6b8fe128a5213129"
       },
       {
         "path": "Scripts/treatment.lua",
@@ -105,8 +113,8 @@
       },
       {
         "path": "modinfo.lua",
-        "size": 4187,
-        "sha1": "ee8ed73c89d9b819bf5862c4fabb61df8520b773"
+        "size": 4323,
+        "sha1": "3cea7ca34764f08aa234ca1e803943b72ec9b2db"
       },
       {
         "path": "../../../../../Content/Paks/~mods/QuickWheel_P.pak",

@@ -3,19 +3,27 @@
   "name": "DrBanjara's Survival Settings",
   "author": "DrBanjara",
   "description": "Bag, container, fridge and vehicle capacity, stack sizes, spoil speed, generator fuel, XP and lockpicking: one preset or your own values.",
-  "version": "0.2.3",
+  "version": "1.0.0",
   "game_versions": [
     "0.026"
   ],
-  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.3/MP_SurvivalSettings-0.2.3.mm.zip",
-  "sha256": "0afe3ec332af0e7c93f6864e051fe1604ca42f91ffe913f1df3fd9e40c4a2ebf",
-  "size": 24086,
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v1.0.0/MP_SurvivalSettings-1.0.0.mm.zip",
+  "sha256": "1bec3f5230e3daaf743184427384476fa43e9b81cb4b3f30926d8d98ca530f2d",
+  "size": 24130,
   "released": "2026-12-22",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/Scripts/config.lua",
     "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/data/"
   ],
   "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-22",
+      "changes": [
+        "First full release",
+        "Same features as 0.2.3: nothing else changed"
+      ]
+    },
     {
       "version": "0.2.3",
       "date": "2026-12-22",
@@ -60,30 +68,30 @@
     "status": "ready",
     "status_note": "",
     "nexus_dir": "MP_SurvivalSettings",
-    "sha1": "9489a00f142d16e54aeb82966e2570cbfd073b7d",
-    "github_tag": "MP_SurvivalSettings-v0.2.3",
+    "sha1": "097141cd7c4549eb35ca9f81b6e47e5da961d366",
+    "github_tag": "MP_SurvivalSettings-v1.0.0",
     "assets": {
       "mm_update_zip": {
-        "file": "MP_SurvivalSettings-0.2.3.mm.zip",
-        "size": 24086,
-        "sha1": "9489a00f142d16e54aeb82966e2570cbfd073b7d",
-        "sha256": "0afe3ec332af0e7c93f6864e051fe1604ca42f91ffe913f1df3fd9e40c4a2ebf"
+        "file": "MP_SurvivalSettings-1.0.0.mm.zip",
+        "size": 24130,
+        "sha1": "097141cd7c4549eb35ca9f81b6e47e5da961d366",
+        "sha256": "1bec3f5230e3daaf743184427384476fa43e9b81cb4b3f30926d8d98ca530f2d"
       },
       "manual_zip": {
-        "file": "MP_SurvivalSettings-0.2.3.zip",
-        "size": 24136,
-        "sha1": "66775fe4003f935e7531b32e15fb7483448ca6f6",
-        "sha256": "ec94fbb7d8bf23c0ce61355fc1aa641a06273f46b2726e684da75ca20725c1fd"
+        "file": "MP_SurvivalSettings-1.0.0.zip",
+        "size": 24180,
+        "sha1": "181939b248b3ef0ca758387c9f5413ad0ca90f80",
+        "sha256": "dcfbff6a717a3ee08e3a9238cabc578029a544b6d50ad0f097cec68f98ac6f5a"
       },
       "github_full_zip": {
-        "file": "MP_SurvivalSettings-0.2.3.zip",
-        "size": 24136,
-        "sha1": "66775fe4003f935e7531b32e15fb7483448ca6f6",
-        "sha256": "ec94fbb7d8bf23c0ce61355fc1aa641a06273f46b2726e684da75ca20725c1fd"
+        "file": "MP_SurvivalSettings-1.0.0.zip",
+        "size": 24180,
+        "sha1": "181939b248b3ef0ca758387c9f5413ad0ca90f80",
+        "sha256": "dcfbff6a717a3ee08e3a9238cabc578029a544b6d50ad0f097cec68f98ac6f5a"
       }
     },
-    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.3/MP_SurvivalSettings-0.2.3.zip",
-    "nexus_main_file": "MP_SurvivalSettings-0.2.3.zip",
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v1.0.0/MP_SurvivalSettings-1.0.0.zip",
+    "nexus_main_file": "MP_SurvivalSettings-1.0.0.zip",
     "files": [
       {
         "path": "Scripts/config.lua",
@@ -93,7 +101,7 @@
       {
         "path": "Scripts/main.lua",
         "size": 55776,
-        "sha1": "e5230e3bd240637e6618ea1ad6cbd8cc73a3699e"
+        "sha1": "1e0fe5f5168ebe35b1ba93f78322331de9387fad"
       },
       {
         "path": "Scripts/megamanager/api.lua",
@@ -107,8 +115,8 @@
       },
       {
         "path": "modinfo.lua",
-        "size": 11785,
-        "sha1": "abdb7a37eb368d035f3461db2befa8603751a450"
+        "size": 11913,
+        "sha1": "52a64a9139725329ae7bbc82ff1b8c38ff36fdf4"
       }
     ]
   }

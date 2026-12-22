@@ -3,18 +3,26 @@
   "name": "DrBanjara's UI Overhaul",
   "author": "DrBanjara",
   "description": "A new Tab inventory and loot window: items grouped by type, filters, search, weights, nearby containers in one list, and a Modify screen for guns.",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "game_versions": [
     "0.026"
   ],
-  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/UIOverhaul-v0.1.0/UIOverhaul-0.1.0.mm.zip",
-  "sha256": "335bffd8ce4edf5f5ad4a48211211eee9e889912b90a7329b73275f2c9266e92",
-  "size": 903930,
+  "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/UIOverhaul-v1.0.0/UIOverhaul-1.0.0.mm.zip",
+  "sha256": "2e69008db4426b22bf36e7bc19d5f0e05922c724efda5c5b2b67d0a551c804ce",
+  "size": 903977,
   "released": "2026-12-22",
   "keep": [
     "Binaries/Win64/ue4ss/Mods/UIOverhaul/Scripts/config.lua"
   ],
   "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-22",
+      "changes": [
+        "First full release",
+        "Same features as 0.1.0: nothing else changed"
+      ]
+    },
     {
       "version": "0.1.0",
       "date": "2026-12-22",
@@ -27,30 +35,30 @@
     "status": "ready",
     "status_note": "",
     "nexus_dir": "UIOverhaul",
-    "sha1": "436d7711d0067824cd23ec522a42d7019208d57e",
-    "github_tag": "UIOverhaul-v0.1.0",
+    "sha1": "081d2d7bb7e65335e6000314a6992149fd5b55e6",
+    "github_tag": "UIOverhaul-v1.0.0",
     "assets": {
       "mm_update_zip": {
-        "file": "UIOverhaul-0.1.0.mm.zip",
-        "size": 903930,
-        "sha1": "436d7711d0067824cd23ec522a42d7019208d57e",
-        "sha256": "335bffd8ce4edf5f5ad4a48211211eee9e889912b90a7329b73275f2c9266e92"
+        "file": "UIOverhaul-1.0.0.mm.zip",
+        "size": 903977,
+        "sha1": "081d2d7bb7e65335e6000314a6992149fd5b55e6",
+        "sha256": "2e69008db4426b22bf36e7bc19d5f0e05922c724efda5c5b2b67d0a551c804ce"
       },
       "manual_zip": {
-        "file": "UIOverhaul-0.1.0.zip",
-        "size": 904070,
-        "sha1": "42e18631d489f5f110edaa3bf9ce6ea3b6881f2f",
-        "sha256": "6e675b1b6268ad929770bb3acfd3f8c53332b4cbb344dd6c205b1fdf5f608b33"
+        "file": "UIOverhaul-1.0.0.zip",
+        "size": 904117,
+        "sha1": "5628ab7db71164bc19ebbc162aeb998c92e4b60c",
+        "sha256": "a493ecd05efb115922a080366c596b769139cb8aacbd87a3d68a5f474a3cc287"
       },
       "github_full_zip": {
-        "file": "UIOverhaul-0.1.0.zip",
-        "size": 904070,
-        "sha1": "42e18631d489f5f110edaa3bf9ce6ea3b6881f2f",
-        "sha256": "6e675b1b6268ad929770bb3acfd3f8c53332b4cbb344dd6c205b1fdf5f608b33"
+        "file": "UIOverhaul-1.0.0.zip",
+        "size": 904117,
+        "sha1": "5628ab7db71164bc19ebbc162aeb998c92e4b60c",
+        "sha256": "a493ecd05efb115922a080366c596b769139cb8aacbd87a3d68a5f474a3cc287"
       }
     },
-    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/UIOverhaul-v0.1.0/UIOverhaul-0.1.0.zip",
-    "nexus_main_file": "UIOverhaul-0.1.0.zip",
+    "manual_download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/UIOverhaul-v1.0.0/UIOverhaul-1.0.0.zip",
+    "nexus_main_file": "UIOverhaul-1.0.0.zip",
     "files": [
       {
         "path": "Scripts/config.lua",
@@ -60,7 +68,7 @@
       {
         "path": "Scripts/main.lua",
         "size": 3391,
-        "sha1": "1027ba5fc1c8a2be24e2a753d68460223f8ce21d"
+        "sha1": "6adcfbffb7f70a7a763315ccf3fd932f308a8714"
       },
       {
         "path": "Scripts/ui_v3_equip.lua",
@@ -104,8 +112,8 @@
       },
       {
         "path": "modinfo.lua",
-        "size": 3394,
-        "sha1": "b68605f381304c88d0454411958abf62ffda2146"
+        "size": 3530,
+        "sha1": "93c4daa0dab3229cad35eeefe5b19c7a37b168c0"
       },
       {
         "path": "../../../../../Content/Paks/~mods/UIOverhaul_P.pak",

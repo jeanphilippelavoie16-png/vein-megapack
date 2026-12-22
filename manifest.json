@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T18:47:23Z",
+  "generated": "2026-12-22T22:20:39Z",
   "repo": "jeanphilippelavoie16-png/vein-megapack",
   "mods": [
     {
@@ -73,19 +73,27 @@
       "name": "DrBanjara's Survival Settings",
       "author": "DrBanjara",
       "description": "Bag, container, fridge and vehicle capacity, stack sizes, spoil speed, generator fuel, XP and lockpicking: one preset or your own values.",
-      "version": "0.2.3",
+      "version": "1.0.0",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v0.2.3/MP_SurvivalSettings-0.2.3.mm.zip",
-      "sha256": "0afe3ec332af0e7c93f6864e051fe1604ca42f91ffe913f1df3fd9e40c4a2ebf",
-      "size": 24086,
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_SurvivalSettings-v1.0.0/MP_SurvivalSettings-1.0.0.mm.zip",
+      "sha256": "1bec3f5230e3daaf743184427384476fa43e9b81cb4b3f30926d8d98ca530f2d",
+      "size": 24130,
       "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/Scripts/config.lua",
         "Binaries/Win64/ue4ss/Mods/MP_SurvivalSettings/data/"
       ],
       "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-22",
+          "changes": [
+            "First full release",
+            "Same features as 0.2.3: nothing else changed"
+          ]
+        },
         {
           "version": "0.2.3",
           "date": "2026-12-22",
@@ -132,18 +140,26 @@
       "name": "DrBanjara's Stash Nearby",
       "author": "DrBanjara",
       "description": "One key puts your items away in every container around you: same item first, then same category. Locked containers are never touched; starred items stay with you.",
-      "version": "0.3.0",
+      "version": "1.0.0",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v0.3.0/MP_StashNearby-0.3.0.mm.zip",
-      "sha256": "fcfc33cbbb303195958776f508fd57e3db9a4ab4b2c6261f044750ef2ef0c4db",
-      "size": 28648,
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/MP_StashNearby-v1.0.0/MP_StashNearby-1.0.0.mm.zip",
+      "sha256": "94ec0856d15ad4c078d91c867aa9df4af5d1ec82f9569911e84196d3abeaeda0",
+      "size": 28690,
       "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/MP_StashNearby/Scripts/config.lua"
       ],
       "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-22",
+          "changes": [
+            "First full release",
+            "Same features as 0.3.0: nothing else changed"
+          ]
+        },
         {
           "version": "0.3.0",
           "date": "2026-12-22",
@@ -296,18 +312,26 @@
       "name": "DrBanjara's Pack & Haul",
       "author": "DrBanjara",
       "description": "Seven new backpacks: six made at the workbench, all found as loot, fewer free bags on zombies.",
-      "version": "0.1.0",
+      "version": "1.0.0",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/PackAndHaul-v0.1.0/PackAndHaul-0.1.0.mm.zip",
-      "sha256": "a88b52c97d682dea2c0c97048310f787fb1173e6d309d38678a312c65c988125",
-      "size": 39548639,
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/PackAndHaul-v1.0.0/PackAndHaul-1.0.0.mm.zip",
+      "sha256": "ea7f2f2c0623c894ce04a8f2da11da6f91bb36fc795a954e5fd94670ca7a33aa",
+      "size": 39548691,
       "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/PackAndHaul/Scripts/config.lua"
       ],
       "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-22",
+          "changes": [
+            "First full release",
+            "Same features as 0.1.0: nothing else changed"
+          ]
+        },
         {
           "version": "0.1.0",
           "date": "2026-12-22",
@@ -328,18 +352,26 @@
       "name": "DrBanjara's Frontline Kit",
       "author": "DrBanjara",
       "description": "Plate carrier, high-cut helmet, NV-14 night vision, combat shirt and pants: crafted at the workbench or found in military places.",
-      "version": "0.1.0",
+      "version": "1.0.0",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/FrontlineKit-v0.1.0/FrontlineKit-0.1.0.mm.zip",
-      "sha256": "643f07e05bed6ced3bd9f0e1a70fa889e8608a733d99e7ffdefbffd7c3106fca",
-      "size": 72713647,
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/FrontlineKit-v1.0.0/FrontlineKit-1.0.0.mm.zip",
+      "sha256": "949151e75089bf8d05e4c2da86566b0a910446c2717524094c02bb9650a7ba7c",
+      "size": 72713680,
       "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/FrontlineKit/Scripts/config.lua"
       ],
       "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-22",
+          "changes": [
+            "First full release",
+            "Same features as 0.1.0: nothing else changed"
+          ]
+        },
         {
           "version": "0.1.0",
           "date": "2026-12-22",
@@ -359,18 +391,26 @@
       "name": "DrBanjara's UI Overhaul",
       "author": "DrBanjara",
       "description": "A new Tab inventory and loot window: items grouped by type, filters, search, weights, nearby containers in one list, and a Modify screen for guns.",
-      "version": "0.1.0",
+      "version": "1.0.0",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/UIOverhaul-v0.1.0/UIOverhaul-0.1.0.mm.zip",
-      "sha256": "335bffd8ce4edf5f5ad4a48211211eee9e889912b90a7329b73275f2c9266e92",
-      "size": 903930,
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/UIOverhaul-v1.0.0/UIOverhaul-1.0.0.mm.zip",
+      "sha256": "2e69008db4426b22bf36e7bc19d5f0e05922c724efda5c5b2b67d0a551c804ce",
+      "size": 903977,
       "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/UIOverhaul/Scripts/config.lua"
       ],
       "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-22",
+          "changes": [
+            "First full release",
+            "Same features as 0.1.0: nothing else changed"
+          ]
+        },
         {
           "version": "0.1.0",
           "date": "2026-12-22",
@@ -385,18 +425,26 @@
       "name": "DrBanjara's Quick Wheel",
       "author": "DrBanjara",
       "description": "Hold Q: a wheel with the weapons and heals you carry. Release on one to equip it or use it.",
-      "version": "0.2.1",
+      "version": "1.0.0",
       "game_versions": [
         "0.026"
       ],
-      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/QuickWheel-v0.2.1/QuickWheel-0.2.1.mm.zip",
-      "sha256": "fd7605eae46634b5456bb68556a82184f89e0cc34e68030949ecd128e530798a",
-      "size": 390827,
+      "download": "https://github.com/jeanphilippelavoie16-png/vein-megapack/releases/download/QuickWheel-v1.0.0/QuickWheel-1.0.0.mm.zip",
+      "sha256": "5d127baa1109e04c0147783705e0cc60eedf445972ce8182374405cc7f807db7",
+      "size": 390875,
       "released": "2026-12-22",
       "keep": [
         "Binaries/Win64/ue4ss/Mods/QuickWheel/Scripts/config.lua"
       ],
       "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-22",
+          "changes": [
+            "First full release",
+            "Same features as 0.2.1: nothing else changed"
+          ]
+        },
         {
           "version": "0.2.1",
           "date": "2026-12-22",
