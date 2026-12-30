@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-5oPn89qOmwsbg7/uGLkWtKhar2ATQbSR+j778Ij0Xy8='; style-src 'sha256-PbDIZi51JZJ6u4W3YyXHQF7z4s/P9qvjomjvjw+6CKc='; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-2erwzhII6X9z1T9PrkgqoANuDC8sFlxxq0xraE+bZiQ='; style-src 'sha256-ZuhANFpR5g/Le9LiAVv5+zR/SEn35OVzkrz6tLmCKoM='; font-src 'self'; img-src 'self'; connect-src https://api.nexusmods.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
 <title>Mod updates - DrBanjara's mods for VEIN</title><meta name="description" content="The latest version of every DrBanjara mod for VEIN, with its Nexus page.">
 <style>
@@ -26,6 +26,7 @@ td p{color:#D0CBC2;font-size:15px}
 .st{display:none;font-size:15px;font-weight:700}.list .st:not(:empty){display:block}.ok{color:var(--green)}.new{color:var(--amber)}
 .get{font:600 14px Oswald;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
 .get.go{background:var(--amber);color:var(--ink);padding:9px 14px;display:inline-block}
+.why{color:var(--amber)}.vx{display:none;font-size:14px;margin-top:8px}.go+.vx{display:block}
 .txt{max-width:760px;margin-bottom:16px}.small{color:var(--muted);font-size:14px}#note:empty{display:none}
 code{background:var(--panel2);padding:1px 6px;font-size:15px;overflow-wrap:anywhere}
 footer{margin-top:40px;border-top:6px solid var(--amber);padding:28px 0 48px;color:var(--muted);font-size:14px}
@@ -37,47 +38,57 @@ td{padding:0;border:0}td:first-child{grid-column:1/-1}}
 <header><div class="wrap"><span class="tab">DRBANJARA'S</span><h1>Mod updates</h1><p id="sum" class="lead">The latest version of each mod on Nexus.</p></div></header>
 <main class="wrap">
 <table><thead><tr><th>Mod</th><th>Latest</th><th>Date</th><th>Download</th></tr></thead><tbody id="rows">
-<tr data-id="MegaManager" data-v="1.3.4"><td><b>Mod Manager</b><p>A Mods page on the main menu: on and off, settings and a health check.</p><span class="st"></span></td><td class="v">1.3.4</td><td class="d">2026-12-28</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/251?tab=files" rel="noopener noreferrer" aria-label="Mod Manager on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="" data-v="1.4.0"><td><b>Complete Collection</b><p>All 24 of these mods in one download.</p><span class="st"></span></td><td class="v">1.4.0</td><td class="d">2026-12-29</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/254?tab=files" rel="noopener noreferrer" aria-label="Complete Collection on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="HordeNights" data-v="1.0.7"><td><b>Horde Nights</b><p>Every 7th night a growing horde attacks your base.</p><span class="st"></span></td><td class="v">1.0.7</td><td class="d">2026-12-26</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/250?tab=files" rel="noopener noreferrer" aria-label="Horde Nights on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="MP_SurvivalSettings" data-v="1.0.5"><td><b>Survival Settings</b><p>Bigger bags, storage and stacks, slower spoiling, more XP.</p><span class="st"></span></td><td class="v">1.0.5</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/252?tab=files" rel="noopener noreferrer" aria-label="Survival Settings on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="QuickActionsWheel" data-v="1.1.4"><td><b>Better Interactions</b><p>A clearer list of actions that says why one is blocked.</p><span class="st"></span></td><td class="v">1.1.4</td><td class="d">2026-12-30</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/253?tab=files" rel="noopener noreferrer" aria-label="Better Interactions on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="UIOverhaul" data-v="1.0.13"><td><b>UI Overhaul</b><p>New inventory and loot windows, items grouped by type.</p><span class="st"></span></td><td class="v">1.0.13</td><td class="d">2026-12-30</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/255?tab=files" rel="noopener noreferrer" aria-label="UI Overhaul on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="QuickWheel" data-v="1.0.2"><td><b>Quick Wheel</b><p>Hold Q: your weapons and heals on one wheel.</p><span class="st"></span></td><td class="v">1.0.2</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/256?tab=files" rel="noopener noreferrer" aria-label="Quick Wheel on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="MP_StashNearby" data-v="1.0.2"><td><b>Stash Nearby</b><p>One key puts your items away in the containers around you.</p><span class="st"></span></td><td class="v">1.0.2</td><td class="d">2026-12-28</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/257?tab=files" rel="noopener noreferrer" aria-label="Stash Nearby on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="EdgeAndIron" data-v="1.4.0"><td><b>Edge and Iron</b><p>Melee weapons: knives, machetes, axes, hammers and swords.</p><span class="st"></span></td><td class="v">1.4.0</td><td class="d">2026-12-28</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/258?tab=files" rel="noopener noreferrer" aria-label="Edge and Iron on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="SilentDraw" data-v="1.1.1"><td><b>Silent Draw</b><p>Two crossbows, quiet shots, bolts you pick back up.</p><span class="st"></span></td><td class="v">1.1.1</td><td class="d">2026-12-28</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/259?tab=files" rel="noopener noreferrer" aria-label="Silent Draw on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="PackAndHaul" data-v="1.1.4"><td><b>Pack and Haul</b><p>Seven new backpacks, found as loot or crafted.</p><span class="st"></span></td><td class="v">1.1.4</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/262?tab=files" rel="noopener noreferrer" aria-label="Pack and Haul on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="FrontlineKit" data-v="1.0.5"><td><b>Frontline Kit</b><p>Plate carrier, helmet with night vision, combat clothes.</p><span class="st"></span></td><td class="v">1.0.5</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/263?tab=files" rel="noopener noreferrer" aria-label="Frontline Kit on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="BaseDefense" data-v="1.6.1"><td><b>Base Defense</b><p>Barricades, traps, alarms, turrets and explosive barrels for your base.</p><span class="st"></span></td><td class="v">1.6.1</td><td class="d">2026-12-30</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/265?tab=files" rel="noopener noreferrer" aria-label="Base Defense on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="GunsmithKit" data-v="1.3.3"><td><b>Gunsmith Kit</b><p>Eleven sights, scopes, suppressors and grips for the game&#x27;s guns.</p><span class="st"></span></td><td class="v">1.3.3</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/266?tab=files" rel="noopener noreferrer" aria-label="Gunsmith Kit on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="SteelAndPowder" data-v="1.0.1"><td><b>Steel and Powder</b><p>Eleven new firearms to find as loot.</p><span class="st"></span></td><td class="v">1.0.1</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/281?tab=files" rel="noopener noreferrer" aria-label="Steel and Powder on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="IronroadVehicles" data-v="0.9.5"><td><b>Ironroad Vehicles (Early Access)</b><p>New vehicles to find and drive.</p><span class="st"></span></td><td class="v">0.9.5</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/271?tab=files" rel="noopener noreferrer" aria-label="Ironroad Vehicles (Early Access) on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="IronroadAttachments" data-v="0.9.3"><td><b>Ironroad Attachments</b><p>Window guards, bars and roof racks for the game&#x27;s cars and ours.</p><span class="st"></span></td><td class="v">0.9.3</td><td class="d">2026-12-30</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/275?tab=files" rel="noopener noreferrer" aria-label="Ironroad Attachments on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="ZombieTypes" data-v="0.9.2"><td><b>Zombie Types (Early Access)</b><p>Three new kinds of zombies, each with its own look.</p><span class="st"></span></td><td class="v">0.9.2</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/284?tab=files" rel="noopener noreferrer" aria-label="Zombie Types (Early Access) on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="ZombieSkins" data-v="0.3.2"><td><b>Zombie Skins (Early Access)</b><p>Rotten and bloody skins, red eyes at night.</p><span class="st"></span></td><td class="v">0.3.2</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/292?tab=files" rel="noopener noreferrer" aria-label="Zombie Skins (Early Access) on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="MapExpansion" data-v="0.1.2"><td><b>Map Expansion (Discontinued)</b><p>Now four separate mods: laboratory, bunker, cabin and outpost.</p><span class="st"></span></td><td class="v">0.1.2</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/298?tab=files" rel="noopener noreferrer" aria-label="Map Expansion (Discontinued) on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="NotAlone" data-v="1.3.0"><td><b>Not Alone</b><p>Other survivors: defended houses and raiders.</p><span class="st"></span></td><td class="v">1.3.0</td><td class="d">2026-12-29</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/308?tab=files" rel="noopener noreferrer" aria-label="Not Alone on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="ForestBunker" data-v="1.0.0"><td><b>Forest Bunker (Early Access)</b><p>A bunker to live in under the forest.</p><span class="st"></span></td><td class="v">1.0.0</td><td class="d">2026-12-29</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/312?tab=files" rel="noopener noreferrer" aria-label="Forest Bunker (Early Access) on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="HuntingCabin" data-v="1.0.0"><td><b>Hunting Cabin (Early Access)</b><p>A cabin by a pond, with stove and bed.</p><span class="st"></span></td><td class="v">1.0.0</td><td class="d">2026-12-29</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/313?tab=files" rel="noopener noreferrer" aria-label="Hunting Cabin (Early Access) on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="MilitaryOutpost" data-v="1.0.0"><td><b>Military Outpost (Early Access)</b><p>An army camp and five road checkpoints.</p><span class="st"></span></td><td class="v">1.0.0</td><td class="d">2026-12-29</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/314?tab=files" rel="noopener noreferrer" aria-label="Military Outpost (Early Access) on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="CatamountLab" data-v="1.0.0"><td><b>Catamount Laboratory (Early Access)</b><p>An underground laboratory with mutants.</p><span class="st"></span></td><td class="v">1.0.0</td><td class="d">2026-12-29</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/315?tab=files" rel="noopener noreferrer" aria-label="Catamount Laboratory (Early Access) on Nexus">Get it on Nexus</a></td></tr>
-<tr data-id="HeliPilot" data-v="0.3.0"><td><b>Above the Dead (Early Access)</b><p>Five helicopters to find, repair and fly.</p><span class="st"></span></td><td class="v">0.3.0</td><td class="d">2026-12-29</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/316?tab=files" rel="noopener noreferrer" aria-label="Above the Dead (Early Access) on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="251" data-id="MegaManager" data-v="1.3.4"><td><b>Mod Manager</b><p>A Mods page on the main menu: on and off, settings and a health check.</p><span class="st"></span></td><td class="v">1.3.4</td><td class="d">2026-12-28</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/251?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Mod Manager on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="254" data-id="" data-v="1.4.0"><td><b>Complete Collection</b><p>All 24 of these mods in one download.</p><span class="st"></span></td><td class="v">1.4.0</td><td class="d">2026-12-29</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/254?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Complete Collection on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="250" data-id="HordeNights" data-v="1.0.7"><td><b>Horde Nights</b><p>Every 7th night a growing horde attacks your base.</p><span class="st"></span></td><td class="v">1.0.7</td><td class="d">2026-12-26</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/250?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Horde Nights on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="252" data-id="MP_SurvivalSettings" data-v="1.0.5"><td><b>Survival Settings</b><p>Bigger bags, storage and stacks, slower spoiling, more XP.</p><span class="st"></span></td><td class="v">1.0.5</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/252?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Survival Settings on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="253" data-id="QuickActionsWheel" data-v="1.1.4"><td><b>Better Interactions</b><p>A clearer list of actions that says why one is blocked.</p><span class="st"></span></td><td class="v">1.1.4</td><td class="d">2026-12-30</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/253?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Better Interactions on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="255" data-id="UIOverhaul" data-v="1.0.13"><td><b>UI Overhaul</b><p>New inventory and loot windows, items grouped by type.</p><span class="st"></span></td><td class="v">1.0.13</td><td class="d">2026-12-30</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/255?tab=files" target="_blank" rel="noopener noreferrer" aria-label="UI Overhaul on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="256" data-id="QuickWheel" data-v="1.0.2"><td><b>Quick Wheel</b><p>Hold Q: your weapons and heals on one wheel.</p><span class="st"></span></td><td class="v">1.0.2</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/256?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Quick Wheel on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="257" data-id="MP_StashNearby" data-v="1.0.2"><td><b>Stash Nearby</b><p>One key puts your items away in the containers around you.</p><span class="st"></span></td><td class="v">1.0.2</td><td class="d">2026-12-28</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/257?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Stash Nearby on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="258" data-id="EdgeAndIron" data-v="1.4.0"><td><b>Edge and Iron</b><p>Melee weapons: knives, machetes, axes, hammers and swords.</p><span class="st"></span></td><td class="v">1.4.0</td><td class="d">2026-12-28</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/258?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Edge and Iron on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="259" data-id="SilentDraw" data-v="1.1.1"><td><b>Silent Draw</b><p>Two crossbows, quiet shots, bolts you pick back up.</p><span class="st"></span></td><td class="v">1.1.1</td><td class="d">2026-12-28</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/259?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Silent Draw on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="262" data-id="PackAndHaul" data-v="1.1.4"><td><b>Pack and Haul</b><p>Seven new backpacks, found as loot or crafted.</p><span class="st"></span></td><td class="v">1.1.4</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/262?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Pack and Haul on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="263" data-id="FrontlineKit" data-v="1.0.5"><td><b>Frontline Kit</b><p>Plate carrier, helmet with night vision, combat clothes.</p><span class="st"></span></td><td class="v">1.0.5</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/263?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Frontline Kit on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="265" data-id="BaseDefense" data-v="1.6.1"><td><b>Base Defense</b><p>Barricades, traps, alarms, turrets and explosive barrels for your base.</p><span class="st"></span></td><td class="v">1.6.1</td><td class="d">2026-12-30</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/265?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Base Defense on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="266" data-id="GunsmithKit" data-v="1.3.3"><td><b>Gunsmith Kit</b><p>Eleven sights, scopes, suppressors and grips for the game&#x27;s guns.</p><span class="st"></span></td><td class="v">1.3.3</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/266?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Gunsmith Kit on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="281" data-id="SteelAndPowder" data-v="1.0.1"><td><b>Steel and Powder</b><p>Eleven new firearms to find as loot.</p><span class="st"></span></td><td class="v">1.0.1</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/281?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Steel and Powder on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="271" data-id="IronroadVehicles" data-v="0.9.5"><td><b>Ironroad Vehicles (Early Access)</b><p>New vehicles to find and drive.</p><span class="st"></span></td><td class="v">0.9.5</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/271?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Ironroad Vehicles (Early Access) on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="275" data-id="IronroadAttachments" data-v="0.9.3"><td><b>Ironroad Attachments</b><p>Window guards, bars and roof racks for the game&#x27;s cars and ours.</p><span class="st"></span></td><td class="v">0.9.3</td><td class="d">2026-12-30</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/275?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Ironroad Attachments on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="284" data-id="ZombieTypes" data-v="0.9.2"><td><b>Zombie Types (Early Access)</b><p>Three new kinds of zombies, each with its own look.</p><span class="st"></span></td><td class="v">0.9.2</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/284?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Zombie Types (Early Access) on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="292" data-id="ZombieSkins" data-v="0.3.2"><td><b>Zombie Skins (Early Access)</b><p>Rotten and bloody skins, red eyes at night.</p><span class="st"></span></td><td class="v">0.3.2</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/292?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Zombie Skins (Early Access) on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="298" data-id="MapExpansion" data-v="0.1.2"><td><b>Map Expansion (Discontinued)</b><p>Now four separate mods: laboratory, bunker, cabin and outpost.</p><span class="st"></span></td><td class="v">0.1.2</td><td class="d">2026-12-27</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/298?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Map Expansion (Discontinued) on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="308" data-id="NotAlone" data-v="1.3.0"><td><b>Not Alone</b><p>Other survivors: defended houses and raiders.</p><span class="st"></span></td><td class="v">1.3.0</td><td class="d">2026-12-29</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/308?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Not Alone on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="312" data-id="ForestBunker" data-v="1.0.0"><td><b>Forest Bunker (Early Access)</b><p>A bunker to live in under the forest.</p><span class="st"></span></td><td class="v">1.0.0</td><td class="d">2026-12-29</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/312?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Forest Bunker (Early Access) on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="313" data-id="HuntingCabin" data-v="1.0.0"><td><b>Hunting Cabin (Early Access)</b><p>A cabin by a pond, with stove and bed.</p><span class="st"></span></td><td class="v">1.0.0</td><td class="d">2026-12-29</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/313?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Hunting Cabin (Early Access) on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="314" data-id="MilitaryOutpost" data-v="1.0.0"><td><b>Military Outpost (Early Access)</b><p>An army camp and five road checkpoints.</p><span class="st"></span></td><td class="v">1.0.0</td><td class="d">2026-12-29</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/314?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Military Outpost (Early Access) on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="315" data-id="CatamountLab" data-v="1.0.0"><td><b>Catamount Laboratory (Early Access)</b><p>An underground laboratory with mutants.</p><span class="st"></span></td><td class="v">1.0.0</td><td class="d">2026-12-29</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/315?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Catamount Laboratory (Early Access) on Nexus">Get it on Nexus</a></td></tr>
+<tr data-n="316" data-id="HeliPilot" data-v="0.3.0"><td><b>Above the Dead (Early Access)</b><p>Five helicopters to find, repair and fly.</p><span class="st"></span></td><td class="v">0.3.0</td><td class="d">2026-12-29</td><td><a class="get" href="https://www.nexusmods.com/vein/mods/316?tab=files" target="_blank" rel="noopener noreferrer" aria-label="Above the Dead (Early Access) on Nexus">Get it on Nexus</a></td></tr>
 </tbody></table>
 <p id="note" class="txt"></p>
-<p class="txt"><b>To update:</b> close the game, download the main file from Nexus and install it over the old one. Keep a copy of the mod's <code>config.lua</code> first if you changed your settings.</p>
+<p id="live" class="txt small" role="status"></p>
+<p class="txt"><b>To update:</b> the button opens the right file on Nexus. Download it there, close the game and install it over the old one. With Vortex, use the small link under the button. Keep a copy of the mod's <code>config.lua</code> first if you changed your settings.</p>
+<p class="txt small">This page asks Nexus Mods for the current versions of these mods each time it opens. That request holds only the page numbers of our mods, never your list.</p>
 <p class="txt small">When you come here from the game, the list of your mods is in the address, after the #. Your browser keeps that part on your PC: it is not sent to this website.</p>
 <p class="txt"><a href="https://jeanphilippelavoie16-png.github.io/vein-megapack/">All our mods</a></p></main>
-<footer><div class="wrap">DrBanjara's mods for VEIN. VEIN is a game by Ramjet Studios; these mods are not made or endorsed by them. Fonts: Oswald and Inter (SIL Open Font License). Versions as of 2026-12-30.</div></footer>
+<footer><div class="wrap">DrBanjara's mods for VEIN. VEIN is a game by Ramjet Studios; these mods are not made or endorsed by them. Fonts: Oswald and Inter (SIL Open Font License). Saved list: 2026-12-30.</div></footer>
 <script>(function () {
   "use strict";
   // The game writes the list after the #: updates.html#HordeNights=1.0.5,QuickWheel=1.0.0 . Anything not in the table is only counted.
+  // The versions come from Nexus Mods when the page opens (one request). data-v is our saved list, used only when Nexus does not answer.
+  var API = "https://api.nexusmods.com/v2/graphql", GAME = 8175, SAVED = "2026-12-30", OK = /^\d{1,6}(\.\d{1,6}){0,3}$/;
   function cmp(a, b) {
     a = a.split("."); b = b.split(".");
     for (var i = 0; i < 4; i++) { var d = (Number(a[i]) || 0) - (Number(b[i]) || 0); if (d) return d < 0 ? -1 : 1; }
     return 0;
   }
-  var body = document.getElementById("rows"), rows = Array.prototype.slice.call(body.children), sum = document.getElementById("sum"), first = sum.textContent;
+  function el(id) { return document.getElementById(id); }
+  var body = el("rows"), rows = Array.prototype.slice.call(body.children), sum = el("sum"), first = sum.textContent, state = "wait";
+  rows.forEach(function (r) {
+    var a = document.createElement("a"); a.className = "vx"; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = "Open for Vortex";
+    r.querySelector(".get").after(a);
+  });
+  function plural(n, one, many) { return n + " " + (n === 1 ? one : many); }
   function show() {
     var have = new Map(), other = 0, more = 0, hash = location.hash.slice(1, 1200);
     try { hash = decodeURIComponent(hash); } catch (e) { /* kept as it is */ }
@@ -87,24 +98,68 @@ td{padding:0;border:0}td:first-child{grid-column:1/-1}}
       if (m[1] === "more") { more = Number(m[2]) || 0; return; }
       if (rows.some(function (r) { return r.dataset.id === m[1]; })) have.set(m[1], m[2]); else other++;
     });
-    var list = have.size > 0, groups = [[], [], []], n = 0;
+    var list = have.size > 0, groups = [[], [], [], []], n = 0, unknown = 0;
     document.body.classList.toggle("list", list);
     rows.forEach(function (r) {
-      var st = r.querySelector(".st"), a = r.querySelector(".get"), mine = have.get(r.dataset.id), c = mine ? cmp(mine, r.dataset.v) : 9;
-      st.textContent = !list || !mine ? "" : c < 0 ? "Update: you have " + mine : c === 0 ? "Up to date" : "You have " + mine + ", newer than Nexus";
-      st.className = "st " + (c < 0 ? "new" : "ok");
+      var st = r.querySelector(".st"), a = r.querySelector(".get"), x = r.querySelector(".vx"), mine = have.get(r.dataset.id);
+      var sure = r.dataset.live === "1", v = sure ? r.dataset.now : r.dataset.v, c = mine ? cmp(mine, v) : 9, page = "https://www.nexusmods.com/vein/mods/" + r.dataset.n + "?tab=files";
+      var text = "", kind = "ok";
+      if (list && mine) {
+        if (c < 0) { text = "Update " + v + " (you have " + mine + ")"; kind = "new"; }
+        else if (!sure) { text = state === "wait" ? "Checking..." : "Could not check (you have " + mine + ")"; kind = "why"; }
+        else if (c === 0) text = "Up to date";
+        else { text = "Could not check: you have " + mine + ", newer than Nexus"; kind = "why"; }
+      }
+      r.querySelector(".v").textContent = v;
+      st.textContent = text; st.className = "st " + kind;
       a.classList.toggle("go", c < 0);
-      if (c < 0) n++;
-      groups[!list || c < 0 ? 0 : mine ? 1 : 2].push(r);
+      a.href = page + (sure && r.dataset.f ? "&file_id=" + r.dataset.f : "");
+      x.href = a.href + (sure && r.dataset.f ? "&nmm=1" : "");
+      if (c < 0) n++; else if (mine && !(sure && c === 0)) unknown++;
+      groups[!list || c < 0 ? 0 : mine && !(sure && c === 0) ? 1 : mine ? 2 : 3].push(r);
     });
-    groups[0].concat(groups[1], groups[2]).forEach(function (r) { body.appendChild(r); });
-    sum.textContent = !list ? first : n ? n + (n === 1 ? " update" : " updates") + " for the mods you have." : more ? "No update found in this list." : "All your mods are up to date.";
+    groups[0].concat(groups[1], groups[2], groups[3]).forEach(function (r) { body.appendChild(r); });
+    if (!list) sum.textContent = more ? "No mod of ours in this list." : first;
+    else if (state === "wait") sum.textContent = "Checking your mods...";
+    else if (n) sum.textContent = n + (n === 1 ? " update is ready." : " updates are ready.") + (unknown ? " " + plural(unknown, "mod", "mods") + " could not be checked." : "");
+    else sum.textContent = unknown ? plural(unknown, "mod", "mods") + " could not be checked." : "Everything is up to date.";
     var note = [];
     if (list && other) note.push(other + (other === 1 ? " of your mods is" : " of your mods are") + " not on this page.");
     if (more) note.push(more + " more did not fit in the address.");
-    document.getElementById("note").textContent = note.join(" ");
+    el("note").textContent = note.join(" ");
+    var missing = rows.filter(function (r) { return r.dataset.live !== "1"; }).length;
+    el("live").textContent = state === "wait" ? "Asking Nexus Mods for the versions..." : state === "bad" ? "Nexus Mods did not answer. These versions are our saved list of " + SAVED + " and may be old. Reload the page to try again."
+      : "Versions read from Nexus Mods at " + state + "." + (missing ? " No answer for " + plural(missing, "mod", "mods") + ": our saved list of " + SAVED + " is shown there." : "");
+    el("live").classList.toggle("why", state === "bad");
+  }
+  function ask() {
+    var ids = rows.map(function (r) { return Number(r.dataset.n); }), stop = new AbortController(), t = setTimeout(function () { stop.abort(); }, 10000);
+    var q = "{legacyMods(count:100,ids:[" + ids.map(function (n) { return "{gameId:" + GAME + ",modId:" + n + "}"; }).join(",") + "]){nodes{modId version updatedAt}}" +
+      ids.map(function (n) { return " m" + n + ":modFiles(modId:" + n + ",gameId:" + GAME + "){fileId version category primary date}"; }).join("") + "}";
+    fetch(API, { method: "POST", mode: "cors", credentials: "omit", cache: "no-store", signal: stop.signal,
+      headers: { "content-type": "application/json", "Application-Name": "DrBanjara VEIN mod versions", "Application-Version": "1.0" }, body: JSON.stringify({ query: q }) })
+      .then(function (a) { if (!a.ok) throw new Error("answer " + a.status); return a.json(); })
+      .then(function (j) {
+        var d = j && j.data || {}, got = 0, by = {};
+        ((d.legacyMods || {}).nodes || []).forEach(function (m) { by[m.modId] = m; });
+        rows.forEach(function (r) {
+          // what a player can download now is the main file; the number of the page is used when that file has none
+          var f = (d["m" + r.dataset.n] || []).filter(function (x) { return x.category === "MAIN"; }), two = f.length > 1, m = by[r.dataset.n];
+          f = f[0];
+          var v = two ? null : f && OK.test(f.version) ? f.version : m && OK.test(m.version) ? m.version : null;
+          if (!v) return;
+          got++; r.dataset.live = "1"; r.dataset.now = v;
+          if (f && Number.isInteger(f.fileId)) r.dataset.f = f.fileId;
+          var day = f && f.date ? new Date(f.date * 1000) : m ? new Date(m.updatedAt) : null;
+          if (day && !isNaN(day)) r.querySelector(".d").textContent = day.toISOString().slice(0, 10);
+        });
+        state = got ? new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) : "bad";
+      })
+      .catch(function () { state = "bad"; })
+      .then(function () { clearTimeout(t); show(); });
   }
   window.addEventListener("hashchange", show);
   show();
+  ask();
 })();
 </script></body></html>
