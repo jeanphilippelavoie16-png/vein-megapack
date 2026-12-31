@@ -1,6 +1,6 @@
 # DrBanjara's Survival Settings
 
-Bag, container, fridge and vehicle capacity, stack sizes, spoil speed, generator fuel, XP and lockpicking: one preset or your own values.
+Bag, container, fridge and vehicle capacity, stack sizes, generator fuel, XP and lockpicking: one preset or your own values.
 
 - Version: **1.0.0** - status: **ready**
 - Game: VEIN 0.026, needs UE4SS for VEIN (https://www.nexusmods.com/vein/mods/236)
